@@ -18,6 +18,8 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - No email signup (removed at the owner's request; newsletter() returns nothing). Do not ask readers for corrections.
 - Every figure in a guide needs an official source and an updated date.
 
+- Sister site Seniors of NY (seniorsofny.com, repo areznik17/seniorsofny): linked in the footer (owner's request, Nov 25 2026) and from a few guides where it truly helps a family with a parent in New York (long-distance-caregiving-nj, nj-retirement-income-tax). Keep it to a few contextual links, not every page.
+
 ## Home Happenings is ad-only (owner's rule, Nov 15 2026)
 - Seniors of NJ and Home Happenings have the same owner. Anything about Home Happenings must be a clearly labeled paid ad, never editorial. Guides must never mention or recommend Home Happenings in their own text, sources or directory lists.
 - Until launch (HH_LIVE=false) nothing about Home Happenings shows anywhere: no header button, no home band, no town or county promos, no ad cards, no about-page note, and the /article/home-happenings/ page is not built (scripts/build_static.js drops it, the app returns 404).
