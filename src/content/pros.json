@@ -754,10 +754,11 @@
   "town": "Upper Montclair",
   "phone": "973-339-7730",
   "url": "https://www.sabineldercare.com/",
-  "desc": "A private geriatric care management practice founded in 2013, with a team from social work and nursing backgrounds. Services include crisis management, assessment, caregiver support and advocacy.",
+  "desc": "Private geriatric care management practice in Upper Montclair, founded in 2013, with a team from social work and nursing. Care plans, crisis help, caregiver support and advocacy, help moving to senior living, home nurse visits for medication management, and special experience with dementia and Parkinson's. Serves Essex County and nearby parts of Union, Passaic, Bergen, Ocean, Monmouth and Morris counties.",
   "creds": "Wendy Sabin, MSW, LCSW",
-  "source": "https://www.sabineldercare.com/contact/",
-  "featured": false
+  "source": "https://www.sabineldercare.com/services/",
+  "featured": false,
+  "pin": true
  },
  {
   "name": "LMR Elder Care",
