@@ -26,6 +26,9 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - At launch (HH_LIVE=true) every placement shows an "Ad" label and the line "Paid ad. Home Happenings and Seniors of NJ have the same owner." (HH_DISC), links use rel="sponsored noopener", the /article/home-happenings/ page shows an Advertisement notice, has no Article/FAQ schema, and stays out of hub lists, search and llms.txt.
 - IndexNow: .github/workflows/indexnow.yml pings Bing with changed pages on every push to main (key file src/30145353311c28f9f3a95cf4b15c5dca.txt).
 
+## Footer Home Happenings link (owner's request, Dec 2 2026)
+- The footer "Find" list always shows a "Home Happenings" link, even while HH_LIVE=false. It has `data-hh-keep`, rel="sponsored noopener" and utm_source=seniorsofnj&utm_medium=referral&utm_campaign=footer, and hhGate() skips it. No "Ad" label or disclaimer on it (owner, Nov 20: ads should look like ads by design, no disclaimer line). Every other Home Happenings placement still waits for HH_LIVE.
+
 ## Home Happenings launch checklist (do this when the owner says Home Happenings is live)
 - In `src/index.html` set `HH_LIVE=true`. That turns on every homehappenings.com link (the "Activities at Home" header button, hidden until then) and shows the Home Happenings promo on county pages listed in `HH_COUNTIES` (currently Essex and Passaic).
 - HH_LIVE also turns on the Home Happenings ad cards (hhAd in src/index.html): one inside each guide after the third section plus a desktop sidebar card (not on Benefits or Housing guides, scams, elder abuse or estate planning, or Spanish pages), a band on the home page, on the Living Well, Things to Do and Caregiving topic pages, and at the end of the Find care help list. Update HH_AREA if the service area changes.
