@@ -843,6 +843,17 @@ p,li,dd,dt,figcaption,summary,label,.dek,.lede,.tag,.kicker,.meta,.t2 span,.t2 b
 .hhad-wide{grid-template-columns:minmax(0,360px) minmax(0,1fr);max-height:240px}
 .hhad-side{grid-template-columns:1fr;margin:0 0 16px}.hhad-side .ph{aspect-ratio:16/10;height:auto}.hhad-side b{font-size:20px}.hhad-side .t{padding:16px 18px}
 @media (max-width:1000px){.hhad-side{display:none}}
+
+/* Dec 3: ads pop more. Trust line, hover lift, sidebar ad follows the reader on wide screens. */
+.hhbn .bs{font-size:16px;color:#3d5a50;line-height:1.4}
+@media (min-width:761px){.hhbn{min-height:190px}.hhbn .ph{height:210px;min-height:0}.hhbn .ph img{height:210px}}
+.hhad .tr{font-size:13px;font-weight:600;color:#3d5a50;margin-top:2px}
+.hhad,.hhbn,.hhslim{transition:transform .18s ease,box-shadow .18s ease}
+.hhad:hover,.hhbn:hover,.hhslim:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(31,59,51,.16)}
+.hhad{box-shadow:0 6px 20px rgba(31,59,51,.07)}
+@media (min-width:1181px){.aside:has(.hhad-side){align-self:stretch;position:static;align-content:start}.aside .hhad-side{position:sticky;top:96px}}
+@media (max-width:760px){.hhbn .bs{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.hhad,.hhbn,.hhslim{transition:none}.hhad:hover,.hhbn:hover,.hhslim:hover{transform:none}}
 @media (max-width:700px){.hhad,.hhad-wide{grid-template-columns:1fr;max-height:none}.hhad .ph{aspect-ratio:16/9;height:auto}.hhad .t{padding:16px 18px}.hhad b{font-size:21px}}
 
 .stepwide{display:grid;gap:16px}
@@ -1025,12 +1036,12 @@ const HH_ADS={
 /* Horizontal leaderboard banner (end of some guides). */
 const HH_BN=[{img:"kitchen",h:"Meal prep at home, with a local chef",cta:"See meal prep"},{img:"grandparent-child",h:"Turn Mom's stories into a family film",cta:"Life Story Films"},{img:"video-call",h:"In-home tech and AI help",cta:"Get tech help"},{img:"couple-walking",h:"In-home trainers for balance and strength",cta:"Find a trainer"},{img:"piano",h:"Music lessons in the living room",cta:"See teachers"},{img:"painting",h:"Art lessons that come to the house",cta:"Book a lesson"}];
 const bnPick=s=>{const h=[...String(s)].reduce((a,c)=>(a*37+c.charCodeAt(0))%9973,11);return h%3!==0?HH_BN[h%HH_BN.length]:null};
-function hhBanner(ad){if(!HH_LIVE||!ad)return"";return `<a class="hhbn" href="https://homehappenings.com" target="_blank" rel="${HH_REL}">${ph(ad.img,"","")}<span class="bt">${hhBrand("Now in Essex and Passaic")}<b>${ad.h}</b></span><span class="bb">${ad.cta} &rarr;</span></a>`}
+function hhBanner(ad){if(!HH_LIVE||!ad)return"";return `<a class="hhbn" href="https://homehappenings.com" target="_blank" rel="${HH_REL}">${ph(ad.img,"","")}<span class="bt">${hhBrand("Now in Essex and Passaic")}<b>${ad.h}</b><span class="bs">Every pro is background checked. Sessions start at $60.</span></span><span class="bb">${ad.cta} &rarr;</span></a>`}
 /* Slim one-line ad: logo, headline, button. */
 function hhSlim(ad,cls=""){if(!HH_LIVE||!ad)return"";return `<a class="hhslim ${cls}" href="https://homehappenings.com" target="_blank" rel="${HH_REL}">${HH_LOGO}<span class="st"><b>${ad.h}</b>${ad.p?`<span>${ad.p}</span>`:`<span>Local pros who come to the home in Essex and Passaic.</span>`}</span><span class="sb">${ad.cta} &rarr;</span></a>`}
 const HH_NOADS=["benefits","home"],HH_NOAD_SLUGS=["scams-nj","report-elder-abuse-nj","estate-planning-nj","home-happenings"];
 function hhPick(seed,hub){const k=hub==="caregiving"?["care","film","cook","tech","short6","short5","fit"]:hub==="health"?["fit","cook","short7","tech","short5","piano","film"]:["piano","paint","games","cook","film","tech","fit","short1","short2","short3","short4","short5","short6","short7"];const h=[...String(seed)].reduce((a,c)=>(a*31+c.charCodeAt(0))%9973,7);return HH_ADS[k[h%k.length]]}
-function hhAd(ad,cls=""){if(!HH_LIVE||!ad)return"";if(ad.slim&&!/side/.test(cls))return hhSlim(ad,cls);return `<a class="hhad ${cls}" href="https://homehappenings.com" target="_blank" rel="${HH_REL}">${ph(ad.img,"","")}<span class="t">${hhBrand()}<b>${ad.h}</b><span class="p">${ad.p} Now booking in ${HH_AREA}.</span><span class="b">${ad.cta} &rarr;</span></span></a>`}
+function hhAd(ad,cls=""){if(!HH_LIVE||!ad)return"";if(ad.slim&&!/side/.test(cls))return hhSlim(ad,cls);return `<a class="hhad ${cls}" href="https://homehappenings.com" target="_blank" rel="${HH_REL}">${ph(ad.img,"","")}<span class="t">${hhBrand()}<b>${ad.h}</b><span class="p">${ad.p} Now booking in ${HH_AREA}.</span><span class="b">${ad.cta} &rarr;</span><span class="tr">&#10003; Every pro is vetted &middot; From $60</span></span></a>`}
 /* Keep at least three words on the last line of every text block (no lonely words). */
 function nwrap(root){const re=/(?:1-)?\d{3}-\d{3}-\d{4}|[A-Za-z]+-[A-Za-z]+(?:-[A-Za-z]+)*/g;const w=document.createTreeWalker((root||document).querySelector("main")||document.body,NodeFilter.SHOW_TEXT);const todo=[];let n;while(n=w.nextNode()){if(n.parentNode.closest("script,style,.nw,a.n,input,textarea"))continue;if(/\d{3}-\d{4}|[A-Za-z]-[A-Za-z]/.test(n.data))todo.push(n)}
  todo.forEach(t=>{const f=document.createDocumentFragment();let last=0,m;re.lastIndex=0;const d=t.data;while(m=re.exec(d)){if(m.index>last)f.appendChild(document.createTextNode(d.slice(last,m.index)));const sp=document.createElement("span");sp.className="nw";sp.textContent=m[0];f.appendChild(sp);last=m.index+m[0].length}if(last<d.length)f.appendChild(document.createTextNode(d.slice(last)));t.replaceWith(f)})}
