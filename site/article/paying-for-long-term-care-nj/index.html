@@ -914,6 +914,31 @@ footer .su .btn{background:#FFD7A6;border-color:#FFD7A6;color:#13305C}
 footer .su-n{color:#D6DEEC}
 footer .su .ok{color:#FFD7A6}
 footer .fsu+.fine{margin-top:32px}
+/* focal points so faces never get cropped (owner, Dec 3 2026) */
+.ph[data-key="kitchen"] img{object-position:50% 26%}
+.ph[data-key="cards-chess"] img{object-position:55% 25%}
+.ph[data-key="couple-walking"] img{object-position:35% 18%}
+.ph[data-key="doctor"] img{object-position:30% 28%}
+.ph[data-key="dog-walk"] img{object-position:55% 38%}
+.ph[data-key="friends-coffee"] img{object-position:80% 30%}
+.ph[data-key="garden"] img{object-position:55% 30%}
+.ph[data-key="grandparent-child"] img{object-position:45% 30%}
+.ph[data-key="moving-boxes"] img{object-position:45% 38%}
+.ph[data-key="museum"] img{object-position:75% 42%}
+.ph[data-key="paperwork"] img{object-position:50% 25%}
+.ph[data-key="pharmacy"] img{object-position:50% 22%}
+.ph[data-key="phone-call"] img{object-position:55% 18%}
+.ph[data-key="piano"] img{object-position:40% 40%}
+.ph[data-key="video-call"] img{object-position:45% 22%}
+.ph[data-key="volunteers"] img{object-position:60% 22%}
+.ph[data-key="hero"] img{object-position:55% 60%}
+.ph[data-key="pine-barrens"] img{object-position:50% 70%}
+.ph[data-key="hands-holding"] img{object-position:55% 50%}
+.ph[data-key="painting"] img{object-position:50% 45%}
+.gad{grid-column:1/-1}
+@media(min-width:561px){.gad-m{display:none}}
+.gad .hhad,.gad .hhslim,.gad .hhbn{margin:6px 0}
+
 </style>
 </head>
 <body>
@@ -1308,7 +1333,7 @@ function hubPage(id){const h=HUB[id];if(!h)return notFound();const list=A.filter
  return crumbs([[h.name]])+`<div class="wrap"><div class="hubhero phead"><div><span class="kicker">Topic</span><h1>${h.name}</h1><p class="dek">${h.blurb}</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:22px">${related.map(r=>`<a class="chip" href="#/${r}">${names[r]}</a>`).join("")}</div></div>${ph(h.photo,"r169",h.name)}</div></div>
  ${steps.length?`<section class="sec tight buff"><div class="wrap"><div class="sechead"><h2>Step by step</h2></div><div class="stepwide">${steps.map(s=>`<a class="stepcard" href="#/steps/${s.slug}"><div class="sc-l"><span class="kicker">${s.steps.length} steps</span><h3>${esc(s.title)}</h3><p>${esc(s.dek)}</p><span class="sc-go">See all ${s.steps.length} steps &rarr;</span></div><ol class="sc-list">${s.steps.map(st=>`<li>${esc(st.t)}</li>`).join("")}</ol></a>`).join("")}</div></div></section>`:""}
  ${["living","things-to-do","caregiving"].includes(id)?`<div class="wrap">${hhAd(hhPick(id,id),"hhad-wide")}</div>`:""}
- <section class="sec"><div class="wrap"><div class="sechead"><h2>${list.length} in-depth guides</h2></div>${list.length?`<div class="grid3">${list.map(a=>story(a)).join("")}</div>`:`<p class="empty">New guides are on the way.</p>`}</div></section>
+ <section class="sec"><div class="wrap"><div class="sechead"><h2>${list.length} in-depth guides</h2></div>${list.length?`<div class="grid3">${list.map((a,i)=>story(a)+((HH_LIVE&&!HH_NOADS.includes(id)&&(i+1)%6===0&&i+1<list.length&&i<36)?`<div class="gad${(i+1)%12?" gad-m":""}">${hhAd(HH_ADS[["cook","film","fit","tech","piano","paint"][((i+1)/6+[...id].length)%6]],"hhad-wide")}</div>`:"")).join("")}</div>`:`<p class="empty">New guides are on the way.</p>`}</div></section>
  ${id==="caregiving"?`<div class="wrap">${sisterCard()}</div>`:""}
  <section class="sec" style="padding-top:0"><div class="wrap"><div class="sechead"><h2>Questions people ask</h2></div><div style="max-width:var(--measure)">${list.flatMap(a=>(a.faq||[]).slice(0,2).map(f=>({...f,slug:a.slug}))).slice(0,8).map(f=>`<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p><p style="margin-top:8px"><a href="#/article/${f.slug}">Read the full guide &rarr;</a></p></div></details>`).join("")}</div></div></section>`+newsletter()}
 
@@ -1320,7 +1345,7 @@ function articlePage(slug,es){const a=es?ESS[slug]:AS[slug];if(!a)return notFoun
  tmp.querySelectorAll("table:not(.fill)").forEach(t=>t.classList.add("facts"));
  tmp.querySelectorAll(".printsheet").forEach(ps=>{const b=document.createElement("button");b.type="button";b.className="btn printbtn";b.setAttribute("data-print","");b.textContent=es?"Imprimir esta hoja":"Print this sheet";ps.prepend(b)});
  const adOk=HH_LIVE&&!es&&!HH_NOADS.includes(a.hub)&&!HH_NOAD_SLUGS.includes(slug);const adA=adOk?hhPick(slug,a.hub):null,adB=adOk?hhPick(slug+"x",a.hub):null;
- if(adOk){const hs=tmp.querySelectorAll(":scope > h2");const at=hs[2]||hs[hs.length-1];if(at){const d=document.createElement("div");d.innerHTML=hhAd(adA,"hhad-in");at.before(d.firstElementChild)}}
+ if(adOk){const hs=tmp.querySelectorAll(":scope > h2");const at=hs[2]||hs[hs.length-1];if(at){const d=document.createElement("div");d.innerHTML=hhAd(adA,"hhad-in");at.before(d.firstElementChild)}if(hs.length>=7){const pool=["cook","film","fit","tech","piano","paint","games"].map(k=>HH_ADS[k]).filter(x=>x!==adA&&x!==adB);const adC=pool[[...slug].reduce((h,c)=>(h*17+c.charCodeAt(0))%9973,3)%pool.length];const d2=document.createElement("div");d2.innerHTML=hhAd(adC,"hhad-in");hs[5].before(d2.firstElementChild)}}
  const related=es?[]:(()=>{const hsh=t=>[...t].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%9973,7);const tg=new Set((a.tags||[]).map(x=>String(x).toLowerCase()));const isSC=s=>/^senior-centers-/.test(s);
  if(isSC(slug)){const sc=A.filter(x=>isSC(x.slug)&&x.slug!==slug);const i=hsh(slug)%Math.max(1,sc.length);const pick=sc.slice(i).concat(sc.slice(0,i)).slice(0,3);return pick.concat(A.filter(x=>["caregiver-support-groups-nj","activities-for-homebound-seniors-nj","meals-on-wheels-nj"].includes(x.slug))).slice(0,6)}
  const sc=x=>((x.hub===a.hub)?2:0)+(x.tags||[]).filter(t=>tg.has(String(t).toLowerCase())).length*3+((hsh(slug+x.slug)%100)/100);
