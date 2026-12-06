@@ -50,3 +50,8 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - Hub guide grids (Living Well, Caregiving, Health, Things to Do; not Benefits or Housing) get a wide Home Happenings ad row every 12 cards on desktop (max 3) and every 6 cards on phones (extra rows have class gad-m, hidden at 561px and up). Creatives rotate (cook, film, fit, tech, piano, paint) so neighbors differ.
 - Guides with 7 or more sections get a second in-body ad before the 6th section, always a different creative from the first ad, sidebar card and end banner.
 - No cut-off heads anywhere. Photos crop with object-fit:cover, so every people photo has a focal point in the `.ph[data-key=...] img{object-position}` block in src/index.html. When adding a photo, add its focal point and check it at 1280 and 390 in every shape it appears (cards, hub hero, ad cards, banners). If the source itself slices a face, crop the source file (piano.jpg was cropped to a hands-at-the-keys shot).
+
+## Ad coverage (owner, Dec 5 2026)
+- Every page shows 1 to 2 Home Happenings ads on desktop, tablet and phone. Guides: one in-body card after the third section, plus the sidebar card on desktop (1024px+) or the end banner on phones and tablets (hhbn-mob). Hubs: top wide ad plus one grid ad after the 6th card. County and town pages: the hh-county promo on all 21 counties ("Now in Essex and Passaic" outside HH_COUNTIES/HH_NEAR). Any other page with no ad gets one end banner from route().
+- No ads on: scams-nj, report-elder-abuse-nj, estate-planning-nj, About, Spanish pages, search.
+- The "Fact-checked against official sources" line sits at the start of the bottom disclaimer, not in the byline (owner, Dec 5 2026).
