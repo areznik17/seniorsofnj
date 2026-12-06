@@ -192,7 +192,10 @@
    }
   ],
   "sources": [
-    ["NJ Treasury: Stay NJ fourth-quarter payments (Nov. 17, 2026)", "https://nj.gov/treasury/news/2026/11172026.shtml"],
+   [
+    "NJ Treasury: Stay NJ fourth-quarter payments (Nov. 17, 2026)",
+    "https://nj.gov/treasury/news/2026/11172026.shtml"
+   ],
    [
     "NJ Division of Taxation: Stay NJ",
     "https://www.nj.gov/treasury/taxation/staynj/index.shtml"
@@ -503,6 +506,7 @@
   "slug": "jacc-nj",
   "title": "JACC in New Jersey: home care help for seniors not on Medicaid",
   "dek": "Jersey Assistance for Community Caregiving helps older adults who need a lot of care stay at home, even if they earn too much for Medicaid. Here are the 2026 rules.",
+  "dekM": "Jersey Assistance for Community Caregiving helps older adults who need a lot of care stay at home.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [

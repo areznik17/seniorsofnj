@@ -60,3 +60,10 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - Every ad says "From $40 an hour" (HH_PRICE). Life Story Films ads (np:1) show no hourly price.
 - Keep each ad to a short headline plus one short line, even on phones (text-wrap balance/pretty).
 - Location: HH_TOWNS lists the towns Home Happenings serves. A town page names the town only if it is on that list ("In-home activities in Verona"). Essex and Passaic county pages name the county. Everything else says "Essex and Passaic County". Never imply service outside the list.
+
+## Headers, thumbnails and SEO polish (owner, Dec 5 2026)
+- Guide subheaders (the dek under the title) are 2 to 3 lines max on phones. Any guide whose dek runs long has a `dekM` (about 110 characters or less) in its JSON, shown under 700px; desktop shows the full dek. A 3-line clamp is the backstop. Give every new guide a dekM if its dek is over about 120 characters.
+- No "By Seniors of NJ staff" byline. The header shows the updated date and read time only.
+- No repeated thumbnails side by side: varyThumbs() in src/index.html swaps a card photo for a related one (THUMB_ALT) when the same photo was used in the last 5 cards. The guide's own page keeps its photo.
+- Search titles stay at 65 characters or less (use seoTitle when the on-page title is longer).
+- Readability floor: body text 16px+, labels 13px+, ad trust line 14px.

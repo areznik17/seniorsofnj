@@ -99,6 +99,7 @@
   "slug": "home-happenings",
   "title": "Home Happenings: lessons and activities that come to your living room",
   "dek": "A New Jersey company that sends checked local pros to older adults' homes to teach music, art, yoga, cooking, games, tech and more, starting in Essex and Passaic counties.",
+  "dekM": "A New Jersey company that sends checked local pros to older adults' homes for music, art, yoga and more.",
   "hub": "living",
   "kind": "feature",
   "tags": [
@@ -164,7 +165,9 @@
  {
   "slug": "parent-stops-driving-nj",
   "title": "When a parent stops driving in NJ: rides, ID and staying connected",
+  "seoTitle": "When a parent stops driving in NJ: rides and staying connected",
   "dek": "Signs it may be time, how to start the talk, the non-driver ID, every county paratransit number, NJ Transit options and how to keep your mom or dad active and social without the car.",
+  "dekM": "Signs it may be time, how to start the talk, and how your parent can get around without a car.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -233,6 +236,7 @@
   "slug": "life-story-memoir-nj",
   "title": "Writing a parent's life story: memoir and legacy projects in NJ",
   "dek": "How memoir interviews work and what they typically cost, how to record your mom or dad yourself, free tools like the StoryCorps App, New Jersey library memoir programs and tips for a parent with memory loss.",
+  "dekM": "How memoir interviews work, what they cost, and how to record your mom or dad yourself.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -304,6 +308,7 @@
  {
   "slug": "senior-centers-bergen-county-nj",
   "title": "Senior centers in Bergen County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Bergen County, NJ: hours and programs",
   "dek": "Bergen County runs ten free senior activity centers with a weekday lunch, and many towns run their own. Here is where they are, how lunch and rides work, and how to make the first visit easier.",
   "hub": "living",
   "kind": "guide",
@@ -425,6 +430,7 @@
   "slug": "senior-centers-essex-county-nj",
   "title": "Senior centers in Essex County, NJ: locations, hours and programs",
   "dek": "Essex County serves lunch at its Cafe in the Parks sites, and towns from Newark to Livingston run their own senior centers. Here is where to go, how lunch and rides work, and how to start.",
+  "dekM": "Essex County's Cafe in the Parks lunch sites and town senior centers, and how to get there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -572,6 +578,7 @@
  {
   "slug": "senior-centers-hudson-county-nj",
   "title": "Senior centers in Hudson County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Hudson County, NJ: hours and programs",
   "dek": "Nearly every Hudson County town runs its own senior program, and free TRANSCEND vans can get you there. Here are the centers we confirmed, plus lunch, rides and first-visit tips.",
   "hub": "living",
   "kind": "guide",
@@ -691,6 +698,7 @@
  {
   "slug": "senior-centers-morris-county-nj",
   "title": "Senior centers in Morris County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Morris County, NJ: hours and programs",
   "dek": "Morris County runs thirteen free lunch sites for people 60 and older, and many towns run their own senior centers and clubs. Here is where they are, how to reserve lunch and how MAPS can get you there.",
   "hub": "living",
   "kind": "guide",
@@ -807,7 +815,9 @@
  {
   "slug": "senior-centers-passaic-county-nj",
   "title": "Senior centers in Passaic County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Passaic County, NJ: hours and programs",
   "dek": "Passaic County runs seven senior nutrition centers with a hot weekday lunch for anyone 60 or older, and towns add their own clubs and classes. Here is where to go and how to get there.",
+  "dekM": "Passaic County's seven senior nutrition centers, with a hot weekday lunch for anyone 60 or older.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -920,6 +930,7 @@
   "slug": "senior-centers-union-county-nj",
   "title": "Senior centers in Union County, NJ: locations, hours and programs",
   "dek": "Union County towns run senior centers from Elizabeth to Summit, and the county's Senior Cafe serves lunch at more than 20 sites. Here is where to go, how to reserve and how to get a ride.",
+  "dekM": "Union County's senior centers and Senior Cafe lunch sites, how to reserve and how to get a ride.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1043,6 +1054,7 @@
  {
   "slug": "senior-centers-sussex-county-nj",
   "title": "Senior centers in Sussex County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Sussex County, NJ: hours and programs",
   "dek": "Sussex County serves senior lunches in Franklin, Vernon and Hopatcong, and towns like Sparta, Newton and Byram run clubs. Here is where to go and how Skylands Ride can get you there.",
   "hub": "living",
   "kind": "guide",
@@ -1130,7 +1142,9 @@
  {
   "slug": "senior-centers-middlesex-county-nj",
   "title": "Senior centers in Middlesex County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Middlesex County, NJ: hours and programs",
   "dek": "Every senior center on Middlesex County's official list, with addresses and phone numbers, plus how the county lunch program and RIDE work.",
+  "dekM": "Every senior center on Middlesex County's official list, with addresses and phone numbers.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1193,7 +1207,9 @@
  {
   "slug": "senior-centers-monmouth-county-nj",
   "title": "Senior centers in Monmouth County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Monmouth County, NJ: hours and programs",
   "dek": "The senior centers on Monmouth County's official list, where to get a hot lunch, and how Ride in Monmouth can get your parent there.",
+  "dekM": "Monmouth County's senior centers, where to get a hot lunch, and how to get a ride there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1269,6 +1285,7 @@
   "slug": "senior-centers-ocean-county-nj",
   "title": "Senior centers in Ocean County, NJ: locations, hours and programs",
   "dek": "Ocean County's senior centers and outreach offices, where to reserve a $3-donation hot lunch, and how town buses and Ocean Ride can get your parent there.",
+  "dekM": "Ocean County's senior centers, where to reserve a hot lunch, and how town buses can get you there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1335,6 +1352,7 @@
  {
   "slug": "senior-centers-somerset-county-nj",
   "title": "Senior centers in Somerset County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Somerset County, NJ: hours and programs",
   "dek": "Somerset County runs six senior centers open to any county resident 60 and older. Here is where they are, how lunch works and how to get a ride.",
   "hub": "living",
   "kind": "guide",
@@ -1394,6 +1412,7 @@
  {
   "slug": "senior-centers-hunterdon-county-nj",
   "title": "Senior centers in Hunterdon County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Hunterdon County, NJ: hours and programs",
   "dek": "Hunterdon County runs one busy Senior Center in Flemington, with group lunches there and in Lebanon. Here is who can join, how lunch works and how The LINK gets you there.",
   "hub": "living",
   "kind": "guide",
@@ -1461,7 +1480,9 @@
  {
   "slug": "senior-centers-warren-county-nj",
   "title": "Senior centers in Warren County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Warren County, NJ: hours and programs",
   "dek": "Warren County's four senior nutrition centers, how the $4-donation lunch works, free virtual exercise classes, and how to book a $1 county ride.",
+  "dekM": "Warren County's four senior nutrition centers, how lunch works, and free virtual exercise classes.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1516,7 +1537,9 @@
  {
   "slug": "senior-centers-mercer-county-nj",
   "title": "Senior centers in Mercer County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Mercer County, NJ: hours and programs",
   "dek": "Mercer County's senior centers and lunch sites, from Trenton to Princeton, with the $1 county lunch and free TRADE rides explained.",
+  "dekM": "Mercer County's senior centers and lunch sites, from Trenton to Princeton, and free rides.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1619,7 +1642,9 @@
  {
   "slug": "senior-centers-burlington-county-nj",
   "title": "Senior centers in Burlington County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Burlington County, NJ: hours and programs",
   "dek": "Where to find senior centers and lunch clubs in Burlington County, who can go, what lunch costs and how to get a ride there with Sen-Han Transit.",
+  "dekM": "Senior centers and lunch clubs in Burlington County, who can go and what lunch costs.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1702,7 +1727,9 @@
  {
   "slug": "senior-centers-camden-county-nj",
   "title": "Senior centers in Camden County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Camden County, NJ: hours and programs",
   "dek": "Camden County's lunch sites and town senior centers, who can go, lunch days and hours, and how SEN-HAN Transit and Cherry Hill's senior bus can help with rides.",
+  "dekM": "Camden County's lunch sites and senior centers, who can go, and how to get a ride there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1797,7 +1824,9 @@
  {
   "slug": "senior-centers-gloucester-county-nj",
   "title": "Senior centers in Gloucester County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Gloucester County, NJ: hours and programs",
   "dek": "Gloucester County's six weekday lunch sites, town senior centers, the $1.25 suggested donation, and how to book a county ride to get there.",
+  "dekM": "Gloucester County's lunch sites and senior centers, and how to book a county ride there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1939,7 +1968,9 @@
  {
   "slug": "senior-centers-cumberland-county-nj",
   "title": "Senior centers in Cumberland County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Cumberland County, NJ: hours and programs",
   "dek": "The county's senior lunch sites from Port Norris to Vineland, who can go, how to sign up and how to ride CATS buses to get there.",
+  "dekM": "Cumberland County's senior lunch sites, who can go, how to sign up and how to ride there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -2014,7 +2045,9 @@
  {
   "slug": "senior-centers-atlantic-county-nj",
   "title": "Senior centers in Atlantic County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Atlantic County, NJ: hours and programs",
   "dek": "All ten Atlantic County senior centers with addresses and phones, the $1 lunch donation, weekend hours in Atlantic City and how to get a ride.",
+  "dekM": "All ten Atlantic County senior centers with addresses and phones, and how lunch works.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -2073,7 +2106,9 @@
  {
   "slug": "senior-centers-cape-may-county-nj",
   "title": "Senior centers in Cape May County, NJ: locations, hours and programs",
+  "seoTitle": "Senior centers in Cape May County, NJ: hours and programs",
   "dek": "Cape May County's senior centers in Villas, North Wildwood, Palermo, Ocean City and Court House, plus how lunch works and how to ride Fare Free Transportation.",
+  "dekM": "Cape May County's senior centers in Villas, North Wildwood, Ocean City and more, plus how lunch works.",
   "hub": "living",
   "kind": "guide",
   "tags": [

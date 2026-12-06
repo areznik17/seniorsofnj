@@ -119,6 +119,7 @@
   "slug": "day-trips-nj",
   "title": "20 easy day trips in New Jersey, region by region",
   "dek": "Lighthouses, gardens, museums and wildlife drives, with honest notes on stairs, walking distances and the best season to go.",
+  "dekM": "Lighthouses, gardens, museums and wildlife drives, with honest notes on stairs and walking.",
   "hub": "things-to-do",
   "kind": "list",
   "tags": [
@@ -278,6 +279,7 @@
   "slug": "learn-something-new",
   "title": "Learn something new after 60: classes and lessons across New Jersey",
   "dek": "From Osher courses at Rutgers to piano lessons in your own living room, here is where older New Jerseyans can keep learning, and why stretching your brain is worth it.",
+  "dekM": "From Osher courses at Rutgers to piano lessons in your living room, ways to keep learning in New Jersey.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -567,7 +569,9 @@
  {
   "slug": "cooking-classes-seniors-nj",
   "title": "Cooking classes for seniors in New Jersey, and easier cooking at home",
+  "seoTitle": "Cooking classes for seniors in NJ and easier cooking at home",
   "dek": "Kitchen safety, food safety, cooking for one or two, tools that are easier on sore hands, and the free and low-cost cooking and nutrition classes open to older adults across New Jersey.",
+  "dekM": "Kitchen safety, cooking for one or two, tools that are easier on sore hands, and free classes.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -688,6 +692,7 @@
   "slug": "tech-help-seniors-nj",
   "title": "Tech help for seniors in New Jersey: free classes and support",
   "dek": "Smartphones, tablets, video calls and patient portals made simpler, plus how to avoid online scams, where to get free tech help across New Jersey and how to lower your internet bill.",
+  "dekM": "Smartphones, tablets, video calls and patient portals made simpler, plus how to avoid online scams.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -804,6 +809,7 @@
   "slug": "volunteering-after-60-nj",
   "title": "Volunteering after 60 in New Jersey: where to start",
   "dek": "AmeriCorps Seniors, AARP Tax-Aide, Medicare counseling, nursing home advocacy, food banks and more: the New Jersey volunteer programs that welcome older adults, how to choose one and how to get there without a car.",
+  "dekM": "Volunteer programs that welcome older adults in New Jersey, and how to pick one and get there.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1039,6 +1045,7 @@
   "slug": "paratransit-access-link-nj",
   "title": "Access Link and county paratransit in New Jersey",
   "dek": "Who qualifies for NJ Transit's Access Link, how to apply, what it costs, the booking and no-show rules, and how county senior transportation differs.",
+  "dekM": "Who qualifies for NJ Transit's Access Link, how to apply, what it costs and how booking works.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1115,6 +1122,7 @@
   "slug": "pets-and-seniors-nj",
   "title": "Pets and older adults in New Jersey: costs, help and planning",
   "dek": "The health upsides and fall risks of pets, New Jersey's $10 spay and neuter program, pet rights in senior housing, and how to plan for a pet's care.",
+  "dekM": "The health upsides and fall risks of pets, low-cost spay and neuter, and pet rights in senior housing.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1202,6 +1210,7 @@
   "slug": "nj-older-adults-by-county",
   "title": "Older adults in New Jersey by county: the numbers",
   "dek": "How many people 65 and older live in each of New Jersey's 21 counties, how many live alone and how many live in poverty, from the newest Census Bureau estimates.",
+  "dekM": "How many people 65 and older live in each New Jersey county, and how many live alone.",
   "hub": "living",
   "kind": "guide",
   "tags": [
@@ -1286,6 +1295,7 @@
   "slug": "senior-transportation-essex-county-nj",
   "title": "Senior transportation in Essex County, NJ: rides and paratransit",
   "dek": "Essex County's own ride service, the town senior buses we confirmed, Access Link, NJ Transit senior fares, and how to get a parent to dialysis or the doctor without driving.",
+  "dekM": "Essex County's ride service, town senior buses, Access Link and NJ Transit senior fares.",
   "hub": "living",
   "kind": "guide",
   "tags": [

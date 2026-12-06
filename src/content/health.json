@@ -292,6 +292,7 @@
   "slug": "healthy-aging-nj",
   "title": "Staying well in New Jersey: falls, checkups, hearing and more",
   "dek": "Free balance classes, the Medicare checkups you are already paying for, cheaper hearing aids, and where to turn in a heat wave or a hard month. A practical wellness guide for New Jerseyans 60 and up.",
+  "dekM": "Free balance classes, the Medicare checkups you already pay for, and other easy wins for aging well.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -743,6 +744,7 @@
   "slug": "fall-prevention-nj",
   "title": "Preventing falls at home for seniors in New Jersey",
   "dek": "A home safety checklist, free balance classes through New Jersey's county offices on aging, what to ask your doctor, what to do after a fall and who can help pay for grab bars or a ramp.",
+  "dekM": "A home safety checklist, free balance classes through county offices on aging, and what to ask the doctor.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -861,7 +863,9 @@
  {
   "slug": "chair-yoga-seniors-nj",
   "title": "Chair yoga for seniors in New Jersey: benefits, safety and classes",
+  "seoTitle": "Chair yoga for seniors in NJ: benefits, safety and classes",
   "dek": "What chair yoga is, what the research says, who should check with a doctor first, a gentle routine to try at home, and where to find classes across New Jersey.",
+  "dekM": "What chair yoga is, who should check with a doctor first, and a gentle routine to try at home.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -965,6 +969,7 @@
   "slug": "exercise-at-home-seniors-nj",
   "title": "Exercise at home for seniors in New Jersey: a safe weekly plan",
   "dek": "How much activity older adults need, simple strength, balance and stretching moves for home, a sample week, when to stop, and what Medicare and New Jersey programs cover.",
+  "dekM": "How much activity older adults need, plus simple strength, balance and stretching moves for home.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1081,6 +1086,7 @@
   "slug": "active-after-surgery-nj",
   "title": "Staying active and engaged at home after surgery or rehab in NJ",
   "dek": "How Medicare covers therapy at home and at the clinic, how to stick with the therapist's plan, prevent a fall and keep the mind busy during recovery, and who in New Jersey can help.",
+  "dekM": "How Medicare covers therapy at home and at the clinic, and how to stay safe and on track after surgery.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1228,6 +1234,7 @@
   "slug": "hospice-vs-palliative-care-nj",
   "title": "Hospice vs. palliative care in NJ: what Medicare covers",
   "dek": "How hospice and palliative care differ, who qualifies for Medicare's hospice benefit, what families pay, and how to check and choose a hospice in New Jersey.",
+  "dekM": "How hospice and palliative care differ, who qualifies for Medicare hospice, and what families pay.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1343,6 +1350,7 @@
   "slug": "memory-screening-nj",
   "title": "Free memory screening in NJ: where to go and what comes next",
   "dek": "Where older adults in New Jersey can get a free memory screening, what Medicare covers, what a screening can and cannot tell you, what happens after a worrying result and how to bring it up with a parent.",
+  "dekM": "Where to get a free memory screening in New Jersey, what Medicare covers, and what a screening can tell you.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1534,6 +1542,7 @@
   "slug": "free-eye-exams-glasses-nj",
   "title": "Free and low-cost eye exams and glasses for seniors in NJ",
   "dek": "What Medicare covers for eyes, how Medicare Advantage and NJ FamilyCare help, and where to find a no-cost eye exam, free glasses and low vision services in New Jersey.",
+  "dekM": "What Medicare covers for eyes, and where older adults in New Jersey can find a no-cost exam or glasses.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1677,6 +1686,7 @@
   "slug": "hospice-care-nj",
   "title": "Hospice care in New Jersey: how to find it and pay for it",
   "dek": "How to find and check a hospice anywhere in NJ, what the Care Compare scores mean, who pays, the four levels of care, and how to switch or complain.",
+  "dekM": "How to find and check a hospice anywhere in New Jersey, what the ratings mean and who pays.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1780,6 +1790,7 @@
   "slug": "hospice-essex-county-nj",
   "title": "Hospice care in Essex County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Newark, Montclair, Livingston, the Oranges and the rest of Essex County, where inpatient hospice is close by, and how to get started from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Newark, Montclair, Livingston and the rest of Essex County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1976,6 +1987,7 @@
   "slug": "palliative-care-nj",
   "title": "Palliative care in New Jersey: where to get it and who pays",
   "dek": "How to get a palliative care referral for a parent, the kinds of programs in New Jersey, NJ FamilyCare's new home palliative benefit, and what Medicare pays.",
+  "dekM": "How to get a palliative care referral for a parent, and the kinds of programs in New Jersey.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2076,6 +2088,7 @@
   "slug": "adaptive-equipment-nj",
   "title": "Adaptive equipment and assistive technology for seniors in NJ",
   "dek": "Walkers, shower chairs, magnifiers and more: what helps at home, what Medicare and NJ FamilyCare pay for, and where New Jersey families can try or borrow equipment.",
+  "dekM": "Walkers, shower chairs, magnifiers and more: what helps at home and what Medicare and NJ FamilyCare pay for.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2216,6 +2229,7 @@
   "slug": "rehab-after-hospital-nj",
   "title": "Rehab after a hospital stay in NJ: Medicare's skilled care rules",
   "dek": "The 3-day rule, what you pay from day 21, what counts as skilled care, how to pick a rehab in New Jersey and how to appeal when the facility says Medicare will stop paying.",
+  "dekM": "The 3-day rule, what you pay from day 21, and how to pick a rehab in New Jersey.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2440,6 +2454,7 @@
   "slug": "vaccines-after-65-nj",
   "title": "Vaccines after 65 in New Jersey: what Medicare covers",
   "dek": "Flu, COVID-19, RSV, shingles, pneumonia and Tdap: which shots the CDC recommends after 65, whether Part B or Part D pays, and where to get them in New Jersey.",
+  "dekM": "Flu, COVID-19, RSV, shingles, pneumonia and Tdap: which shots are recommended after 65 and who pays.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2548,6 +2563,7 @@
   "slug": "depression-loneliness-seniors-nj",
   "title": "Depression and loneliness in older adults: help in New Jersey",
   "dek": "How depression shows up in a parent, how loneliness fits in, what Medicare pays for, and the New Jersey lines to call.",
+  "dekM": "How depression and loneliness show up in a parent, what Medicare pays for, and who to call.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2652,6 +2668,7 @@
   "slug": "sleep-older-adults-nj",
   "title": "Sleep problems in older adults: causes and what helps in NJ",
   "dek": "Why sleep changes with age, how Medicare handles sleep tests and CPAP, which sleep aids to question, and what actually helps.",
+  "dekM": "Why sleep changes with age, how Medicare handles sleep tests and CPAP, and what actually helps.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2860,6 +2877,7 @@
   "slug": "hospice-bergen-county-nj",
   "title": "Hospice care in Bergen County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Hackensack, Paramus, Fort Lee, Ridgewood and the rest of Bergen County, the residential hospice in Saddle River, and how to get started from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Hackensack, Paramus, Ridgewood and the rest of Bergen County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3028,6 +3046,7 @@
   "slug": "hospice-morris-county-nj",
   "title": "Hospice care in Morris County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Morristown, Parsippany, Randolph, Denville and the rest of Morris County, where inpatient hospice is, and how to start care from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Morristown, Parsippany, Denville and the rest of Morris County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3208,6 +3227,7 @@
   "slug": "hospice-passaic-county-nj",
   "title": "Hospice care in Passaic County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Paterson, Wayne, Clifton, West Milford and the rest of Passaic County, where to find inpatient care nearby, and how to start from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Paterson, Wayne, Clifton and the rest of Passaic County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3372,6 +3392,7 @@
   "slug": "hearing-loss-dementia-risk",
   "title": "Hearing loss and dementia risk: what NJ families should know",
   "dek": "What the 2024 Lancet Commission and the ACHIEVE trial actually found about hearing loss and dementia, what Medicare covers, and how New Jersey helps pay for hearing aids.",
+  "dekM": "What the research really found about hearing loss and dementia, and how New Jersey helps pay for hearing aids.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3604,6 +3625,7 @@
   "slug": "diabetes-supplies-medicare-nj",
   "title": "Diabetes supplies and Medicare in New Jersey: what's covered",
   "dek": "Meters, strips, CGMs, insulin and shoes: what Medicare Part B and Part D pay for, where PAAD fits in, and the free diabetes services many older adults miss.",
+  "dekM": "Meters, strips, CGMs, insulin and shoes: what Medicare pays for and where PAAD fits in.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3728,6 +3750,7 @@
   "slug": "nutrition-after-70-nj",
   "title": "Eating well after 70: nutrition help in New Jersey",
   "dek": "What older adults need more of, why appetite fades, when Medicare pays for a dietitian, and the meals and food benefits New Jersey offers adults 60 and older.",
+  "dekM": "What older adults need more of, why appetite fades, and when Medicare pays for a dietitian.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -3852,6 +3875,7 @@
   "slug": "advance-directive-nj",
   "title": "Advance directives in New Jersey: forms, witnesses and storage",
   "dek": "New Jersey's free advance directive forms let your parent name a health care representative and spell out treatment wishes. Here is what each section asks, how to sign it, where to keep it and how to change it.",
+  "dekM": "New Jersey's free advance directive forms, what each section asks and how to sign and keep it.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -4463,6 +4487,7 @@
   "slug": "medication-management-seniors",
   "title": "Managing many medications: help for older adults in NJ",
   "dek": "A pharmacist review through the Medicare drug plan, a list that works, the right pill box, and where to drop old medicines in New Jersey.",
+  "dekM": "A pharmacist review, a medication list that works, the right pill box and where to drop old medicines.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -4646,6 +4671,7 @@
   "slug": "alzheimers-new-drugs-nj",
   "title": "Leqembi and Kisunla in NJ: new Alzheimer's drugs and Medicare",
   "dek": "Who qualifies for the new anti-amyloid Alzheimer's drugs, what Medicare's registry rule means for your parent, the ARIA risk and MRI schedule, list prices, and the questions to ask a New Jersey memory specialist.",
+  "dekM": "Who qualifies for the new Alzheimer's drugs and what Medicare's rules mean for your parent.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -4766,6 +4792,7 @@
   "slug": "dementia-diagnosis-nj",
   "title": "Getting a dementia diagnosis in New Jersey: the steps",
   "dek": "How a dementia evaluation works, from the first doctor visit to brain scans and specialists, what Original Medicare pays for each test, the closest research centers to New Jersey, and how to prepare your mom or dad.",
+  "dekM": "How a dementia evaluation works, from the first doctor visit to brain scans and specialists.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -4866,6 +4893,7 @@
   "slug": "parkinsons-resources-nj",
   "title": "Parkinson's disease resources in New Jersey",
   "dek": "The New Jersey APDA center, the Parkinson's Foundation Helpline and nearby Centers of Excellence, what Medicare covers for therapy and deep brain stimulation, help for veterans, and safety steps for families.",
+  "dekM": "Parkinson's help in New Jersey: the APDA center, a free helpline and nearby Centers of Excellence.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -4974,6 +5002,7 @@
   "slug": "copd-resources-nj",
   "title": "Living with COPD in New Jersey: oxygen, rehab and help",
   "dek": "What Medicare pays for pulmonary rehab and home oxygen, where to get free help quitting, how to follow NJ air quality alerts, and support for families.",
+  "dekM": "What Medicare pays for pulmonary rehab and home oxygen, and where to get free help quitting.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5094,6 +5123,7 @@
   "slug": "heart-failure-nj",
   "title": "Heart failure in older adults: care and Medicare in NJ",
   "dek": "The warning signs families should watch, salt and fluid limits, Medicare's cardiac rehab rules, help at home after a hospital stay, and when palliative care fits.",
+  "dekM": "The warning signs to watch, salt and fluid limits, and Medicare's cardiac rehab rules.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5214,6 +5244,7 @@
   "slug": "cancer-support-seniors-nj",
   "title": "Cancer support for older adults in New Jersey",
   "dek": "Free screening through NJCEED, what Medicare pays for treatment, finding a cancer center, free rides from the American Cancer Society, and help for caregivers.",
+  "dekM": "Free screening, what Medicare pays for treatment, finding a cancer center and getting free rides.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5565,6 +5596,7 @@
   "slug": "medication-list-printable",
   "title": "Free printable medication list for older adults in NJ",
   "dek": "A one-page medication record for your mom or dad: every medicine, dose, reason, prescriber and start date, plus supplements and allergies. How to fill it in, when to update it, and how to get rid of old pills in New Jersey.",
+  "dekM": "A one-page record of every medicine your mom or dad takes, with dose, reason and prescriber.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5641,6 +5673,7 @@
   "slug": "rehab-after-hospital-essex-county-nj",
   "title": "Short-term rehab after a hospital stay in Essex County, NJ",
   "dek": "Where Essex County patients go for rehab after the hospital, how Kessler and other inpatient rehab hospitals differ from nursing home rehab, Medicare's 2026 costs and what to ask the case manager.",
+  "dekM": "Where Essex County patients go for rehab after the hospital, and how the rehab hospitals differ.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5757,6 +5790,7 @@
   "slug": "therapy-counseling-older-adults-nj",
   "title": "Finding a therapist or counselor for an older adult in NJ",
   "dek": "How Medicare pays for talk therapy after 65, which therapists can take it, video visits from home, and the New Jersey lines that lead to public and low-cost counseling.",
+  "dekM": "How Medicare pays for talk therapy after 65, which therapists take it, and video visits from home.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -5894,6 +5928,7 @@
   "slug": "hospice-burlington-county-nj",
   "title": "Hospice care in Burlington County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Mount Laurel, Willingboro, Mount Holly, Bordentown and the rest of Burlington County, the inpatient hospice center in Mount Holly, and how to start care from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Mount Laurel, Willingboro and the rest of Burlington County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6054,6 +6089,7 @@
   "slug": "hospice-camden-county-nj",
   "title": "Hospice care in Camden County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Cherry Hill, Camden, Gloucester Township, Haddonfield and the rest of Camden County, the inpatient hospice center in Voorhees, and how to start care from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Cherry Hill, Camden and the rest of Camden County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6222,6 +6258,7 @@
   "slug": "hospice-hudson-county-nj",
   "title": "Hospice care in Hudson County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Jersey City, Hoboken, Bayonne, North Bergen, Union City and the rest of Hudson County, and what to ask about care in an apartment.",
+  "dekM": "The Medicare-certified hospices that serve Jersey City, Hoboken, Bayonne and the rest of Hudson County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6386,6 +6423,7 @@
   "slug": "hospice-mercer-county-nj",
   "title": "Hospice care in Mercer County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Trenton, Princeton, Hamilton, Lawrence and the rest of Mercer County, where to find hospice care outside the home, and how to start from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Trenton, Princeton, Hamilton and the rest of Mercer County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6558,6 +6596,7 @@
   "slug": "hospice-middlesex-county-nj",
   "title": "Hospice care in Middlesex County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve New Brunswick, Edison, Monroe, Perth Amboy and the rest of Middlesex County, with phone numbers and how to start care from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve New Brunswick, Edison and the rest of Middlesex County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6738,6 +6777,7 @@
   "slug": "hospice-monmouth-county-nj",
   "title": "Hospice care in Monmouth County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Freehold, Red Bank, Middletown, Asbury Park and the rest of Monmouth County, what to ask on the first call, and how to start care.",
+  "dekM": "The Medicare-certified hospices that serve Freehold, Red Bank and the rest of Monmouth County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -6898,6 +6938,7 @@
   "slug": "hospice-ocean-county-nj",
   "title": "Hospice care in Ocean County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Toms River, Lakewood, Brick, Manchester, Manahawkin and the rest of Ocean County, with phone numbers and how to start care.",
+  "dekM": "The Medicare-certified hospices that serve Toms River, Lakewood, Brick and the rest of Ocean County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -7066,6 +7107,7 @@
   "slug": "hospice-somerset-county-nj",
   "title": "Hospice care in Somerset County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Somerville, Bridgewater, Franklin, Hillsborough, Basking Ridge and the rest of Somerset County, the three based here, and how to start care from a hospital bed.",
+  "dekM": "The Medicare-certified hospices that serve Somerville, Bridgewater and the rest of Somerset County.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -7246,6 +7288,7 @@
   "slug": "hospice-union-county-nj",
   "title": "Hospice care in Union County, NJ: who serves your town",
   "dek": "The Medicare-certified hospices that serve Elizabeth, Union, Summit, Plainfield and the rest of Union County, plus Peggy's House, inpatient care at Overlook and how to start.",
+  "dekM": "The Medicare-certified hospices that serve Elizabeth, Summit, Plainfield and the rest of Union County.",
   "hub": "health",
   "kind": "guide",
   "tags": [

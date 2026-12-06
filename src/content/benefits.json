@@ -91,6 +91,7 @@
   "slug": "prescription-and-bill-help",
   "title": "PAAD, Senior Gold and Medicare help: how NJ seniors save",
   "dek": "One New Jersey application can cut your prescription copays to $5, pay your Medicare premium and add $225 a year for utilities. Here is who qualifies in 2026.",
+  "dekM": "One New Jersey application can cut prescription copays to $5 and help with Medicare and utilities.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -267,6 +268,7 @@
   "slug": "food-and-utility-help",
   "title": "Food and utility help for New Jersey seniors: where to start",
   "dek": "SNAP, senior meals, farmers market benefits, heating aid and free weatherization can all ease a tight budget. Here is how each works and how to apply this season.",
+  "dekM": "SNAP, senior meals, heating aid and free weatherization: how each works and how to apply.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -383,6 +385,7 @@
   "slug": "veterans-benefits-seniors-nj",
   "title": "Benefits for older veterans in New Jersey",
   "dek": "Tax breaks, VA pension with Aid and Attendance, veterans homes and burial benefits for older New Jersey veterans and surviving spouses.",
+  "dekM": "Tax breaks, VA pension, veterans homes and burial benefits for older New Jersey veterans.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -518,6 +521,7 @@
   "slug": "elder-law-attorney-nj",
   "title": "How to find an elder law attorney in New Jersey",
   "dek": "What elder law attorneys do, when your family needs one, county bar referral numbers, free legal help for older adults, and the questions to ask before you hire.",
+  "dekM": "What elder law attorneys do, when your family needs one, and where to find free legal help.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -626,6 +630,7 @@
   "slug": "long-term-care-insurance-nj",
   "title": "Long-term care insurance in New Jersey: claims and appeals",
   "dek": "How long-term care insurance works, when a policy starts paying, how to file a claim for a parent, what New Jersey's Long-Term Care Partnership does for Medicaid, how to appeal a denial and how to find a lost policy.",
+  "dekM": "How long-term care insurance works, when a policy starts paying, and how to file a claim for a parent.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -793,6 +798,7 @@
   "slug": "senior-property-tax-deduction-nj",
   "title": "The $250 senior property tax deduction in NJ: who qualifies",
   "dek": "Homeowners 65 and older, or disabled, with very low income can take $250 a year off their New Jersey property tax bill. Here is how the $10,000 income limit works, how to file Form PTD with your town, and the March 1 form that keeps it.",
+  "dekM": "Homeowners 65 and older with very low income can take $250 a year off their property tax bill.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -880,6 +886,7 @@
   "slug": "social-security-offices-nj",
   "title": "Social Security offices in NJ: appointments and online help",
   "dek": "How to find your Social Security office in New Jersey, make an appointment, skip the trip online, what to bring, and how to help a parent with forms and payees.",
+  "dekM": "How to find your Social Security office in New Jersey, book an appointment or skip the trip online.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1301,6 +1308,7 @@
   "slug": "nj-pension-retirement-pers-tpaf",
   "title": "Retiring with a New Jersey state pension: PERS, TPAF and PFRS",
   "dek": "How to apply through MBOS, what your tier means, the nine PERS and TPAF payment options, keeping state retiree health coverage with Medicare, and the rules on going back to work.",
+  "dekM": "How to apply for a PERS or TPAF pension through MBOS, what your tier means and your payment options.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1389,6 +1397,7 @@
   "slug": "medigap-plans-nj",
   "title": "Medigap plans in New Jersey: costs, enrollment and switching",
   "dek": "Which Medigap letters are sold in New Jersey, what they cost on the state's 2026 rate chart, how companies raise prices, and how to switch plans or add Part D without losing coverage.",
+  "dekM": "Which Medigap plans are sold in New Jersey, what they cost, and when you can switch.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1588,6 +1597,7 @@
   "slug": "homeowners-insurance-seniors-nj",
   "title": "Homeowners and flood insurance for older NJ homeowners",
   "dek": "What a standard policy covers, why flood needs its own policy, the FAIR Plan as a last resort, and what to do when a parent's house sits empty.",
+  "dekM": "What a standard home policy covers, why flood needs its own policy, and the FAIR Plan as a last resort.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1683,6 +1693,7 @@
   "slug": "auto-insurance-seniors-nj",
   "title": "Car insurance for older drivers in New Jersey",
   "dek": "What New Jersey requires in 2026, why Medicare changes your PIP choice, the defensive driving discount, and what to do with the policy when a parent stops driving.",
+  "dekM": "What New Jersey requires, why Medicare changes your PIP choice, and the defensive driving discount.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1771,6 +1782,7 @@
   "slug": "unclaimed-property-nj",
   "title": "How to find unclaimed money in New Jersey",
   "dek": "Search New Jersey's unclaimed property list for free, claim money for yourself or a parent who died, and check the federal and insurance databases most families miss.",
+  "dekM": "Search New Jersey's unclaimed property list for free and claim money for yourself or a parent who died.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -1986,6 +1998,7 @@
   "slug": "managing-parents-money-nj",
   "title": "Managing a parent's money in New Jersey: a practical guide",
   "dek": "Bill paying, joint accounts, trusted contacts, Social Security and VA payees, spotting exploitation and keeping records for Medicaid.",
+  "dekM": "Bill paying, joint accounts, payees and records: how to help manage a parent's money safely.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -2110,6 +2123,7 @@
   "slug": "paying-for-long-term-care-nj",
   "title": "Paying for long-term care in New Jersey: a planning guide",
   "dek": "How families combine savings, insurance, veterans benefits, home equity and Medicaid, with the 2026 look-back, income and spousal rules that shape every plan.",
+  "dekM": "How families combine savings, insurance, veterans benefits, home equity and Medicaid to pay for care.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -2543,6 +2557,7 @@
   "slug": "banking-help-older-parents-nj",
   "title": "Banking safety for older parents in NJ: tools banks offer",
   "dek": "Alerts, view-only access, trusted contacts and convenience signers can protect a parent's savings without taking control away. What to ask for and what to do after fraud.",
+  "dekM": "Bank tools that protect a parent's savings without taking control away, and what to do after fraud.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -2659,6 +2674,7 @@
   "slug": "probate-nj",
   "title": "Probate in New Jersey: how the Surrogate process works",
   "dek": "A step by step guide to probate at the county Surrogate's Court, from the ten day wait to the Notice of Probate, small estate affidavits, fees and the executor's duties.",
+  "dekM": "A step by step guide to probate at the county Surrogate's Court, from the ten day wait onward.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -2830,6 +2846,7 @@
   "slug": "leaving-nj-retirement",
   "title": "Leaving New Jersey in retirement: taxes, domicile and benefits",
   "dek": "What changes when an older adult moves out of New Jersey: how the state decides residency, the move year tax return, selling the house, and the senior benefits you give up.",
+  "dekM": "What changes when an older adult moves out of New Jersey, from residency rules to the move year tax return.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -3322,6 +3339,7 @@
   "slug": "utility-shutoff-protection-nj",
   "title": "Utility shutoff protection in NJ: winter rules and payment help",
   "dek": "Who the Winter Termination Program covers, the rules every utility must follow before a shutoff, how a doctor's letter buys time, and where to find money for a past-due bill.",
+  "dekM": "Who the Winter Termination Program covers and the rules every utility must follow before a shutoff.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -3551,6 +3569,7 @@
   "slug": "probate-essex-county-nj",
   "title": "Probate in Essex County, NJ: the Surrogate's office",
   "dek": "Where the Essex County Surrogate's Court is, what to bring, the posted fees, and what Essex executors and families handle after the appointment.",
+  "dekM": "Where the Essex County Surrogate's Court is, what to bring and what the fees are.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -3659,6 +3678,7 @@
   "slug": "property-tax-appeal-essex-county-nj",
   "title": "How to appeal property taxes in Essex County, NJ",
   "dek": "The Essex County Board of Taxation's address, deadlines, filing rules and fees, plus the 2027 Chapter 123 ratio for all 22 Essex towns. For older homeowners and the families helping them.",
+  "dekM": "How to appeal a property tax assessment in Essex County: deadlines, filing rules and fees.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [

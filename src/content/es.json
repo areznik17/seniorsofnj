@@ -93,6 +93,7 @@
   "slug": "ayuda-recetas-y-facturas-nj",
   "title": "PAAD, Senior Gold y Medicare: cómo ahorrar en NJ",
   "dek": "Una sola solicitud de Nueva Jersey puede bajar sus copagos de recetas a $5, pagar su prima de Medicare y darle $225 al año para servicios públicos. Aquí le explicamos quién califica en 2026.",
+  "dekM": "Una sola solicitud de Nueva Jersey puede bajar sus copagos de recetas a $5.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -183,6 +184,7 @@
   "slug": "ayuda-comida-y-servicios-nj",
   "title": "Ayuda con comida y servicios públicos para mayores en NJ",
   "dek": "SNAP, comidas para mayores, beneficios para mercados agrícolas, ayuda con la calefacción y climatización gratuita pueden aliviar un presupuesto apretado. Cómo funciona cada programa y cómo solicitarlo esta temporada.",
+  "dekM": "SNAP, comidas para mayores y beneficios para mercados agrícolas en Nueva Jersey.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -590,6 +592,7 @@
   "slug": "seguro-social-2027",
   "title": "Seguro Social 2027: el aumento del 3.6% y lo que significa en NJ",
   "dek": "Los cheques suben en enero, pero Medicare, el límite de ganancias y la edad a la que usted reclama afectan lo que realmente le queda. Además, cómo Nueva Jersey cobra impuestos sobre los ingresos de jubilación.",
+  "dekM": "Los cheques suben en enero, pero Medicare y otros factores afectan lo que realmente le queda.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [
@@ -680,6 +683,7 @@
   "slug": "agencia-cuidado-en-casa-nj",
   "title": "Cómo elegir una agencia de cuidado en casa en Nueva Jersey",
   "dek": "Qué exige la ley de Nueva Jersey a las agencias de cuidado en casa, cómo verificar una licencia, cuánto cuesta y qué preguntar antes de contratar.",
+  "dekM": "Qué exige Nueva Jersey a las agencias de cuidado en casa y cómo verificar una licencia.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1078,6 +1082,7 @@
   "slug": "prevenir-caidas-nj",
   "title": "Cómo prevenir caídas en casa: guía para Nueva Jersey",
   "dek": "Una lista para revisar la casa, clases gratis de equilibrio por medio de las oficinas del condado, qué preguntarle al médico, qué hacer después de una caída y quién ayuda a pagar barras de apoyo o una rampa.",
+  "dekM": "Una lista para revisar la casa y clases gratis de equilibrio por medio de su condado.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1175,6 +1180,7 @@
   "slug": "costo-cuidado-mayores-nj",
   "title": "¿Cuánto cuesta el cuidado de personas mayores en Nueva Jersey?",
   "dek": "Lo que cuestan el cuidado en casa, el centro de día, la residencia asistida y el hogar de ancianos en Nueva Jersey, según los datos más recientes, y cómo ayudan Medicaid MLTSS y JACC.",
+  "dekM": "Lo que cuesta cada tipo de cuidado para mayores en Nueva Jersey y cómo pagan las familias.",
   "hub": "home",
   "kind": "guide",
   "tags": [
@@ -1265,6 +1271,7 @@
   "slug": "apoyo-demencia-nj",
   "title": "Demencia en la familia: ayuda y apoyo en Nueva Jersey",
   "dek": "Líneas de ayuda en español, grupos de apoyo, centros de día, respiro, seguridad y los papeles legales que conviene firmar pronto, para familias de Nueva Jersey que viven con Alzheimer u otra demencia.",
+  "dekM": "Líneas de ayuda en español, grupos de apoyo, centros de día y respiro para cuidadores.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1363,6 +1370,7 @@
   "slug": "como-elegir-ayuda-en-casa-nj",
   "title": "Cómo verificar a quien entra a la casa de su mamá o papá en NJ",
   "dek": "Ayudantes, técnicos, instructores y maestros: cómo revisar una licencia o un registro en Nueva Jersey, qué cubre de verdad una verificación de antecedentes, qué preguntar sobre seguros y referencias, cómo pagar sin riesgos y qué hacer si algo no le parece bien.",
+  "dekM": "Cómo revisar la licencia o el registro de ayudantes, técnicos e instructores en Nueva Jersey.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1461,6 +1469,7 @@
   "slug": "musica-y-demencia-nj",
   "title": "Música y demencia: guía práctica para familias de Nueva Jersey",
   "dek": "Lo que dicen de verdad los estudios sobre la música y la pérdida de memoria, cómo armar una lista de canciones que funcione, cuándo buscar a un musicoterapeuta certificado, cuánto cuesta en el norte de Nueva Jersey y cómo aprovechar las visitas en casa.",
+  "dekM": "Lo que dicen los estudios sobre la música y la pérdida de memoria, y cómo armar una lista.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1559,6 +1568,7 @@
   "slug": "grupos-apoyo-cuidadores-nj",
   "title": "Grupos de apoyo para cuidadores en Nueva Jersey: no está solo",
   "dek": "Grupos gratis para familias que cuidan a alguien con demencia, Parkinson, un derrame cerebral o una enfermedad larga, en persona, por internet y por teléfono, con las opciones en español, los programas del condado y consejos para escoger el grupo que le sirva.",
+  "dekM": "Grupos gratis para familias que cuidan a alguien con demencia, Parkinson o una enfermedad larga.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1685,6 +1695,7 @@
   "slug": "cuidados-hospicio-nj",
   "title": "Cuidados de hospicio en Nueva Jersey: cómo encontrarlos y pagarlos",
   "dek": "Cómo encontrar y revisar un hospicio en cualquier parte de NJ, qué significan las calificaciones de Care Compare, quién paga, los cuatro niveles de cuidado y cómo cambiar de hospicio o presentar una queja.",
+  "dekM": "Cómo encontrar y revisar un hospicio en Nueva Jersey, qué significan las calificaciones y quién paga.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -1794,6 +1805,7 @@
   "slug": "vida-asistida-nj",
   "title": "Vida asistida en Nueva Jersey: costos, reglas y cómo escoger",
   "dek": "Qué le exige Nueva Jersey a una residencia de vida asistida, cuánto cuesta, cuándo ayuda Medicaid y cómo revisar un lugar antes de que su mamá o su papá se mude.",
+  "dekM": "Qué le exige Nueva Jersey a una residencia de vida asistida y cuánto cuesta.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2170,6 +2182,7 @@
   "slug": "actas-de-defuncion-nj",
   "title": "Cómo obtener un acta de defunción en Nueva Jersey",
   "dek": "Quién la presenta, quién puede pedir copias certificadas, cuánto cuestan, cuántas pedir y cómo corregir un error o una causa de muerte marcada como pendiente.",
+  "dekM": "Quién presenta el acta de defunción, quién puede pedir copias y cuánto cuestan.",
   "hub": "home",
   "kind": "guide",
   "tags": [
@@ -2299,6 +2312,7 @@
   "slug": "rehabilitacion-despues-hospital-nj",
   "title": "Rehabilitación después del hospital en NJ: las reglas de Medicare",
   "dek": "La regla de los 3 días, lo que se paga desde el día 21, qué cuenta como cuidado especializado, cómo elegir un centro en Nueva Jersey y cómo apelar cuando le dicen que Medicare dejará de pagar.",
+  "dekM": "La regla de los 3 días, lo que se paga desde el día 21 y cómo elegir un centro.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2413,6 +2427,7 @@
   "slug": "medicare-parte-d-2027-nj",
   "title": "Planes de la Parte D de Medicare en NJ para 2027: costos y opciones",
   "dek": "Nueva Jersey tiene 11 planes independientes de medicamentos para 2027, un tope de gastos de $2,400 y precios más bajos para 15 medicamentos. Así puede comparar planes para su papá o su mamá, y así encajan PAAD, Senior Gold y Extra Help.",
+  "dekM": "Los planes de medicamentos de Medicare en Nueva Jersey para 2027 y cómo comparar.",
   "hub": "health",
   "kind": "guide",
   "tags": [
@@ -2527,6 +2542,7 @@
   "slug": "pagar-cuidado-largo-plazo-nj",
   "title": "Cómo pagar el cuidado a largo plazo en Nueva Jersey: guía para planear",
   "dek": "Cómo combinan las familias los ahorros, los seguros, los beneficios de veteranos, el valor de la casa y Medicaid, con las reglas de 2026 sobre la revisión de cinco años, los ingresos y los cónyuges que pesan en cada plan.",
+  "dekM": "Cómo combinan las familias ahorros, seguros, beneficios y Medicaid para pagar el cuidado.",
   "hub": "benefits",
   "kind": "guide",
   "tags": [

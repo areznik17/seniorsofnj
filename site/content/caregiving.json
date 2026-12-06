@@ -3,6 +3,7 @@
   "slug": "first-conversation-about-care",
   "title": "How to talk with a parent about getting help at home",
   "dek": "A practical guide for adult children in New Jersey: the signs it is time, how to open the conversation, what to avoid, and the first calls to make.",
+  "dekM": "For adult children: the signs it is time, how to open the conversation, and what to avoid.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -182,6 +183,7 @@
   "slug": "aging-in-place-nj",
   "title": "Aging in place in NJ: making your home safe and comfortable",
   "dek": "Room by room changes, what they cost, who can help pay and how to hire a contractor safely in New Jersey, from split-levels to shore condos.",
+  "dekM": "Room by room changes, what they cost, who can help pay and how to hire a contractor safely.",
   "hub": "home",
   "kind": "guide",
   "tags": [
@@ -269,6 +271,7 @@
   "slug": "estate-planning-nj",
   "title": "Estate planning basics for New Jersey seniors",
   "dek": "Wills, powers of attorney, advance directives, POLST, inheritance tax and probate, explained in plain English for New Jersey families.",
+  "dekM": "Wills, powers of attorney, advance directives and probate, in plain English for New Jersey families.",
   "hub": "home",
   "kind": "guide",
   "tags": [
@@ -495,6 +498,7 @@
   "slug": "get-paid-caregiver-nj",
   "title": "Can I get paid to care for my parent in New Jersey?",
   "dek": "NJ FamilyCare's Personal Preference Program, VA programs, insurance and private agreements can pay a son or daughter for care. Here is who qualifies and where to start.",
+  "dekM": "How a son or daughter can get paid to care for a parent in New Jersey, and who qualifies.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -682,6 +686,7 @@
   "slug": "parent-living-alone-nj",
   "title": "Is your parent still safe living alone in New Jersey?",
   "dek": "The warning signs to watch for, how to raise the subject, who can assess your parent, what help at home costs in New Jersey and a step-by-step plan for what comes next.",
+  "dekM": "The warning signs to watch for, how to raise the subject, and who can assess your parent.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1017,6 +1022,7 @@
   "slug": "music-and-dementia-nj",
   "title": "Music and dementia: a practical guide for New Jersey families",
   "dek": "What the research really says about music and memory loss, how to build a playlist that works, when to bring in a board-certified music therapist, what it costs in North Jersey and how to make a home visit go well.",
+  "dekM": "What the research says about music and memory loss, and how to build a playlist that works.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1116,6 +1122,7 @@
   "slug": "vetting-in-home-help-nj",
   "title": "How to vet someone coming into your parent's home in New Jersey",
   "dek": "Aides, handymen, instructors and tutors: how to check a New Jersey license or registration, what background checks really cover, what to ask about insurance and references, how to pay safely and what to do if something feels wrong.",
+  "dekM": "How to check a New Jersey license or registration for aides, handymen, instructors and tutors.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1208,6 +1215,7 @@
   "slug": "caregiver-support-groups-nj",
   "title": "Caregiver support groups in New Jersey: where to find your people",
   "dek": "Free groups for families caring for someone with dementia, Parkinson's, stroke or a long illness, in person, online and by phone, plus county and faith-based programs and tips for choosing a group that fits.",
+  "dekM": "Free groups for families caring for someone with dementia, Parkinson's, stroke or a long illness.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1339,6 +1347,7 @@
   "slug": "emergency-info-sheet-nj",
   "title": "Free printable emergency info sheet for seniors in NJ",
   "dek": "One page on the fridge that tells paramedics your mom or dad's medicines, allergies, doctors and who to call. What to write, what to leave off, where to keep it, and a free sheet to print.",
+  "dekM": "One page on the fridge that tells paramedics your parent's medicines, allergies and who to call.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1431,6 +1440,7 @@
   "slug": "hiring-checklist-home-help-nj",
   "title": "Questions to ask before hiring home help for a parent in NJ",
   "dek": "A printable checklist of 20 questions for any aide, companion, handyman or instructor coming to your mom or dad's home, plus how to judge the answers, red flags, what to get in writing and money rules.",
+  "dekM": "A printable checklist of 20 questions for anyone coming to work in your mom or dad's home.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1511,6 +1521,7 @@
   "slug": "guardianship-nj",
   "title": "Guardianship in NJ: how it works for an aging parent",
   "dek": "When a parent can no longer make safe decisions and never signed a power of attorney, a New Jersey court may need to appoint a guardian. Here is how the process works, what it costs and the alternatives to try first.",
+  "dekM": "When a parent can no longer make safe decisions, how guardianship works in NJ and what to try first.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1619,6 +1630,7 @@
   "slug": "nursing-home-ratings-nj",
   "title": "Nursing home ratings in NJ: reading the stars and inspections",
   "dek": "How Medicare's five-star ratings work, where to read New Jersey inspection reports and staffing data, what to ask on a tour, the red flags to watch for and who to call if something goes wrong.",
+  "dekM": "How Medicare's five-star ratings work and where to read New Jersey inspection reports.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1707,6 +1719,7 @@
   "slug": "grief-support-nj",
   "title": "Grief support in NJ after losing a spouse or parent",
   "dek": "Free hospice bereavement help, support groups and helplines across New Jersey, how to help a widowed parent, and when grief needs more care.",
+  "dekM": "Free bereavement help, support groups and helplines across New Jersey, and how to help a widowed parent.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -1902,6 +1915,7 @@
   "slug": "rides-to-medical-appointments-nj",
   "title": "Rides to medical appointments for seniors in NJ",
   "dek": "How to get a parent to the doctor once they stop driving, from NJ FamilyCare rides through Modivcare and county paratransit to Access Link, volunteer drivers, Medicare plan benefits, VA travel pay and rideshare.",
+  "dekM": "How to get a parent to the doctor once they stop driving, from NJ FamilyCare rides to county paratransit.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2133,6 +2147,7 @@
   "slug": "senior-move-managers-nj",
   "title": "Senior move managers in NJ: downsizing and moving a parent",
   "dek": "What a senior move manager does, what it costs, how to check credentials and mover licenses in New Jersey, and the rare cases when Medicaid helps pay.",
+  "dekM": "What a senior move manager does, what it costs, and how to check credentials in New Jersey.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2249,6 +2264,7 @@
   "slug": "assisted-living-nj",
   "title": "Assisted living in New Jersey: costs, rules and how to choose",
   "dek": "What New Jersey requires of assisted living, what it costs, when Medicaid helps, and how to check a residence before your parent moves in.",
+  "dekM": "What New Jersey requires of assisted living, what it costs, and when Medicaid helps.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2401,6 +2417,7 @@
   "slug": "memory-care-nj",
   "title": "Memory care in New Jersey: costs, safety and choosing a place",
   "dek": "What New Jersey requires of dementia programs, what memory care costs, how Medicaid fits in, and the questions that help you choose well for your parent.",
+  "dekM": "What New Jersey requires of dementia programs, what memory care costs, and how Medicaid fits in.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2709,6 +2726,7 @@
   "slug": "home-health-aides-nj",
   "title": "Certified home health aides in NJ: what they do and how to check",
   "dek": "What a New Jersey CHHA is trained to do, the rules on medications and money, how to look up an aide's certification, and who pays.",
+  "dekM": "What a New Jersey home health aide can do, how to look up certification, and who pays.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -2821,6 +2839,7 @@
   "slug": "assisted-living-essex-county-nj",
   "title": "Assisted living in Essex County, NJ: licensed residences",
   "dek": "The state-licensed assisted living residences in West Orange, Livingston, Roseland and the rest of Essex County, which offer memory care, how to check inspection records, and what to ask on a tour.",
+  "dekM": "The state-licensed assisted living residences in West Orange, Livingston and the rest of Essex County.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -3041,6 +3060,7 @@
   "slug": "memory-care-bergen-county-nj",
   "title": "Memory care in Bergen County, NJ: licensed programs",
   "dek": "The state-licensed residences in Bergen County that run dedicated memory care programs, from Paramus to Woodcliff Lake, how to check them, and where families can get dementia help.",
+  "dekM": "The state-licensed residences in Bergen County with dedicated memory care programs.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -3617,6 +3637,7 @@
   "slug": "hospital-stay-checklist",
   "title": "Hospital stay checklist for NJ families: what to bring and ask",
   "dek": "A printable checklist for when your mom or dad goes into the hospital: what to pack, what to ask the care team, your rights as a designated caregiver under New Jersey law, and what Medicare pays.",
+  "dekM": "A printable checklist for a parent's hospital stay: what to pack and what to ask the care team.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -3713,6 +3734,7 @@
   "slug": "caregiver-log-printable",
   "title": "Free printable caregiver log for tracking care at home in NJ",
   "dek": "A one-week log for tracking your mom or dad's medicines, meals, sleep, mood, falls and visits, so siblings and aides stay on the same page and doctor visits start with facts.",
+  "dekM": "A one-week log for a parent's medicines, meals, sleep, mood and visits, so everyone stays in the loop.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -3789,6 +3811,7 @@
   "slug": "home-care-agencies-essex-county-nj",
   "title": "Home care agencies in Essex County, NJ: licensed options, costs",
   "dek": "The Medicare home health agencies that serve every Essex town, private home care companies by town, how to check a company's state registration, what care costs and the county programs that help pay.",
+  "dekM": "The Medicare home health agencies and private home care companies that serve Essex County.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4041,6 +4064,7 @@
   "slug": "adult-day-care-essex-county-nj",
   "title": "Adult day care in Essex County, NJ: medical and social programs",
   "dek": "The licensed medical day centers in Newark, East Orange, Montclair, Belleville and Nutley, a social memory program in West Orange, how NJ FamilyCare and the county pay, and how to check a center's record.",
+  "dekM": "The licensed medical day centers in Newark, East Orange, Montclair, Belleville and Nutley.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4189,6 +4213,7 @@
   "slug": "nursing-homes-essex-county-nj",
   "title": "Nursing homes in Essex County, NJ: star ratings and Medicaid",
   "dek": "All 32 Medicare-certified nursing homes in Essex County, grouped by town, with phone numbers, bed counts, October 2026 star ratings, Medicaid certification and how to check inspections before you visit.",
+  "dekM": "All 32 Medicare-certified nursing homes in Essex County, by town, with phone numbers and ratings.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4401,6 +4426,7 @@
   "slug": "caring-for-aging-parent-essex-county-nj",
   "title": "Caring for an aging parent in Essex County, NJ: where to start",
   "dek": "The adult child's to-do list for Essex County: who to call first, what the county provides at home, where to report neglect, and where to get help with Medicaid, legal papers and probate.",
+  "dekM": "The adult child's to-do list for Essex County: who to call first and what the county provides.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4488,6 +4514,7 @@
   "slug": "pace-programs-nj",
   "title": "PACE programs in New Jersey: who qualifies and where they are",
   "dek": "Every PACE program open in New Jersey by county, with phone numbers, plus who qualifies, what it costs, how to join and what Essex County families can do while Newark waits.",
+  "dekM": "Every PACE program in New Jersey by county, who qualifies, what it costs and how to join.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4630,6 +4657,7 @@
   "slug": "nursing-homes-burlington-county-nj",
   "title": "Nursing homes in Burlington County, NJ: star ratings and Medicaid",
   "dek": "All 17 Medicare-certified nursing homes in Burlington County, grouped by town, with phone numbers, bed counts, October 2026 star ratings, warning flags and Medicaid certification.",
+  "dekM": "All 17 Medicare-certified nursing homes in Burlington County, by town, with phone numbers and ratings.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4786,6 +4814,7 @@
   "slug": "nursing-homes-camden-county-nj",
   "title": "Nursing homes in Camden County, NJ: star ratings and Medicaid",
   "dek": "The Medicare-certified nursing homes in Camden County, by town, with phone numbers, bed counts, October 2026 star ratings, inspection flags and Medicaid certification.",
+  "dekM": "The Medicare-certified nursing homes in Camden County, by town, with phone numbers and ratings.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -4954,6 +4983,7 @@
   "slug": "nursing-homes-hudson-county-nj",
   "title": "Nursing homes in Hudson County, NJ: ratings and Medicaid",
   "dek": "Every Medicare-certified nursing home in Hudson County we could confirm, by town, with phone numbers, beds, October 2026 star ratings, Medicaid status and which homes had the weakest inspections.",
+  "dekM": "The Medicare-certified nursing homes in Hudson County we confirmed, by town, with phone numbers.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -5090,6 +5120,7 @@
   "slug": "nursing-homes-mercer-county-nj",
   "title": "Nursing homes in Mercer County, NJ: star ratings and Medicaid",
   "dek": "All 16 Medicare-certified nursing homes in Mercer County, by town, with phone numbers, bed counts, October 2026 star ratings, Special Focus flags and Medicaid certification.",
+  "dekM": "All 16 Medicare-certified nursing homes in Mercer County, by town, with phone numbers and ratings.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -5246,6 +5277,7 @@
   "slug": "nursing-homes-middlesex-county-nj",
   "title": "Nursing homes in Middlesex County, NJ: ratings and Medicaid",
   "dek": "Every Medicare-certified nursing home in Middlesex County we could confirm, by town, with phone numbers, beds, October 2026 star ratings, Medicaid status and the two county-run Roosevelt homes.",
+  "dekM": "The Medicare-certified nursing homes in Middlesex County we confirmed, by town, with phone numbers.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -5426,6 +5458,7 @@
   "slug": "nursing-homes-monmouth-county-nj",
   "title": "Nursing homes in Monmouth County, NJ: ratings and Medicaid",
   "dek": "Every Medicare-certified nursing home in Monmouth County we could confirm, by town, with phone numbers, beds, October 2026 star ratings, Medicaid status and which homes take ventilator or dialysis patients.",
+  "dekM": "The Medicare-certified nursing homes in Monmouth County we confirmed, by town, with phone numbers.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -5642,6 +5675,7 @@
   "slug": "nursing-homes-ocean-county-nj",
   "title": "Nursing homes in Ocean County, NJ: ratings and Medicaid",
   "dek": "Every Medicare-certified adult nursing home in Ocean County we could confirm, by town, with phone numbers, beds, October 2026 star ratings, Medicaid status and the three homes Medicare has flagged.",
+  "dekM": "The Medicare-certified nursing homes in Ocean County we confirmed, by town, with phone numbers.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -5854,6 +5888,7 @@
   "slug": "nursing-homes-somerset-county-nj",
   "title": "Nursing homes in Somerset County, NJ: star ratings and Medicaid",
   "dek": "All 15 Medicare-certified nursing homes in Somerset County, grouped by town, with phone numbers, bed counts, October 2026 star ratings and which ones take Medicaid.",
+  "dekM": "All 15 Medicare-certified nursing homes in Somerset County, by town, with phone numbers and ratings.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -6006,6 +6041,7 @@
   "slug": "nursing-homes-union-county-nj",
   "title": "Nursing homes in Union County, NJ: ratings and Medicaid",
   "dek": "Every Medicare-certified adult nursing home in Union County we could confirm, by town, with phone numbers, beds, October 2026 star ratings, Medicaid status and the hospital-based units.",
+  "dekM": "The Medicare-certified nursing homes in Union County we confirmed, by town, with phone numbers.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -6178,6 +6214,7 @@
   "slug": "adult-day-care-hudson-county-nj",
   "title": "Adult day care in Hudson County, NJ: centers and costs",
   "dek": "Five licensed medical day centers in Jersey City, Union City, North Bergen and Secaucus, the county's one Alzheimer's program center, and how NJ FamilyCare, JACC and respite funds pay.",
+  "dekM": "Five licensed medical day centers in Jersey City, Union City, North Bergen and Secaucus.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -6478,6 +6515,7 @@
   "slug": "adult-day-care-union-county-nj",
   "title": "Adult day care in Union County, NJ: centers and costs",
   "dek": "Eleven licensed medical day centers, SAGE's Alzheimer's program site in Summit, the JFS Coffee House for memory loss, and how Medicaid, JACC, respite funds and Paratransit fit in.",
+  "dekM": "Eleven licensed medical day centers in Union County, plus memory loss programs nearby.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -6618,6 +6656,7 @@
   "slug": "assisted-living-burlington-county-nj",
   "title": "Assisted living in Burlington County, NJ: licensed residences",
   "dek": "The 18 assisted living residences on the state list in Moorestown, Marlton, Mount Laurel and the rest of Burlington County, which have memory care, which the state marks for Medicaid, and how to check a license.",
+  "dekM": "The 18 assisted living residences on the state list in Burlington County, by town.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -6858,6 +6897,7 @@
   "slug": "assisted-living-camden-county-nj",
   "title": "Assisted living in Camden County, NJ: licensed residences",
   "dek": "The 15 state-licensed assisted living residences we confirmed in Voorhees, Cherry Hill and the rest of Camden County, which have memory care, and how to check a license before you tour.",
+  "dekM": "The 15 state-licensed assisted living residences we confirmed in Camden County.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -7094,6 +7134,7 @@
   "slug": "assisted-living-mercer-county-nj",
   "title": "Assisted living in Mercer County, NJ: licensed residences",
   "dek": "The 13 assisted living residences on the state list in Hamilton, Princeton and the rest of Mercer County, which have memory care, which says it takes Medicaid, and how to check a license.",
+  "dekM": "The 13 assisted living residences on the state list in Hamilton, Princeton and the rest of Mercer County.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -7310,6 +7351,7 @@
   "slug": "assisted-living-middlesex-county-nj",
   "title": "Assisted living in Middlesex County, NJ: licensed residences",
   "dek": "The 12 licensed assisted living residences we confirmed in Edison, East Brunswick, Monroe and nearby towns, the one that says it takes Medicaid, memory care and who to call.",
+  "dekM": "The 12 licensed assisted living residences we confirmed in Edison, East Brunswick and nearby towns.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -7518,6 +7560,7 @@
   "slug": "assisted-living-monmouth-county-nj",
   "title": "Assisted living in Monmouth County, NJ: licensed residences",
   "dek": "The 24 licensed assisted living residences we confirmed from Middletown to Wall and Freehold, which have memory care, what several publish as starting rates, and who to call.",
+  "dekM": "The 24 licensed assisted living residences we confirmed in Monmouth County, and which have memory care.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -7810,6 +7853,7 @@
   "slug": "assisted-living-ocean-county-nj",
   "title": "Assisted living in Ocean County, NJ: licensed residences",
   "dek": "The 12 licensed assisted living residences we confirmed in Jackson, Toms River, Brick and southern Ocean County, which offer memory care, and who to call for help.",
+  "dekM": "The 12 licensed assisted living residences we confirmed in Jackson, Toms River, Brick and nearby.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8002,6 +8046,7 @@
   "slug": "assisted-living-somerset-county-nj",
   "title": "Assisted living in Somerset County, NJ: licensed residences",
   "dek": "The 21 assisted living residences on the state list in Bridgewater, Basking Ridge, Hillsborough and the rest of Somerset County, which ones have memory care, and how to check a residence before you tour.",
+  "dekM": "The 21 assisted living residences on the state list in Bridgewater, Basking Ridge and nearby towns.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8262,6 +8307,7 @@
   "slug": "assisted-living-union-county-nj",
   "title": "Assisted living in Union County, NJ: licensed residences",
   "dek": "The six licensed assisted living residences we confirmed in Summit, Westfield, Mountainside, Cranford and New Providence, what they charge, memory care and who to call.",
+  "dekM": "The six licensed assisted living residences we confirmed in Summit, Westfield and nearby towns.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8402,6 +8448,7 @@
   "slug": "memory-care-middlesex-county-nj",
   "title": "Memory care in Middlesex County, NJ: licensed programs",
   "dek": "The state-licensed memory care programs in Middlesex County, from large residences in Edison and Monroe to small dementia homes, how to check them and where to get help.",
+  "dekM": "The state-licensed memory care programs in Middlesex County, how to check them and where to get help.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8542,6 +8589,7 @@
   "slug": "memory-care-monmouth-county-nj",
   "title": "Memory care in Monmouth County, NJ: licensed programs",
   "dek": "Thirteen state-licensed residences with dedicated memory care, from Middletown and Holmdel to Freehold and Wall, with posted prices, how to check them and local help.",
+  "dekM": "Thirteen state-licensed residences with dedicated memory care in Monmouth County.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8742,6 +8790,7 @@
   "slug": "memory-care-ocean-county-nj",
   "title": "Memory care in Ocean County, NJ: licensed programs",
   "dek": "The state-licensed residences in Ocean County with dedicated memory care, from Jackson and Brick to Toms River and Little Egg Harbor, with posted prices and local help.",
+  "dekM": "The state-licensed residences in Ocean County with dedicated memory care.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -8890,6 +8939,7 @@
   "slug": "memory-care-somerset-county-nj",
   "title": "Memory care in Somerset County, NJ: licensed programs",
   "dek": "Five state-licensed memory care programs in Somerset County, in Basking Ridge, Bridgewater, Hillsborough, Somerset and Green Brook, with posted prices and local help.",
+  "dekM": "Five state-licensed memory care programs in Basking Ridge, Bridgewater, Hillsborough and Somerset.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
@@ -9026,6 +9076,7 @@
   "slug": "memory-care-union-county-nj",
   "title": "Memory care in Union County, NJ: licensed programs",
   "dek": "The five state-licensed residences in Union County with dedicated memory care, in Mountainside, Summit, Westfield and Cranford, with posted prices, Medicaid questions and local help.",
+  "dekM": "The five state-licensed residences in Union County with dedicated memory care.",
   "hub": "caregiving",
   "kind": "guide",
   "tags": [
