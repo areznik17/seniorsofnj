@@ -67,3 +67,7 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - No repeated thumbnails side by side: varyThumbs() in src/index.html swaps a card photo for a related one (THUMB_ALT) when the same photo was used in the last 5 cards. The guide's own page keeps its photo.
 - Search titles stay at 65 characters or less (use seoTitle when the on-page title is longer).
 - Readability floor: body text 16px+, labels 13px+, ad trust line 14px.
+
+## Ad text layout (owner, Dec 6 2026)
+- Every line of ad text is one line, or two even lines (text-wrap:balance on all ad headlines and body lines). No 3-line ad text and no one or two word leftovers.
+- The trust line is two nowrap chips ("✓ Background checked" and "✓ From $40 an hour") that sit side by side or stack cleanly. The home band line is "Checked local pros." plus the price, as two nowrap pieces; the area is already in the yellow pill, so don't repeat it.
