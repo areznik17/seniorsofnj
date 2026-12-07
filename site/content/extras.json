@@ -412,6 +412,16 @@
    "cta": "Compare your options"
   },
   {
+   "until": "2027-01-01",
+   "mon": "Jan",
+   "day": "1",
+   "title": "3.6% Social Security raise",
+   "text": "The 2027 cost-of-living increase starts with January payments. SSA mails or posts your new benefit amount in December.",
+   "count": true,
+   "link": "#/article/social-security-2027",
+   "cta": "See the 2027 figures"
+  },
+  {
    "until": "2027-03-31",
    "mon": "Mar",
    "day": "31",
