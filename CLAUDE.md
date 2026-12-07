@@ -71,3 +71,8 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 ## Ad text layout (owner, Dec 6 2026)
 - Every line of ad text is one line, or two even lines (text-wrap:balance on all ad headlines and body lines). No 3-line ad text and no one or two word leftovers.
 - The trust line is two nowrap chips ("✓ Background checked" and "✓ From $40 an hour") that sit side by side or stack cleanly. The home band line is "Checked local pros." plus the price, as two nowrap pieces; the area is already in the yellow pill, so don't repeat it.
+
+## Ad lengths (owner, Dec 7 2026)
+- Mix short and long Home Happenings ads: short ones name one activity (slim strips), medium ones name three or four (mix), long ones show a chip list of eight activities (many, many2 in HH_ADS, rendered as .hhchips). Phones under 414px and the desktop sidebar show five chips plus "+ more"; chips never pass two rows. Only real Home Happenings activities (Fitness, Art, Music, Yoga, Tech Help, Meal Prep, Life Stories, Gardening, Chess, Cards). Keep Life Stories out of chip lists so "From $40 an hour" stays true (film ads stay np:1).
+- No popups of any kind (owner, Dec 7 2026): no cookie banner, signup popup or arrival prompt.
+- Narrow phones: a max-width 359px block keeps the header, lists, FAQ summaries, section headers and the county map inside 320px. All 456 pages checked at 320, 360 and 390px with no sideways scroll.
