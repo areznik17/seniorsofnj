@@ -441,6 +441,24 @@
 - [Seniors in Chatham Township, NJ](https://seniorsofnj.com/town/chatham-township/): senior center, rides, library and outings in Morris County
 - [Seniors in Mountainside, NJ](https://seniorsofnj.com/town/mountainside/): senior center, rides, library and outings in Union County
 - [Seniors in Clark, NJ](https://seniorsofnj.com/town/clark/): senior center, rides, library and outings in Union County
+- [Seniors in Closter, NJ](https://seniorsofnj.com/town/closter/): senior center, rides, library and outings in Bergen County
+- [Seniors in Cresskill, NJ](https://seniorsofnj.com/town/cresskill/): senior center, rides, library and outings in Bergen County
+- [Seniors in Tenafly, NJ](https://seniorsofnj.com/town/tenafly/): senior center, rides, library and outings in Bergen County
+- [Seniors in Dumont, NJ](https://seniorsofnj.com/town/dumont/): senior center, rides, library and outings in Bergen County
+- [Seniors in New Milford, NJ](https://seniorsofnj.com/town/new-milford/): senior center, rides, library and outings in Bergen County
+- [Seniors in Glen Rock, NJ](https://seniorsofnj.com/town/glen-rock/): senior center, rides, library and outings in Bergen County
+- [Seniors in Hasbrouck Heights, NJ](https://seniorsofnj.com/town/hasbrouck-heights/): senior center, rides, library and outings in Bergen County
+- [Seniors in Ridgefield Park, NJ](https://seniorsofnj.com/town/ridgefield-park/): senior center, rides, library and outings in Bergen County
+- [Seniors in Palisades Park, NJ](https://seniorsofnj.com/town/palisades-park/): senior center, rides, library and outings in Bergen County
+- [Seniors in Little Ferry, NJ](https://seniorsofnj.com/town/little-ferry/): senior center, rides, library and outings in Bergen County
+- [Seniors in West New York, NJ](https://seniorsofnj.com/town/west-new-york/): senior center, rides, library and outings in Hudson County
+- [Seniors in Bloomingdale, NJ](https://seniorsofnj.com/town/bloomingdale/): senior center, rides, library and outings in Passaic County
+- [Seniors in Butler, NJ](https://seniorsofnj.com/town/butler/): senior center, rides, library and outings in Morris County
+- [Seniors in Pequannock Township, NJ](https://seniorsofnj.com/town/pequannock/): senior center, rides, library and outings in Morris County
+- [Seniors in Kinnelon, NJ](https://seniorsofnj.com/town/kinnelon/): senior center, rides, library and outings in Morris County
+- [Seniors in Edison, NJ](https://seniorsofnj.com/town/edison/): senior center, rides, library and outings in Middlesex County
+- [Seniors in East Brunswick, NJ](https://seniorsofnj.com/town/east-brunswick/): senior center, rides, library and outings in Middlesex County
+- [Seniors in Dunellen, NJ](https://seniorsofnj.com/town/dunellen/): senior center, rides, library and outings in Middlesex County
 
 ## En español
 
