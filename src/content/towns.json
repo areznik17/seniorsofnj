@@ -11528,5 +11528,1245 @@
    ]
   ],
   "updated": "2026-12-10"
+ },
+ {
+  "slug": "oradell",
+  "name": "Oradell",
+  "county": "bergen",
+  "countyName": "Bergen County",
+  "intro": "The Oradell Senior Center sits at 1 Veterans Place, behind the post office, with free yoga, chair yoga, aerobics and a history lecture series most weekdays. The borough's free senior van takes residents 55 and over to medical visits and weekly grocery trips. A county nurse holds free health checks in town every month, and Van Buskirk Island County Park is right on the Hackensack River.",
+  "seniorCenter": {
+   "name": "Oradell Senior Center",
+   "address": "1 Veterans Place, Oradell, NJ 07649",
+   "phone": "201-261-8200 ext. 8",
+   "url": "https://www.oradell.org/senior-transportation-senior-center",
+   "notes": "Run by the Oradell Recreation Department, behind the post office. Classes are free and need no registration: yoga on Mondays, chair yoga on Tuesdays and Fridays, a history lecture series on Wednesday afternoons and aerobics on Thursdays, plus technology classes on some Wednesdays. Trips and luncheons are announced through the center, so call to get on the list. Hours aren't posted, so call before you go."
+  },
+  "transport": {
+   "name": "Oradell Senior Van",
+   "phone": "201-261-8200 ext. 8",
+   "url": "https://www.oradell.org/senior-transportation-senior-center",
+   "notes": "Free for Oradell residents 55 and over and residents with disabilities. Medical rides run Tuesdays and Thursdays, 9 a.m. to 4 p.m., to non-emergency appointments at Valley Hospital in Ridgewood, Hackensack University Medical Center in Hackensack and Westwood, Holy Name in Teaneck and Englewood Hospital. On Wednesdays the van makes a grocery run to the ShopRite in New Milford starting at 11 a.m. Call to book a pickup. For other trips, Bergen County Community Transportation takes calls at 201-368-5955 (press 1 for dispatch)."
+  },
+  "library": {
+   "name": "Oradell Public Library",
+   "address": "375 Kinderkamack Road, Oradell, NJ 07649",
+   "phone": "201-262-2613",
+   "url": "http://oradell.bccls.org/",
+   "notes": "Part of the Bergen County Cooperative Library System (BCCLS), so an Oradell card works at libraries across the county. A text magnifier on the lower level helps readers with low vision. Through the New Jersey State Library Talking Book and Braille Center, residents who can't read standard print or hold a book can get free audiobooks, players and braille. Ask the information services librarian how to apply."
+  },
+  "more": [
+   {
+    "name": "Oradell nurse health checks",
+    "phone": "201-261-8106",
+    "url": "https://www.oradell.org/board-health/pages/health-consultation-program",
+    "note": "A Bergen County public health nurse holds free walk-in health consultations for seniors, first come, first served: the first Thursday of the month in the Borough Hall council chambers and the third Tuesday at the Senior Center, 9:30 to 11 a.m. Call the Oradell Health Department for dates."
+   },
+   {
+    "name": "Bergen County Division of Senior Services",
+    "phone": "201-336-7400",
+    "url": "https://bergencountynj.gov/division-of-senior-services/",
+    "note": "The county helpline for adults 60 and over and their caregivers, with information and assistance, Medicare counseling (SHIP) and a free daily Wellness Check phone call. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Bergen County Meals on Wheels",
+    "phone": "201-336-7420",
+    "url": "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/",
+    "note": "A hot midday meal delivered Monday to Friday to homebound residents 60 and over who can't shop or cook for themselves. Free, with a suggested $1.25 donation per meal. Office hours are weekdays 8 a.m. to 4 p.m."
+   },
+   {
+    "name": "Bergen County Board of Social Services",
+    "phone": "201-368-4200",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for public benefits such as SNAP food help and Medicaid, at 218 Route 17 North in Rochelle Park."
+   }
+  ],
+  "places": [
+   {
+    "name": "Van Buskirk Island County Park",
+    "note": "A man-made island in the Hackensack River off Elm Street, good for bird watching, with the old Hackensack Water Works buildings."
+   },
+   {
+    "name": "Schirra Park",
+    "note": "A small park on Kinderkamack Road in the center of town with a gazebo and benches."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Transportation and Senior Center (Borough of Oradell)",
+    "https://www.oradell.org/senior-transportation-senior-center"
+   ],
+   [
+    "What events and activities are available for senior citizens? (Borough of Oradell)",
+    "https://www.oradell.org/senior-citizen-information/faq/what-events-and-activities-are-available-senior-citizens"
+   ],
+   [
+    "Recreation Department (Borough of Oradell)",
+    "https://www.oradell.org/recreation-department"
+   ],
+   [
+    "Health Consultation Program (Borough of Oradell)",
+    "https://www.oradell.org/board-health/pages/health-consultation-program"
+   ],
+   [
+    "What health services are available to seniors? (Borough of Oradell)",
+    "https://www.oradell.org/node/3316"
+   ],
+   [
+    "Parks and Public Spaces (Borough of Oradell)",
+    "https://www.oradell.org/parks-public-spaces"
+   ],
+   [
+    "Oradell Public Library",
+    "http://oradell.bccls.org/"
+   ],
+   [
+    "Talking Book and Braille Center (Oradell Public Library)",
+    "https://oradell.bccls.org/outspoken-library---njsl-talking-book--braille-center.html"
+   ],
+   [
+    "Bergen County Division of Senior Services",
+    "https://bergencountynj.gov/division-of-senior-services/"
+   ],
+   [
+    "Bergen County Nutrition and Wellness (Meals on Wheels)",
+    "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/"
+   ],
+   [
+    "Bergen County Community Transportation",
+    "https://bergencountynj.gov/bergen-county-department-of-public-works/community-transportation/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "BCCLS member library directory",
+    "https://catalog.bccls.org/polaris/custom/member_libraries/system-library-information.php"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "river-edge",
+  "name": "River Edge",
+  "county": "bergen",
+  "countyName": "Bergen County",
+  "intro": "River Edge doesn't have a stand-alone senior center. Its Recreation Department runs free senior classes at the River Edge Public Library on Elm Avenue, including yoga, chair yoga and a balance and fall prevention class. The borough's senior bus goes to doctors, drug stores, ShopRite and the malls, and River Dell students will shovel snow for seniors who need help.",
+  "seniorCenter": {
+   "name": "River Edge Recreation Department, senior programs",
+   "address": "705 Kinderkamack Road, River Edge, NJ 07661",
+   "phone": "201-599-6295",
+   "url": "https://riveredgenj.org/departments/Recreation/SeniorsRecreation",
+   "notes": "River Edge has no senior center building, so senior programs run through the Recreation Department at Borough Hall. Classes are held at the River Edge Public Library: senior yoga and chair yoga on Friday late mornings, and an arthritis, balance and fall prevention class on Tuesday afternoons. Programs are for ages 62 and over and are free for River Edge residents ($5 a class for non-residents). Sessions run all year in three-month blocks, and you must register online through CommunityPass or by phone. The office is open weekdays 8 a.m. to 4 p.m. For a full weekday program with lunch, Bergen County's United Senior Activity Center in Hackensack is close by at 201-336-3320."
+  },
+  "transport": {
+   "name": "River Edge Senior Bus",
+   "phone": "201-599-6277",
+   "url": "https://riveredgenj.org/departments/Recreation/senior-bus-information",
+   "notes": "Rides for registered River Edge seniors to doctor appointments, drug stores, the ShopRites in Paramus and New Milford, Bergen Town Center, Garden State Plaza and Paramus Park. Seats are limited and first come, first served. Book at least 48 hours ahead by calling the Senior Bus Office, open weekdays 9 a.m. to noon. To sign up, send the borough's registration form, client form and waiver to the Senior Bus Coordinator at 705 Kinderkamack Road. For other trips, Bergen County Community Transportation takes calls at 201-368-5955 (press 1 for dispatch)."
+  },
+  "library": {
+   "name": "River Edge Public Library",
+   "address": "685 Elm Avenue, River Edge, NJ 07661",
+   "phone": "201-261-1663",
+   "url": "https://www.riveredgepubliclibrary.org",
+   "notes": "Homebound delivery is free for River Edge residents who can't get to the library because of limited mobility, illness or disability, even for a short time. No doctor's note is needed. Pick items from the catalog or let a volunteer choose for you, and overdue fines don't apply. Open Monday to Wednesday 10 a.m. to 8 p.m., and Thursday to Saturday 10 a.m. to 5 p.m. (closed Saturdays in July and August). The borough's senior exercise classes meet here too."
+  },
+  "more": [
+   {
+    "name": "River Edge Senior Snow Shoveling Program",
+    "phone": "201-599-6295",
+    "url": "https://www.riveredgenj.org/departments/Recreation/SeniorSnowShovelingProgram",
+    "note": "The Recreation Department pairs seniors who need snow cleared with River Dell students. Students earn at least $25, with details worked out between you and the student. Sign up by phone, on CommunityPass or by mail."
+   },
+   {
+    "name": "Bergen County Division of Senior Services",
+    "phone": "201-336-7400",
+    "url": "https://bergencountynj.gov/division-of-senior-services/",
+    "note": "The county helpline for adults 60 and over and their caregivers, with information and assistance, Medicare counseling (SHIP) and a free daily Wellness Check phone call. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Bergen County Meals on Wheels",
+    "phone": "201-336-7420",
+    "url": "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/",
+    "note": "A hot midday meal delivered Monday to Friday to homebound residents 60 and over who can't shop or cook for themselves. Free, with a suggested $1.25 donation per meal. Office hours are weekdays 8 a.m. to 4 p.m."
+   },
+   {
+    "name": "Bergen County Board of Social Services",
+    "phone": "201-368-4200",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for public benefits such as SNAP food help and Medicaid, at 218 Route 17 North in Rochelle Park."
+   }
+  ],
+  "places": [
+   {
+    "name": "Historic New Bridge Landing",
+    "note": "The Steuben House at 1209 Main Street, a Revolutionary War site on the Hackensack River. The grounds are open daily, and the house opens for tours during special events."
+   }
+  ],
+  "sources": [
+   [
+    "Seniors Recreation (Borough of River Edge)",
+    "https://riveredgenj.org/departments/Recreation/SeniorsRecreation"
+   ],
+   [
+    "Senior Bus Information (Borough of River Edge)",
+    "https://riveredgenj.org/departments/Recreation/senior-bus-information"
+   ],
+   [
+    "Senior Snow Shoveling Program (Borough of River Edge)",
+    "https://www.riveredgenj.org/departments/Recreation/SeniorSnowShovelingProgram"
+   ],
+   [
+    "River Edge Public Library",
+    "https://www.riveredgepubliclibrary.org"
+   ],
+   [
+    "Homebound Delivery Service (River Edge Public Library)",
+    "https://www.riveredgepubliclibrary.org/homebound-delivery-service.html"
+   ],
+   [
+    "Bergen County senior activity centers",
+    "https://bergencountynj.gov/division-of-senior-services/senior-activity-centers/"
+   ],
+   [
+    "Steuben House Historic Site (NJ Division of Parks and Forestry)",
+    "https://nj.gov/dep/parksandforests/historic/steubenhouse.html"
+   ],
+   [
+    "Bergen County Division of Senior Services",
+    "https://bergencountynj.gov/division-of-senior-services/"
+   ],
+   [
+    "Bergen County Nutrition and Wellness (Meals on Wheels)",
+    "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/"
+   ],
+   [
+    "Bergen County Community Transportation",
+    "https://bergencountynj.gov/bergen-county-department-of-public-works/community-transportation/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "BCCLS member library directory",
+    "https://catalog.bccls.org/polaris/custom/member_libraries/system-library-information.php"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "midland-park",
+  "name": "Midland Park",
+  "county": "bergen",
+  "countyName": "Bergen County",
+  "intro": "Midland Park is home to Bergen County's Northwest Senior Activity Center on Center Street, open every weekday with lunch, tap and line dancing, bridge, mahjongg, gentle yoga and ping pong. It's free for county residents 60 and over, and county buses bring people to the door. The Midland Park Memorial Library is a short walk away on Godwin Avenue.",
+  "seniorCenter": {
+   "name": "Northwest Senior Activity Center",
+   "address": "46-50 Center Street, Midland Park, NJ 07432",
+   "phone": "201-336-7480",
+   "url": "https://bergencountynj.gov/division-of-senior-services/senior-activity-centers/",
+   "notes": "Run by Bergen County and free for county residents 60 and over. Open Monday to Friday, 8 a.m. to 3:30 p.m. Lunch is served around 11:30 to 11:45 a.m. for a suggested $1.25 donation; reserve by 11:30 a.m. the day before. The weekly lineup includes tap dancing, French class, ballroom and line dancing, pinochle, bridge, mahjongg, bingo, watercolor, gentle yoga, tai chi, Zumba Gold, sound bath sessions, ping pong and computer classes. A monthly calendar is posted on the county website, and programs marked with an asterisk need advance sign-up. Email northwestcenter@bergencountynj.gov with questions."
+  },
+  "transport": {
+   "name": "Bergen County Division of Community Transportation",
+   "phone": "201-368-5955",
+   "url": "https://bergencountynj.gov/bergen-county-department-of-public-works/community-transportation/",
+   "notes": "Midland Park has no town senior bus. The county gives rides to seniors, frail residents and people with disabilities who live in Bergen County, including trips to and from all county senior activity centers, such as the Northwest center. Call and press 1 for dispatch."
+  },
+  "library": {
+   "name": "Midland Park Memorial Library",
+   "address": "250 Godwin Avenue, Midland Park, NJ 07432",
+   "phone": "201-444-2390",
+   "url": "https://www.midlandparklibrary.org/",
+   "notes": "Open Monday, Tuesday and Thursday 10 a.m. to 9 p.m., and Wednesday, Friday and Saturday 10 a.m. to 5 p.m. (closed Sundays). Its Booked @ MPML service has librarians pick books for you on a schedule you choose, based on a short survey. A card also gets you free online access to the Wall Street Journal, digital books and printing from home for pickup at the library."
+  },
+  "more": [
+   {
+    "name": "Bergen County Division of Senior Services",
+    "phone": "201-336-7400",
+    "url": "https://bergencountynj.gov/division-of-senior-services/",
+    "note": "The county helpline for adults 60 and over and their caregivers, with information and assistance, Medicare counseling (SHIP) and a free daily Wellness Check phone call. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Bergen County Meals on Wheels",
+    "phone": "201-336-7420",
+    "url": "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/",
+    "note": "A hot midday meal delivered Monday to Friday to homebound residents 60 and over who can't shop or cook for themselves. Free, with a suggested $1.25 donation per meal. Office hours are weekdays 8 a.m. to 4 p.m."
+   },
+   {
+    "name": "Bergen County Board of Social Services",
+    "phone": "201-368-4200",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for public benefits such as SNAP food help and Medicaid, at 218 Route 17 North in Rochelle Park."
+   }
+  ],
+  "places": [
+   {
+    "name": "James A. McFaul Environmental Center",
+    "note": "A county wildlife sanctuary next door in Wyckoff, at 150 Crescent Avenue, with nature trails, gardens and science exhibits. Open daily."
+   }
+  ],
+  "sources": [
+   [
+    "Bergen County senior activity centers",
+    "https://bergencountynj.gov/division-of-senior-services/senior-activity-centers/"
+   ],
+   [
+    "Northwest Senior Activity Center calendar, August 2026 (Bergen County)",
+    "https://bergencountynj.gov/wp-content/uploads/2026/08/08-Midland-Pk-NW-Calendar-August-2026-REV5.pdf"
+   ],
+   [
+    "Senior Services (Borough of Midland Park)",
+    "https://midlandparknj.gov/1534/Senior-Services"
+   ],
+   [
+    "NW Bergen County Senior Center notice (Borough of Midland Park)",
+    "https://midlandparknj.gov/CivicAlerts.aspx"
+   ],
+   [
+    "Borough of Midland Park",
+    "https://midlandparknj.gov/"
+   ],
+   [
+    "Midland Park Memorial Library",
+    "https://www.midlandparklibrary.org/"
+   ],
+   [
+    "J.A. McFaul Environmental Center (Bergen County Parks)",
+    "https://bergencountynj.gov/?p=1228"
+   ],
+   [
+    "Bergen County Division of Senior Services",
+    "https://bergencountynj.gov/division-of-senior-services/"
+   ],
+   [
+    "Bergen County Nutrition and Wellness (Meals on Wheels)",
+    "https://bergencountynj.gov/division-of-senior-services/nutrition-and-wellness/"
+   ],
+   [
+    "Bergen County Community Transportation",
+    "https://bergencountynj.gov/bergen-county-department-of-public-works/community-transportation/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "BCCLS member library directory",
+    "https://catalog.bccls.org/polaris/custom/member_libraries/system-library-information.php"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "weehawken",
+  "name": "Weehawken",
+  "county": "hudson",
+  "countyName": "Hudson County",
+  "intro": "Weehawken's Senior Department works out of the Senior Nutrition Center at 201 Highwood Avenue, with chair yoga, knitting, bingo, a senior club and holiday luncheons. The township gives free door to door rides to the grocery store and free weekday rides to doctors and hospitals. Hamilton Park on Boulevard East has benches and a wide view of the Manhattan skyline.",
+  "seniorCenter": {
+   "name": "Weehawken Senior Nutrition Center (Senior Department)",
+   "address": "201 Highwood Avenue, Weehawken, NJ 07086",
+   "phone": "201-319-6060",
+   "url": "https://www.weehawken-nj.us/departments/senior-citizens-services",
+   "notes": "The Senior Department office is open Monday to Friday, 8 a.m. to 4 p.m. (also 201-319-6059). Free chair yoga runs Thursdays at 2:30 p.m. here and Fridays at 9 a.m. at the Gregory Avenue Community Room (525 Gregory Avenue). Bingo is Mondays at 1 p.m. on Gregory Avenue and Thursdays at 1 p.m. at the Park Avenue community room (4800 Park Avenue). The Weehawken Senior Citizen's Club meets the first and third Friday at 1 p.m. for coffee, cake and bingo, and a knitting club meets Tuesdays and Wednesdays from 10 a.m. to noon. There are also casino trips, holiday parties and free flu shots at the senior sites."
+  },
+  "transport": {
+   "name": "Weehawken Senior Transportation",
+   "phone": "201-319-6060",
+   "url": "https://www.weehawken-nj.us/departments/senior-citizens-services",
+   "notes": "Free medical rides Monday to Friday, 9 a.m. to 3 p.m., to hospitals, medical offices and doctors anywhere in Hudson County, plus Hackensack and Holy Name hospitals. Book as soon as you get your appointment, ideally three weeks ahead. Free door to door food shopping trips go to ShopRite in North Bergen on Tuesdays, Trader Joe's in Edgewater on the first and third Thursdays, Walmart in Secaucus on the second and fourth Thursdays, and Lidl in Weehawken on Fridays."
+  },
+  "library": {
+   "name": "Weehawken Public Library",
+   "address": "49 Hauxhurst Avenue, Weehawken, NJ 07086",
+   "phone": "201-863-7823",
+   "url": "https://www.weehawken-nj.us/departments/public-library",
+   "notes": "Open seven days: Monday and Wednesday 9 a.m. to 9 p.m., Tuesday, Thursday and Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 4 p.m. Email weehcirc@bccls.org or call to ask about large print, audiobooks and help with computers."
+  },
+  "more": [
+   {
+    "name": "Weehawken Meals on Wheels",
+    "phone": "201-319-6060",
+    "url": "https://www.weehawken-nj.us/departments/senior-citizens-services",
+    "note": "Meals for homebound seniors, run from the Senior Nutrition Center and the Gregory Avenue Community Room (201-330-7634). Call the Senior Department to sign up."
+   },
+   {
+    "name": "Weehawken Keep In Touch Program",
+    "phone": "201-319-6060",
+    "url": "https://www.weehawken-nj.us/departments/senior-citizens-services",
+    "note": "A daily weekday phone call to check on homebound seniors. A good option for families who live far away."
+   },
+   {
+    "name": "Hudson County Division on Aging",
+    "phone": "201-369-4313",
+    "url": "https://www.hcnj.us/aging-and-veteran-affairs/aging/",
+    "note": "The county office on aging at 830 Bergen Avenue in Jersey City. All Hudson County residents 60 and over and their caregivers can get help finding services, plus free Medicare counseling through SHIP. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Hudson County Department of Family Services",
+    "phone": "201-420-3000",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for public benefits such as SNAP food help and Medicaid, at 257 Cornelison Avenue in Jersey City."
+   }
+  ],
+  "places": [
+   {
+    "name": "Hamilton Park",
+    "note": "Benches, a lawn and a wide view of the New York skyline at 773 Boulevard East, with a bust of Alexander Hamilton nearby."
+   },
+   {
+    "name": "Waterfront Park",
+    "note": "A riverside park at 1 Port Imperial Boulevard on the Hudson River Walk, open 7 a.m. to 10 p.m. daily."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Citizens Services (Township of Weehawken)",
+    "https://www.weehawken-nj.us/departments/senior-citizens-services"
+   ],
+   [
+    "Public Library (Township of Weehawken)",
+    "https://www.weehawken-nj.us/departments/public-library"
+   ],
+   [
+    "Hamilton Park (Township of Weehawken)",
+    "https://www.weehawken-nj.us/Home/Components/FacilityDirectory/FacilityDirectory/29/93"
+   ],
+   [
+    "Waterfront Park and Recreation Center (Township of Weehawken)",
+    "https://weehawken-nj.us/Home/Components/FacilityDirectory/FacilityDirectory/41/34"
+   ],
+   [
+    "Division on Aging (Hudson County)",
+    "https://www.hcnj.us/aging-and-veteran-affairs/aging/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "guttenberg",
+  "name": "Guttenberg",
+  "county": "hudson",
+  "countyName": "Hudson County",
+  "intro": "Guttenberg's Senior Citizen Department runs the Senior Center at 7005 Boulevard East, with bingo, tai chi, a monthly watercolor class, wellness days and birthday luncheons. The town's free senior bus does shopping runs six days a week, two mall trips a month and weekday medical rides. Residents use the North Bergen library system, which has a branch right in town at Galaxy Towers.",
+  "seniorCenter": {
+   "name": "Guttenberg Senior Center (Senior Citizen Department)",
+   "address": "7005 Boulevard East, Guttenberg, NJ 07093",
+   "phone": "201-868-2315 ext. 152",
+   "url": "https://guttenbergnj.org/Departments/senior-citizen-department",
+   "notes": "The town's hub for seniors, with free rides to most events. Bingo runs Monday and Thursday at 6 p.m. here and Wednesday at 7 p.m. at 136 69th Street. There are free exercise classes (tai chi, yoga, aerobics), a free monthly watercolor class with materials included, a monthly social afternoon and a free monthly Wellness Day with health screenings. Birthday luncheons at local restaurants cost $15 ($10 in your birthday month), and a monthly movie trip to the Regal in Secaucus costs $5 with the ride. Day trips, casino trips, free seasonal tax filing and free snow plowing for senior homeowners are also offered. Call to register for trips and events."
+  },
+  "transport": {
+   "name": "Guttenberg Senior Bus",
+   "phone": "201-868-2315 ext. 152",
+   "url": "https://guttenbergnj.org/Departments/senior-citizen-department",
+   "notes": "Free shopping trips Monday through Saturday from stops around town to stores such as ShopRite, Trader Joe's, Walmart, Sam's Club and Food Bazaar, plus two free mall trips a month. Free medical rides run Monday to Friday to hospitals and doctors in the region; book at least two weeks ahead. Printed bus schedules are at Town Hall (6808 Park Avenue), the senior community room at 7005 Boulevard East and the Guttenberg Resource Center at Galaxy Towers."
+  },
+  "library": {
+   "name": "Guttenberg Resource Center (North Bergen Free Public Library)",
+   "address": "7002 Boulevard East, Unit 115, Guttenberg, NJ 07093",
+   "phone": "201-869-4715 ext. 3",
+   "url": "https://nbpl.org/hours-and-locations/",
+   "notes": "Guttenberg is served by the North Bergen Free Public Library, which runs this branch in the lower level of the Galaxy Towers Mall. Open Monday to Thursday 9 a.m. to 8 p.m. and Friday and Saturday 9 a.m. to 5 p.m. All library buildings are accessible. Library programs such as knitting, Zumba and adult coloring at the Sai Rao library in North Bergen show up on Guttenberg's own events calendar; sign up at nbpl.org/calendar."
+  },
+  "more": [
+   {
+    "name": "Guttenberg Meals on Wheels",
+    "phone": "201-868-2315 ext. 137",
+    "url": "https://guttenbergnj.org/News/View/1471/nutrition-program-available-for-residents-ages-60",
+    "note": "A healthy lunch delivered Monday to Friday to Guttenberg residents 60 and over, with special diets accommodated. Sign up in person at the senior building, 7005 Boulevard East, weekdays 9 a.m. to 3 p.m., or call."
+   },
+   {
+    "name": "Hudson County Division on Aging",
+    "phone": "201-369-4313",
+    "url": "https://www.hcnj.us/aging-and-veteran-affairs/aging/",
+    "note": "The county office on aging at 830 Bergen Avenue in Jersey City. All Hudson County residents 60 and over and their caregivers can get help finding services, plus free Medicare counseling through SHIP. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Hudson County Department of Family Services",
+    "phone": "201-420-3000",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for public benefits such as SNAP food help and Medicaid, at 257 Cornelison Avenue in Jersey City."
+   }
+  ],
+  "places": [
+   {
+    "name": "Waterfront Park",
+    "note": "A riverside park at 7100 River Road, shared by Guttenberg and North Bergen. The town holds events here through the year."
+   },
+   {
+    "name": "Monument Park",
+    "note": "A small park on Boulevard East between 70th and 71st Streets that hosts the town's free outdoor concerts and art festival."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Citizen Department (Town of Guttenberg)",
+    "https://guttenbergnj.org/Departments/senior-citizen-department"
+   ],
+   [
+    "New Bus Schedule for Seniors (Town of Guttenberg)",
+    "https://www.guttenbergnj.org/News/View/9080/new-bus-schedule-for-seniors"
+   ],
+   [
+    "Nutrition Program Available for Residents Ages 60+ (Town of Guttenberg)",
+    "https://guttenbergnj.org/News/View/1471/nutrition-program-available-for-residents-ages-60"
+   ],
+   [
+    "Guttenberg Brief newsletter, October 2026 (Town of Guttenberg)",
+    "https://guttenbergnj.org/_Content/pdf/Newsletter-Oct-2026.pdf"
+   ],
+   [
+    "Hours and Locations (North Bergen Free Public Library)",
+    "https://nbpl.org/hours-and-locations/"
+   ],
+   [
+    "Division on Aging (Hudson County)",
+    "https://www.hcnj.us/aging-and-veteran-affairs/aging/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "metuchen",
+  "name": "Metuchen",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "The Metuchen Senior Center at 15 Center Street is a drop-in spot for residents 60 and over, with coffee, cards, mahjong, ceramics, Zumba Gold, line dancing and monthly luncheons. Membership is free for Metuchen residents, and the center's wheelchair accessible minibus gives free rides to doctors, shopping and center activities. The library on Middlesex Avenue delivers books to residents who can't get out.",
+  "seniorCenter": {
+   "name": "Metuchen Senior Center",
+   "address": "15 Center Street, Metuchen, NJ 08840",
+   "phone": "732-632-8524",
+   "url": "https://metuchennj.org/departments/senior-citizens-center",
+   "notes": "Open Monday to Friday, 9 a.m. to 3 p.m., with shorter summer hours. Free for Metuchen residents 60 and over (and residents with special needs); seniors from nearby towns can join for $60 a year. Sign up online through the borough's recreation portal or pick up a form at the center. Weekly programs include ceramics, bridge and chair exercise on Mondays, bingo and Zumba Gold on Tuesdays, mahjong, line dancing and a walking club on Wednesdays, art, chair yoga and Zumba on Thursdays, and Rummikub and canasta on Fridays. There are also monthly luncheons and movie days. Also reachable at 732-632-8502 or seniorcenter@metuchen.com."
+  },
+  "transport": {
+   "name": "Metuchen Senior Center Minibus",
+   "phone": "732-632-8524",
+   "url": "https://metuchennj.org/government/forms/senior-citizens-center/249-mini-bus-policy/file",
+   "notes": "Free, wheelchair accessible rides from home for Metuchen residents 60 and over, weekdays by appointment, to medical visits, shopping, hair appointments and center activities. The last bus is at 2:30 p.m. Call at least one day ahead, and try to book appointments between 10 a.m. and 1 p.m. Riders must be able to meet the bus at the curb, and a caregiver may come along. There's a ShopRite run every Monday and other store trips most days. Menlo Park Terrace is not served even with an 08840 zip code. For trips outside town, Middlesex County RIDE takes reservations for residents 60 and over at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Metuchen Public Library",
+   "address": "480 Middlesex Avenue, Metuchen, NJ 08840",
+   "phone": "732-632-8526",
+   "url": "https://metuchenlibrary.org/library-services",
+   "notes": "Homebound Service brings books and other materials to Metuchen cardholders who can't come in, whether for a short time after an illness or for good. Call or email info@metuchenlibrary.org to sign up, and a librarian will set up deliveries and can show you the library's digital resources in person. If you can get to the library but can't come inside, call when you arrive and staff will bring your holds out to the car. Open Monday to Thursday 10 a.m. to 9 p.m., Friday and Saturday 10 a.m. to 5 p.m., and Sunday 1 to 5 p.m. (Sundays closed in summer). A big renovation starts in 2027, so check hours before you go."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's first stop for information and referrals for seniors, people with disabilities and caregivers, including screening for county, state and federal programs. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Middlesex County Senior Meal Program",
+    "phone": "732-745-2062",
+    "url": "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services",
+    "note": "Home delivered meals and lunch sites for residents 60 and over, with vegetarian and diabetic options. The suggested donation is $2.75 for a delivered meal and $2.25 at a lunch site, but no one is turned away."
+   },
+   {
+    "name": "Middlesex County Board of Social Services",
+    "phone": "732-745-3500",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for benefits such as SNAP food help and Medicaid, at 181 How Lane in New Brunswick."
+   }
+  ],
+  "places": [
+   {
+    "name": "Roosevelt Park",
+    "note": "The county's oldest park, just over the line in Edison at 151 Parsonage Road, with a paved path around an eight-acre lake and a meditation garden."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Citizens Center (Borough of Metuchen)",
+    "https://metuchennj.org/departments/senior-citizens-center"
+   ],
+   [
+    "Senior Center Mini Bus Policy (Borough of Metuchen)",
+    "https://metuchennj.org/government/forms/senior-citizens-center/249-mini-bus-policy/file"
+   ],
+   [
+    "How to activate your Senior Center membership (Borough of Metuchen)",
+    "https://metuchennj.org/meetings/resident-forms/department-documents/senior-citizens-center/membership-registration-instructions/252-how-to-activate-your-senior-center-membership-resident"
+   ],
+   [
+    "Library Services (Metuchen Public Library)",
+    "https://metuchenlibrary.org/library-services"
+   ],
+   [
+    "Homebound Service Policy (Metuchen Public Library)",
+    "https://metuchenlibrary.org/policies/homebound-service-policy"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Roosevelt Park (Middlesex County)",
+    "https://www.middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/89/36"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "dover",
+  "name": "Dover",
+  "county": "morris",
+  "countyName": "Morris County",
+  "intro": "Dover has no stand-alone senior center, but older residents can join a Morris County senior lunch at St. John's Episcopal Church downtown twice a week. The town runs a free Senior Dial a Ride for residents 55 and over, and Hurd Park, with its cherry trees and memorials, is an easy place for a walk.",
+  "seniorCenter": {
+   "name": "Dover senior lunch site (Morris County Nutrition Program)",
+   "address": "St. John's Episcopal Church, 11 South Bergen Street, Dover, NJ 07801",
+   "phone": "973-361-9376",
+   "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Local-Congregate-Dining",
+   "notes": "Dover does not have its own senior center. The closest thing is this Morris County Nutrition Program lunch site, open Mondays and Thursdays from 11 a.m. to 2 p.m. The meal is free, with a suggested $2 donation. Call the site and ask to register for congregate dining. For other town questions, Dover Town Hall is at 37 North Sussex Street, 973-366-2200, weekdays 8:30 a.m. to 4:30 p.m."
+  },
+  "transport": {
+   "name": "Dover Senior Dial a Ride",
+   "phone": "862-210-4036",
+   "url": "https://www.dover.nj.us/cn/webpage.cfm?tpid=17037",
+   "notes": "Free rides for Dover residents 55 and over and residents with disabilities, to places like Town Hall, Saint Clare's Hospital, ShopRite and the senior buildings. Call Town Hall weekdays, 8:30 a.m. to 4:30 p.m., at least 24 hours ahead (36 hours is appreciated). No rides on weekends or holidays, and the service closes when Town Hall closes for weather."
+  },
+  "library": {
+   "name": "Dover Free Public Library",
+   "address": "32 East Clinton Street, Dover, NJ 07801",
+   "phone": "973-366-0172",
+   "url": "https://www.dfpl.org/",
+   "notes": "Books and audiobooks, plus e-books and audiobooks through Libby and Consumer Reports online. An adult crochet and needlework group meets Monday mornings with no sign-up needed. Open Monday, Tuesday and Thursday 10 a.m. to 8 p.m., Wednesday and Friday 10 a.m. to 6 p.m., and Saturday 10 a.m. to 4 p.m. Call to ask about large print and help with computers."
+  },
+  "more": [
+   {
+    "name": "Morris County Division of Aging, Disabilities and Community Programming",
+    "phone": "973-285-6848",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming",
+    "note": "The county office on aging at 340 West Hanover Avenue, Morris Township, weekdays 8:30 a.m. to 4:30 p.m. Help with care management, caregiver support, senior centers and transportation. Toll free 800-564-4656."
+   },
+   {
+    "name": "Morris County Home Delivered Meals",
+    "phone": "973-285-6856",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals",
+    "note": "Five meals a week for Morris County residents 60 and over who have a disability, are homebound and can't always shop, cook or feed themselves. Free, with a suggested $2 donation per meal. Call the intake line to start; a nutrition assessment comes first."
+   },
+   {
+    "name": "Morris Area Paratransit System (MAPS)",
+    "phone": "973-829-8103",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/MAPS",
+    "note": "County curb to curb shared rides for residents 60 and over, veterans and people with disabilities, for medical visits, social services and grocery shopping. Register first, online or by form. Suggested donation $1 per round trip. Toll free 888-282-6277."
+   },
+   {
+    "name": "Dover Health Department",
+    "phone": "973-366-2200",
+    "url": "https://www.dover.nj.us/cn/webpage.cfm?tpid=2381",
+    "note": "The town health department, with a public health nurse on staff. Call Town Hall to reach it and ask about upcoming clinics."
+   }
+  ],
+  "places": [
+   {
+    "name": "Hurd Park",
+    "note": "A 6-acre town park with a Greek-style pavilion, war memorials and pink cherry trees along Jackson Brook each spring."
+   },
+   {
+    "name": "Hedden County Park",
+    "note": "A 380-acre Morris County park reached from Reservoir Avenue, with a pond, a fishing deck, trails and a picnic pavilion."
+   },
+   {
+    "name": "JFK Memorial Commons Park",
+    "note": "Tree-lined paths, benches and a large gazebo on the old Morris Canal basin, home of the town's Christmas tree lighting."
+   }
+  ],
+  "sources": [
+   [
+    "Local Congregate Dining (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Local-Congregate-Dining"
+   ],
+   [
+    "Transportation Services, Senior Dial a Ride (Town of Dover)",
+    "https://www.dover.nj.us/cn/webpage.cfm?tpid=17037"
+   ],
+   [
+    "Senior Resources (Town of Dover)",
+    "https://www.dover.nj.us/cn/webpage.cfm?tpid=18095"
+   ],
+   [
+    "Health Department (Town of Dover)",
+    "https://www.dover.nj.us/cn/webpage.cfm?tpid=2381"
+   ],
+   [
+    "Dover Parks (Town of Dover)",
+    "https://www.dover.nj.us/cn/webpage.cfm?tpid=18756"
+   ],
+   [
+    "Dover Free Public Library",
+    "https://www.dfpl.org/"
+   ],
+   [
+    "Dover Free Public Library (LibraryLinkNJ)",
+    "https://librarylinknj.org/library/2394"
+   ],
+   [
+    "Dover Free Public Library events",
+    "https://dfpl.libnet.info/septhome"
+   ],
+   [
+    "Aging, Disabilities and Community Programming (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming"
+   ],
+   [
+    "Home Delivered Meals (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals"
+   ],
+   [
+    "MAPS (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/MAPS"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "rockaway-township",
+  "name": "Rockaway Township",
+  "county": "morris",
+  "countyName": "Morris County",
+  "intro": "Rockaway Township's senior programs meet at the Robert A. Galdon Senior Citizen Building on Mount Hope Road, with crafts, dancing and exercise classes like chair yoga and low impact aerobics. Three senior clubs meet there and around town, the township Dial-A-Ride covers much of central Morris County, and a free Medicare counselor helps during open enrollment. Park Lake, also on Mount Hope Road, has a paved loop.",
+  "seniorCenter": {
+   "name": "Robert A. Galdon Senior Citizen Building",
+   "address": "19 Mount Hope Road, Rockaway, NJ 07866",
+   "phone": "973-983-2841",
+   "url": "https://www.rockawaytownship.org/166/Senior-Services",
+   "notes": "Run by the township Division of Parks, Recreation and Senior Services. Arts and crafts, dancing, and exercise classes such as Healthy Bones, low impact aerobics, chair yoga and an arthritis exercise program, in 8-week sessions. Exercise sign-up opens about a month before each session, in person at the Division of Recreation, with a doctor's form. Senior clubs meet on Monday afternoons, and a third club meets Thursday afternoons at the White Meadow Lake clubhouse; call the Division of Recreation for club contacts. Office hours are weekdays 8:30 a.m. to 4:30 p.m."
+  },
+  "transport": {
+   "name": "Rockaway Township Dial-A-Ride",
+   "phone": "973-983-2839",
+   "url": "https://www.rockawaytownship.org/180/Dial-A-Ride",
+   "notes": "For permanent township residents 62 and over, and residents with disabilities 21 and over. Book at least two weeks ahead. You get a confirmation call a day or two before; if not, call before 3 p.m. the day before. Rides go to Boonton, Denville, Dover, Randolph, Mine Hill, Parsippany, Roxbury, Rockaway Borough and nearby towns, and to Morristown and Cedar Knolls for appointments between 10 a.m. and 1 p.m. Be ready an hour before your appointment, since rides are shared."
+  },
+  "library": {
+   "name": "Rockaway Township Free Public Library",
+   "address": "61 Mount Hope Road, Rockaway, NJ 07866",
+   "phone": "973-627-2344",
+   "url": "https://www.rtlibrary.org/adult-services/",
+   "notes": "Lectures, crafts, computers and leisure reading, plus free e-books, movies and magazines through Libby, Kanopy and Hoopla, and Consumer Reports online. Open Monday to Thursday 9 a.m. to 8 p.m., Friday and Saturday 9 a.m. to 5 p.m., and Sunday 1 to 4 p.m. (closed Sundays in summer). The Hibernia Branch at 419 Green Pond Road (973-627-6872) is open Monday 11 a.m. to 5 p.m. and Wednesday 2 to 8 p.m. Ask the reference desk about large print and help with devices."
+  },
+  "more": [
+   {
+    "name": "Rockaway Township Medicare counselor (SHIP)",
+    "phone": "973-627-7200",
+    "url": "https://www.rockawaytownship.org/530/Medicare-Counselor--SHIP",
+    "note": "Free help comparing Medicare plans during open enrollment. Call the township and ask for extension 2054."
+   },
+   {
+    "name": "Morris County Division of Aging, Disabilities and Community Programming",
+    "phone": "973-285-6848",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming",
+    "note": "The county office on aging at 340 West Hanover Avenue, Morris Township, weekdays 8:30 a.m. to 4:30 p.m. Help with care management, caregiver support and the county ride service, MAPS. Toll free 800-564-4656."
+   },
+   {
+    "name": "Morris County Home Delivered Meals",
+    "phone": "973-285-6856",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals",
+    "note": "Five meals a week for Morris County residents 60 and over who have a disability, are homebound and can't always shop, cook or feed themselves. Free, with a suggested $2 donation per meal. A nutrition assessment comes first."
+   }
+  ],
+  "places": [
+   {
+    "name": "Park Lake (Lombardo Park)",
+    "note": "A 0.7-mile paved path around the lake at 8 Mount Hope Road, with shoreline fishing and free summer concerts at the gazebo."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Rockaway Township)",
+    "https://www.rockawaytownship.org/166/Senior-Services"
+   ],
+   [
+    "Dial-A-Ride (Rockaway Township)",
+    "https://www.rockawaytownship.org/180/Dial-A-Ride"
+   ],
+   [
+    "Senior Exercise (Rockaway Township)",
+    "https://www.rockawaytownship.org/161/Senior-Exercise"
+   ],
+   [
+    "Medicare Counselor, SHIP (Rockaway Township)",
+    "https://www.rockawaytownship.org/530/Medicare-Counselor--SHIP"
+   ],
+   [
+    "Senior/Caregiver Resources (Rockaway Township)",
+    "https://www.rockawaytownship.org/552/SeniorCaregiver-Resources"
+   ],
+   [
+    "Park Lake (Rockaway Township)",
+    "https://www.rockawaytownship.org/facilities/facility/details/Park-Lake-14"
+   ],
+   [
+    "Adult Services (Rockaway Township Free Public Library)",
+    "https://www.rtlibrary.org/adult-services/"
+   ],
+   [
+    "Rockaway Township Free Public Library",
+    "https://www.rtlibrary.org/"
+   ],
+   [
+    "Aging, Disabilities and Community Programming (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming"
+   ],
+   [
+    "Home Delivered Meals (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals"
+   ],
+   [
+    "Free Online Resources (Rockaway Township Free Public Library)",
+    "https://www.rtlibrary.org/free-online-resources/"
+   ],
+   [
+    "Hours (Rockaway Township Free Public Library)",
+    "https://www.rtlibrary.org/hours/"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "jefferson",
+  "name": "Jefferson Township",
+  "county": "morris",
+  "countyName": "Morris County",
+  "intro": "Jefferson Township's Senior Center on Schoolhouse Road in Oak Ridge hosts a Morris County lunch three days a week and the Golden Age Club of the Milton Area. The township runs a free Dial-A-Ride for residents 60 and over, and its health center holds blood pressure checks at both senior clubs every month. Mahlon Dickerson Reservation, with Saffin Pond, is right in town.",
+  "seniorCenter": {
+   "name": "Jefferson Township Senior Center",
+   "address": "54 Schoolhouse Road, Oak Ridge, NJ 07438",
+   "phone": "973-208-1001",
+   "url": "https://www.jeffersontownship.net/245/Senior-Citizens-Services",
+   "notes": "Phone hours are 7:30 a.m. to 3 p.m. The Morris County Nutrition Program serves lunch here at 11 a.m. on Mondays, Tuesdays and Thursdays for a suggested $2 donation (call 973-208-0788 to sign up). The Golden Age Club of the Milton Area meets here on the second and fourth Mondays. The Lakeland Seniors club meets every other Tuesday at Camp Jefferson, 82 Weldon Road (Recreation Department, 973-663-8404)."
+  },
+  "transport": {
+   "name": "Jefferson Township Dial-A-Ride",
+   "phone": "973-208-6123",
+   "url": "https://www.jeffersontownship.net/499/Dial-A-Ride",
+   "notes": "Free curb to curb rides for township residents 60 and over, or 18 and over with a permanent disability. Fill out a registration form first. Medical trips run weekdays within 12 to 15 miles of the municipal complex, for appointments between 9 a.m. and 1 p.m.; call at least three business days ahead, by noon. Grocery trips for the next week must be booked before noon Thursday, with a four-bag limit. When Jefferson schools close or open late for weather, Dial-A-Ride closes or starts late too."
+  },
+  "library": {
+   "name": "Jefferson Township Public Library",
+   "address": "1031 Weldon Road, Oak Ridge, NJ 07438",
+   "phone": "973-208-6244",
+   "url": "https://www.jeffersonlibrary.net/Services",
+   "notes": "Public computers, copier and fax, free Wi-Fi and a notary public. Residents who can't get to the library can use the Morris County Library's free Libraries by Mail service. Open Monday to Friday 9:30 a.m. to 9 p.m., Saturday 9:30 a.m. to 6 p.m. and Sunday 1 to 5 p.m."
+  },
+  "more": [
+   {
+    "name": "Jefferson Township Health Department clinics",
+    "phone": "973-663-0700",
+    "url": "https://www.jeffersontownship.net/175/Health-Center-Clinic-Schedule",
+    "note": "Monthly blood pressure checks at the two senior clubs, plus fall flu clinics and screenings at the Public Health Center, 57 Minnisink Road, Lake Hopatcong. Appointments are needed."
+   },
+   {
+    "name": "Morris County Division of Aging, Disabilities and Community Programming",
+    "phone": "973-285-6848",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming",
+    "note": "The county office on aging at 340 West Hanover Avenue, Morris Township, weekdays 8:30 a.m. to 4:30 p.m. Help with care management, caregiver support and the county ride service, MAPS. Toll free 800-564-4656."
+   },
+   {
+    "name": "Morris County Home Delivered Meals",
+    "phone": "973-285-6856",
+    "url": "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals",
+    "note": "Five meals a week for Morris County residents 60 and over who have a disability, are homebound and can't always shop, cook or feed themselves. Free, with a suggested $2 donation per meal. A nutrition assessment comes first."
+   }
+  ],
+  "places": [
+   {
+    "name": "Mahlon Dickerson Reservation",
+    "note": "A county park of more than 3,500 acres at 955 Weldon Road, with quiet Saffin Pond for fishing and the Headley Overlook."
+   },
+   {
+    "name": "Ashley Cove",
+    "note": "A small township spot at 1 Ripplewood Drive, Lake Hopatcong, with picnic tables and water access."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Citizens Services (Jefferson Township)",
+    "https://www.jeffersontownship.net/245/Senior-Citizens-Services"
+   ],
+   [
+    "Senior Citizen Organizations (Jefferson Township)",
+    "https://www.jeffersontownship.net/708/Senior-Citizen-Organizations"
+   ],
+   [
+    "Dial-A-Ride (Jefferson Township)",
+    "https://www.jeffersontownship.net/499/Dial-A-Ride"
+   ],
+   [
+    "Health Center Clinic Schedule (Jefferson Township)",
+    "https://www.jeffersontownship.net/175/Health-Center-Clinic-Schedule"
+   ],
+   [
+    "Recreation Facilities (Jefferson Township)",
+    "https://www.jeffersontownship.net/211/Recreation-Facilities"
+   ],
+   [
+    "Jefferson Township Public Library",
+    "https://www.jeffersonlibrary.net/"
+   ],
+   [
+    "Library hours (Jefferson Township Public Library)",
+    "https://www.jeffersonlibrary.net/About+Us/Location%2C+Hours%2C+%26+Holidays"
+   ],
+   [
+    "Services (Jefferson Township Public Library)",
+    "https://www.jeffersonlibrary.net/Services"
+   ],
+   [
+    "Libraries by Mail (Jefferson Township Public Library)",
+    "https://www.jeffersonlibrary.net/Borrowing+%26+More/Libraries+By+Mail"
+   ],
+   [
+    "Local Congregate Dining (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Local-Congregate-Dining"
+   ],
+   [
+    "Aging, Disabilities and Community Programming (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming"
+   ],
+   [
+    "Home Delivered Meals (Morris County)",
+    "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/Nutrition-Program/Home-Delivered-Meals"
+   ],
+   [
+    "Mahlon Dickerson Reservation (Morris County Parks)",
+    "https://www.morrisparks.net/parks_trails/mahlon-dickerson-reservation/"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "galloway",
+  "name": "Galloway Township",
+  "county": "atlantic",
+  "countyName": "Atlantic County",
+  "intro": "The Galloway Township Senior Center on the White Horse Pike is open weekdays and doubles as an Atlantic County lunch site for adults 60 and over, and the county runs weekday rides for older residents. The library's Galloway branch is on Jimmie Leeds Road, and the Edwin B. Forsythe refuge's Wildlife Drive in Oceanville makes an easy outing by car.",
+  "seniorCenter": {
+   "name": "Galloway Township Senior Center",
+   "address": "621 West White Horse Pike, Egg Harbor City, NJ 08215",
+   "phone": "609-568-5073",
+   "url": "https://www.gtnj.org/index.php/departments/community-services/senior-services",
+   "notes": "Run by the township's Community Services department and open Monday to Friday, 8:30 a.m. to 4:30 p.m. It is also an Atlantic County nutrition site for adults 60 and over, with lunch served every weekday during the program's 9 a.m. to 1 p.m. hours. There is no charge, and a $1 donation is suggested for the meal. For the lunch program, or a ride to it, call the nutrition site at 609-241-0246."
+  },
+  "transport": {
+   "name": "Atlantic County Transportation Unit",
+   "phone": "609-645-5910",
+   "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/transportation-services",
+   "notes": "Weekday county rides for residents 60 and over, people with disabilities and veterans going to qualified medical centers, for medical visits, nutrition sites, grocery shopping and more. Reservations are required: call weekdays between 9 a.m. and 4 p.m., up to 7 days ahead for medical and other essential trips. Riders 62 and over also pay reduced NJ Transit bus fares; show a Reduced Fare ID, Medicare card or a government ID with your birth date."
+  },
+  "library": {
+   "name": "Atlantic County Library System, Galloway Township Branch",
+   "address": "306 East Jimmie Leeds Road, Galloway, NJ 08205",
+   "phone": "609-652-2352",
+   "url": "https://atlanticlibrary.org/galloway_township_branch/",
+   "notes": "Public computers, free Wi-Fi, printing, copies with free scan to email, and a fax machine. The county library's free Books by Mail service is open to qualifying patrons; call 609-625-2776, ext. 6324, to ask about eligibility. Call the branch for hours and to ask about large print."
+  },
+  "more": [
+   {
+    "name": "Atlantic County Office on Aging (Division of Intergenerational Services)",
+    "phone": "888-426-9243",
+    "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/area-agency-on-aging-office-on-aging",
+    "note": "The county office on aging in the Shoreview Building, 101 South Shore Road, Northfield, staffed weekdays 8:30 a.m. to 4:30 p.m. Help with PAAD and Senior Gold, adult day care, transportation, home delivered meals, caregiver support groups, SHIP Medicare counseling and free legal help for low-income residents. From outside the county, call 609-645-5965."
+   },
+   {
+    "name": "Atlantic County Home Delivered Meals",
+    "phone": "888-426-9243",
+    "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/senior-centers-nutrition-project",
+    "note": "Meals brought to adults 60 and over who can't leave home and can't make their own meals. Call the county line to ask."
+   }
+  ],
+  "places": [
+   {
+    "name": "Edwin B. Forsythe National Wildlife Refuge",
+    "note": "An 8-mile self-guided Wildlife Drive from 800 Great Creek Road, Oceanville, with observation towers at Gull Pond and Turtle Cove."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Galloway Township)",
+    "https://www.gtnj.org/index.php/departments/community-services/senior-services"
+   ],
+   [
+    "Senior Centers/Nutrition Project (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/senior-centers-nutrition-project"
+   ],
+   [
+    "Transportation Services (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/transportation-services"
+   ],
+   [
+    "Additional Public Transit Information (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/transportation-services/additional-public-transit-information"
+   ],
+   [
+    "Area Agency on Aging/Office on Aging (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/area-agency-on-aging-office-on-aging"
+   ],
+   [
+    "Division of Intergenerational Services (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services"
+   ],
+   [
+    "Galloway Township Branch (Atlantic County Library System)",
+    "https://atlanticlibrary.org/galloway_township_branch/"
+   ],
+   [
+    "Books by Mail (Atlantic County Library System)",
+    "https://atlanticlibrary.org/booksbymail/"
+   ],
+   [
+    "Auto Tour (Edwin B. Forsythe National Wildlife Refuge)",
+    "https://fws.gov/refuge/edwin-b-forsythe/visit-us/activities/auto-tour"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "east-windsor",
+  "name": "East Windsor",
+  "county": "mercer",
+  "countyName": "Mercer County",
+  "intro": "The East Windsor Township Senior Center on Lanning Boulevard was expanded in 2022 and now has a game room with billiards, a computer room, an arts and crafts room and a weekday lunch. Membership is free for East Windsor and Hightstown residents 60 and over. A township community bus runs to local shops and doctors, and the paved Etra Lake Pathway is an easy walk.",
+  "seniorCenter": {
+   "name": "East Windsor Township Senior Center",
+   "address": "40 Lanning Boulevard, East Windsor, NJ 08520",
+   "phone": "609-371-7192",
+   "url": "https://www.east-windsor.nj.us/senior-services",
+   "notes": "Open Monday to Friday, 8 a.m. to 4 p.m., for East Windsor and Hightstown residents 60 and over. Fill out a membership form at the front desk and bring proof of age and residency. Yoga, tai chi, balance, line dancing and Zumba, watercolor and crafts, computer tutoring, monthly trips, and monthly blood pressure and cholesterol checks. Lunch through the Mercer County nutrition program is served weekdays at 11:30 a.m. for a suggested $1 donation. For closings, call 609-443-4000 ext. 400."
+  },
+  "transport": {
+   "name": "East Windsor Community Bus and Mercer County TRADE",
+   "phone": "609-530-1971",
+   "url": "https://www.east-windsor.nj.us/senior-services",
+   "notes": "The township's wheelchair accessible community bus takes senior residents to shopping centers and medical offices in East Windsor and Hightstown, Monday to Thursday, by appointment, for 50 cents round trip. For rides elsewhere, Mercer County TRADE gives free rides (suggested $1 donation) to residents 60 and over and adults with disabilities within the county and up to 5 miles past its border. Call 609-530-1971 and press 1 to book, up to 14 days ahead."
+  },
+  "library": {
+   "name": "Mercer County Library, Hickory Corner Branch",
+   "address": "138 Hickory Corner Road, East Windsor, NJ 08520",
+   "phone": "609-448-1330",
+   "url": "https://mcl.org/branches/hickorycorner/",
+   "notes": "Open Monday to Thursday 9:30 a.m. to 8:30 p.m., Friday and Saturday 9:30 a.m. to 5 p.m., and Sunday 12:30 to 5 p.m. during the school year. Homebound Borrowing brings books, movies and audiobooks to cardholders who can't get out, with volunteers visiting about every two to three weeks; no doctor's note is needed. The Twin Rivers Branch at 276 Abbington Drive also offers free computers and Wi-Fi."
+  },
+  "more": [
+   {
+    "name": "Mercer County Office on Aging and ADRC",
+    "phone": "609-989-6661",
+    "url": "https://mercercounty.org/departments/human-services/aging-disability-resource-connection",
+    "note": "The county office on aging at 2210 Hamilton Avenue, Hamilton. Help with home care, Medicare and Medicaid choices, caregiver support, care management, transportation and nutrition programs for residents 60 and over."
+   },
+   {
+    "name": "Mercer County Nutrition Program",
+    "phone": "609-989-6650",
+    "url": "https://www.mercercounty.org/departments/human-services/aging-disability-resource-connection/office-on-aging/nutrition-program-for-older-adults",
+    "note": "Registers older adults for the county senior lunch program, including the one at the East Windsor Senior Center. Suggested donation $1 a meal."
+   },
+   {
+    "name": "Operation Blue Angel (East Windsor Police)",
+    "phone": "609-448-5678",
+    "url": "https://www.east-windsor.nj.us/operationblueangel",
+    "note": "A free township lockbox so police can get in during an emergency, for residents 55 and over, or with a medical condition, who live alone or are often home alone. Apply with the form on the township website or drop it off at police headquarters, 80 One Mile Road."
+   }
+  ],
+  "places": [
+   {
+    "name": "Etra Lake Park",
+    "note": "Township park at 9 Disbrow Hill Road, with the paved Etra Lake Pathway, about 0.9 mile along the lake."
+   },
+   {
+    "name": "Rocky Brook Pathway",
+    "note": "A wide paved path of about 0.8 mile in the northwest part of town, near the municipal building."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (East Windsor Township)",
+    "https://www.east-windsor.nj.us/senior-services"
+   ],
+   [
+    "East Windsor Senior Center location (East Windsor Township)",
+    "https://www.east-windsor.nj.us/maps/location/EastWindsorSeniorCenter"
+   ],
+   [
+    "Expanded Senior Center opening (East Windsor Township)",
+    "https://www.east-windsor.nj.us/news/post/16257/"
+   ],
+   [
+    "Libraries (East Windsor Township)",
+    "https://www.east-windsor.nj.us/libraries"
+   ],
+   [
+    "Parks and Pathways (East Windsor Township)",
+    "https://east-windsor.nj.us/parks-and-pathways"
+   ],
+   [
+    "Hickory Corner Branch (Mercer County Library System)",
+    "https://mcl.org/branches/hickorycorner/"
+   ],
+   [
+    "Homebound Borrowing (Mercer County Library System)",
+    "https://mcl.org/services/homebound-borrowing/"
+   ],
+   [
+    "Aging and Disability Resource Connection (Mercer County)",
+    "https://mercercounty.org/departments/human-services/aging-disability-resource-connection"
+   ],
+   [
+    "Office on Aging (Mercer County)",
+    "https://mercercounty.org/departments/human-services/aging-disability-resource-connection/office-on-aging"
+   ],
+   [
+    "Nutrition Program for Older Adults (Mercer County)",
+    "https://www.mercercounty.org/departments/human-services/aging-disability-resource-connection/office-on-aging/nutrition-program-for-older-adults"
+   ],
+   [
+    "Operation Blue Angel (East Windsor Township)",
+    "https://www.east-windsor.nj.us/operationblueangel"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "roselle",
+  "name": "Roselle",
+  "county": "union",
+  "countyName": "Union County",
+  "intro": "In Roselle, senior programs run out of the Recreation Department at the Anthony Amalfe Community Center on Shaffer Avenue, which hosts a Union County senior lunch every Thursday and a senior holiday luncheon. The borough runs a senior bus on east and west routes, and Warinanco Park, with its lakeside path and flower garden, sits right on the Elizabeth line.",
+  "seniorCenter": {
+   "name": "Anthony Amalfe Community Center (Roselle Recreation Department)",
+   "address": "1268 Shaffer Avenue, Roselle, NJ 07203",
+   "phone": "908-245-6717",
+   "url": "https://boroughofroselle.com/departments/recreation_department.php",
+   "notes": "Roselle has no separate senior center. The Recreation Department, open 8 a.m. to 4 p.m., plans senior events such as a holiday luncheon; call to reserve a spot and arrange a ride. Union County's Senior Cafe serves lunch here on Thursdays for adults 60 and over, with a suggested $1.75 donation. Reserve at least two days ahead at 908-527-4877."
+  },
+  "transport": {
+   "name": "Roselle Senior Citizen Bus",
+   "phone": "908-245-5600",
+   "url": "https://boroughofroselle.com/community/senior_citizen_bus_route.php",
+   "notes": "The borough's senior bus runs an East route and a West route around town; the schedules are posted as flyers on the borough website. Call Borough Hall for times and stops. For trips anywhere in Union County, Union County Paratransit gives rides to residents 60 and over and people with disabilities for $6 round trip; reserve in advance at 908-241-8300."
+  },
+  "library": {
+   "name": "Roselle Memorial Library",
+   "address": "104 West Fourth Avenue, Roselle, NJ 07203",
+   "phone": "908-245-5809",
+   "url": "https://rosellelibrary.org/",
+   "notes": "Public computers and internet, ESL classes and a notary for $1 per signature, by appointment (bring photo ID). Open Monday to Wednesday 9 a.m. to 8 p.m., Thursday and Friday 9 a.m. to 5 p.m., and Saturday 10 a.m. to 2 p.m. Call to ask about large print and help for readers who can't get out."
+  },
+  "more": [
+   {
+    "name": "Union County Division on Aging",
+    "phone": "908-527-4870",
+    "url": "https://ucnj.org/dhs/welcome-to-the-union-county-division-on-aging/",
+    "note": "The county office on aging at 10 Elizabethtown Plaza, Elizabeth, weekdays 8 a.m. to 4:30 p.m. (call before visiting). Help with home care, benefits, caregiver support and legal referrals. Toll free 888-280-8226; Spanish 908-527-4863."
+   },
+   {
+    "name": "Meals to You (Union County home delivered meals)",
+    "phone": "908-527-4877",
+    "url": "https://ucnj.org/dhs/home-delivered-meals/",
+    "note": "The county's home delivered meal program for older adults who qualify. Call the Division on Aging for a screening."
+   },
+   {
+    "name": "Union County Division of Social Services, Eastern office",
+    "phone": "908-965-2700",
+    "url": "https://ucnj.org/dhs/wp-content/uploads/sites/21/2026/03/Resource-Directory_3.2026.pdf",
+    "note": "The county office for public benefits that serves Roselle, at 342 Westminster Avenue, Elizabeth."
+   },
+   {
+    "name": "Roselle Health Department",
+    "phone": "908-634-4550",
+    "url": "https://boroughofroselle.com/departments/health_department.php",
+    "note": "The borough health office at 210 Chestnut Street, first floor."
+   }
+  ],
+  "places": [
+   {
+    "name": "Warinanco Park",
+    "note": "Union County park on the Roselle and Elizabeth line, with a walking path around the lake and an ice skating rink."
+   },
+   {
+    "name": "Henry S. Chatfield Memorial Garden",
+    "note": "A flower garden inside Warinanco Park, planted with fragrant perennials that draw butterflies and other pollinators."
+   }
+  ],
+  "sources": [
+   [
+    "Recreation Department (Borough of Roselle)",
+    "https://boroughofroselle.com/departments/recreation_department.php"
+   ],
+   [
+    "Senior Holiday Luncheon (Borough of Roselle)",
+    "https://boroughofroselle.com/news_detail_T2_R950.php"
+   ],
+   [
+    "Senior Citizen Bus Route (Borough of Roselle)",
+    "https://boroughofroselle.com/community/senior_citizen_bus_route.php"
+   ],
+   [
+    "Health Department (Borough of Roselle)",
+    "https://boroughofroselle.com/departments/health_department.php"
+   ],
+   [
+    "Roselle Memorial Library",
+    "https://rosellelibrary.org/"
+   ],
+   [
+    "Notary Service (Roselle Memorial Library)",
+    "https://rosellelibrary.org/notary-service/"
+   ],
+   [
+    "Union County Senior Cafe sites",
+    "https://ucnj.org/dhs/wp-content/uploads/sites/21/2025/02/Updated-Senior-Cafe-English.pdf"
+   ],
+   [
+    "Union County Division on Aging",
+    "https://ucnj.org/dhs/welcome-to-the-union-county-division-on-aging/"
+   ],
+   [
+    "Home Delivered Meals (Union County)",
+    "https://ucnj.org/dhs/home-delivered-meals/"
+   ],
+   [
+    "Union County Human Services Resource Directory, March 2026",
+    "https://ucnj.org/dhs/wp-content/uploads/sites/21/2026/03/Resource-Directory_3.2026.pdf"
+   ],
+   [
+    "Warinanco Park map (Union County)",
+    "https://ucnj.org/wp-content/uploads/2025/10/Warinanco-Park-2.pdf"
+   ],
+   [
+    "Union County gardens (Chatfield Garden)",
+    "https://ucnj.org/parks-recreation/gardens/"
+   ]
+  ],
+  "updated": "2026-12-10"
  }
 ]
