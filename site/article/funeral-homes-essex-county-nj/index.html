@@ -1657,7 +1657,7 @@ function route(){
  if(/^#(s\d+|faq|g-[A-Z])$/.test(raw)){const el=document.getElementById(raw.slice(1));if(el)el.scrollIntoView();return}
  const [ ,p1,p2]=raw.replace(/^#\/?/,"/").split("/");let html,nav="",title="Seniors of NJ";window.__pageFaq=null;
  if(!p1){html=home();nav="__home"}
- else if(p1==="hub"){html=hubPage(p2);nav=p2;title=(HUB[p2]?.name||"")+" for New Jersey seniors | Seniors of NJ"}
+ else if(p1==="hub"){html=hubPage(p2);nav=p2;title=({caregiving:"Senior care and caregiving in New Jersey: where to start",health:"Health and Medicare for seniors in New Jersey",benefits:"New Jersey senior benefits: property tax, PAAD, Medicare help",home:"Senior housing and legal help in New Jersey",living:"Living well after 60 in New Jersey",["things-to-do"]:"Things to do for seniors in New Jersey"})[p2]||(HUB[p2]?.name||"")+" for New Jersey seniors | Seniors of NJ"}
  else if(p1==="article"){html=articlePage(p2);nav=AS[p2]?.hub;title=AS[p2]?((AS[p2].seoTitle||AS[p2].title)+((AS[p2].seoTitle||AS[p2].title).length<=48?" | Seniors of NJ":"")):"Seniors of NJ"}
  else if(p1==="steps"){html=stepsPage(p2);const st=X.steps.find(s=>s.slug===p2);nav=st?.hub;if(st)title=st.seoTitle||st.title+" | Seniors of NJ"}
  else if(p1==="county"){html=countyPage(p2);nav="counties";if(CS[p2]){const a1=CS[p2].name+" NJ senior services: office on aging, rides and care",a2=CS[p2].name+" NJ senior services: office on aging and rides";title=a1.length<=64?a1:a2}}
@@ -1667,7 +1667,7 @@ function route(){
  else if(p1==="dates")html=datesPage();
  else if(p1==="glossary")html=glossaryPage();
  else if(p1==="directory")html=directoryPage();
- else if(p1==="find-help"){html=findHelpPage(p2);nav="caregiving";title=(p2&&HCATS[p2]?HCATS[p2].t:"Find care help in New Jersey")+" | Seniors of NJ"}
+ else if(p1==="find-help"){html=findHelpPage(p2);nav="caregiving";title=p2&&HCATS[p2]?HCATS[p2].t+" | Seniors of NJ":"Elder care help in NJ: care managers, home care, adult day"}
  else if(p1==="towns"){html=townsPage();nav="counties";title="Senior services by town in New Jersey | Seniors of NJ"}
  else if(p1==="town"){html=townPage(p2);nav="counties";const tt=(TOWNS||[]).find(x=>x.slug===p2);if(tt){const t1=tt.name+" NJ senior center, senior services and care",t2=tt.name+" NJ senior center and senior services";title=tt.seniorCenter&&tt.seniorCenter.name?(t1.length<=62?t1:t2):"Senior services in "+tt.name+", NJ | Seniors of NJ"}}
  else if(p1==="es"&&p2){html=articlePage(p2,true);const ea=ESS[p2];if(ea)title=ea.seoTitle||ea.title}
