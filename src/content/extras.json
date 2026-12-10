@@ -67,6 +67,7 @@
   {
    "slug": "sign-up-for-medicare",
    "title": "Sign up for Medicare at 65",
+   "seoTitle": "How to sign up for Medicare at 65 in NJ, step by step",
    "dek": "The order of operations for getting Medicare right the first time, including if you're still working.",
    "hub": "health",
    "photo": "paperwork",
@@ -95,7 +96,40 @@
      "t": "Check for help paying",
      "d": "<p>If your income is modest, apply for PAAD, Senior Gold and Medicare Savings Programs. One NJSave application covers several. See <a href=\"#/article/prescription-and-bill-help\">Help with prescriptions and bills</a>.</p>"
     }
-   ]
+   ],
+   "faq": [
+    {
+     "q": "When can I sign up for Medicare at 65?",
+     "a": "Your Initial Enrollment Period lasts seven months. It starts three months before the month you turn 65 and ends three months after it. If you sign up before your birthday month, coverage starts the month you turn 65. If you sign up in your birthday month or later, it starts the next month."
+    },
+    {
+     "q": "Do I have to sign up if I already get Social Security?",
+     "a": "No. If you already get Social Security benefits when you turn 65, you are enrolled in Parts A and B automatically and your card comes in the mail."
+    },
+    {
+     "q": "What if I'm still working at 65?",
+     "a": "If you or your spouse have health coverage through a current job, you can often wait on Part B. When that job or coverage ends, you get an eight month Special Enrollment Period to sign up without a penalty. Ask your employer for written proof of coverage."
+    },
+    {
+     "q": "What happens if I sign up for Part B late?",
+     "a": "You can owe a late enrollment penalty of an extra 10% for each full year you could have had Part B but didn't. For most people it lasts as long as they have Part B. Our <a href=\"#/tools/medicare-late-penalty-calculator\">late penalty calculator</a> shows the cost."
+    },
+    {
+     "q": "Where can I get free help choosing a plan in New Jersey?",
+     "a": "New Jersey's SHIP counselors compare plans for free and sell nothing. Call 1-800-792-8820."
+    }
+   ],
+   "sources": [
+    [
+     "Medicare.gov: When does Medicare coverage start?",
+     "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start"
+    ],
+    [
+     "Medicare.gov: Avoid late enrollment penalties",
+     "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties"
+    ]
+   ],
+   "updated": "2026-12-10"
   }
  ],
  "checklists": [

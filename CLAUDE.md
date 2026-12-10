@@ -57,7 +57,7 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - The "Fact-checked against official sources" line sits at the start of the bottom disclaimer, not in the byline (owner, Dec 5 2026).
 
 ## Home Happenings ad copy (owner, Dec 5 2026)
-- Every ad says "From $40 an hour" (HH_PRICE). Life Story Films ads (np:1) show no hourly price.
+- Every ad says "From $40 a session" (HH_PRICE; owner, Dec 10 2026: hourly rates start at $60, but half-hour lessons start at $40, so never say "$40 an hour"). Life Story Films ads (np:1) show no price.
 - Keep each ad to a short headline plus one short line, even on phones (text-wrap balance/pretty).
 - Location: HH_TOWNS lists the towns Home Happenings serves. A town page names the town only if it is on that list ("In-home activities in Verona"). Essex and Passaic county pages name the county. Everything else says "Essex and Passaic County". Never imply service outside the list.
 
@@ -70,10 +70,10 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 
 ## Ad text layout (owner, Dec 6 2026)
 - Every line of ad text is one line, or two even lines (text-wrap:balance on all ad headlines and body lines). No 3-line ad text and no one or two word leftovers.
-- The trust line is two nowrap chips ("✓ Background checked" and "✓ From $40 an hour") that sit side by side or stack cleanly. The home band line is "Checked local pros." plus the price, as two nowrap pieces; the area is already in the yellow pill, so don't repeat it.
+- The trust line is two nowrap chips ("✓ Background checked" and "✓ From $40 a session") that sit side by side or stack cleanly. The home band line is "Checked local pros." plus the price, as two nowrap pieces; the area is already in the yellow pill, so don't repeat it.
 
 ## Ad lengths (owner, Dec 7 2026)
-- Mix short and long Home Happenings ads: short ones name one activity (slim strips), medium ones name three or four (mix), long ones show a chip list of eight activities (many, many2 in HH_ADS, rendered as .hhchips). Phones under 414px and the desktop sidebar show five chips plus "+ more"; chips never pass two rows. Only real Home Happenings activities (Fitness, Art, Music, Yoga, Tech Help, Meal Prep, Life Stories, Gardening, Chess, Cards). Keep Life Stories out of chip lists so "From $40 an hour" stays true (film ads stay np:1).
+- Mix short and long Home Happenings ads: short ones name one activity (slim strips), medium ones name three or four (mix), long ones show a chip list of eight activities (many, many2 in HH_ADS, rendered as .hhchips). Phones under 414px and the desktop sidebar show five chips plus "+ more"; chips never pass two rows. Only real Home Happenings activities (Fitness, Art, Music, Yoga, Tech Help, Meal Prep, Life Stories, Gardening, Chess, Cards). Keep Life Stories out of chip lists so "From $40 a session" stays true (film ads stay np:1).
 - No popups of any kind (owner, Dec 7 2026): no cookie banner, signup popup or arrival prompt.
 - Narrow phones: a max-width 359px block keeps the header, lists, FAQ summaries, section headers and the county map inside 320px. All 456 pages checked at 320, 360 and 390px with no sideways scroll.
 - Ad photos must show the activity the ad names first (owner, Dec 7 2026): piano keys and hands, the painting, cards on the table, the phone in hand, plants. Text that pairs with a photo leads with that photo's activity (painting photo: "Art, music..."). The kitchen (family at a table), couple-walking and grandparent-child photos don't show meal prep, training or a film, so the cook, fit, film, short5, short6 and short7 creatives and their end banners are out of rotation until real photos of cooking, a trainer session and a life-story interview are added.
@@ -82,3 +82,15 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 ## What Home Happenings is (owner, Dec 8 2026)
 - About half the ads show "At-home lessons and activities for older adults" (HH_WHAT) under the Home Happenings name; hhWhat(k) picks by page path so a page with two ads always has it on one. The home band always shows it. No "Ad" or "Sponsored" word on any ad.
 - Ad photos should show the activity being done, ideally two people (a pro or family member with an older adult) at home. The shell cannot download stock photos, so new two-person photos must be added by hand.
+
+## Email list (owner, Dec 10 2026)
+- Every signup form (footer, in-guide card, slide-up) posts to Netlify Forms (form "newsletter", backup) AND to netlify/functions/subscribe.mjs, which adds the reader to Resend as a contact with properties source_site="Seniors of NJ" and signup_page. All of Aaron's content sites use the same Resend account and the same source_site tag so every list lives in one place (Resend > Contacts, filter by source_site). The Resend plan allows only 3 segments, so tag with properties, not segments.
+- The function needs RESEND_API_KEY (Netlify env, production, functions scope). It sends a short welcome email from hello@seniorsofnj.com only after seniorsofnj.com is verified in Resend (DNS records: resend._domainkey TXT, send MX/TXT, rsend CNAME). The welcome email never mentions Home Happenings.
+- Slide-up (suSlide in src/index.html): English guides only, appears after the reader passes half the article, once per visitor (localStorage sonj_su), closes with one tap or Esc, never shows during prerender (navigator.webdriver). Same copy as the other signups.
+
+## SEO structure (Dec 10 2026)
+- Town pages: title "<Town> NJ senior center, senior services and care" (shorter form if over 62 chars), a "Care and help at home near <Town>" link grid (careLinks: only county guides that exist), and a 5-question FAQ built from the town's own data (faqBlock sets window.__pageFaq, which build_static.js turns into FAQPage schema). Town pages also get Place schema with the senior center as CivicStructure.
+- County pages: title "<County> NJ senior services: office on aging, rides and care", care link grid and a 4-question FAQ.
+- Hubs, /articles, /towns, /counties and /es get CollectionPage + ItemList schema; tools get WebApplication; articles get citation (their sources) in Article schema; steps pages can carry faq and sources in extras.json.
+- llms-full.txt (full text of every English guide) is written next to llms.txt on every build.
+- Search Console shows our strongest pages are town and county senior center pages (positions 7 to 12). When adding towns, pick ones people already search for (queries that land on /towns/). Don't build pages that compete with Aaron's other sites (Senior Living Spots owns senior living community listings, Senior Move Helper owns move managers, Park & Path owns parks, Free Happenings owns free events, The Sandwichers covers caregiver life topics).
