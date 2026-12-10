@@ -12768,5 +12768,566 @@
    ]
   ],
   "updated": "2026-12-10"
+ },
+ {
+  "slug": "brick",
+  "name": "Brick Township",
+  "county": "ocean",
+  "countyName": "Ocean County",
+  "intro": "Brick Township Senior Services runs the Brick Senior Center on Aurora Place for residents 60 and over, with yoga, art, mah jong and line dancing. The township also runs a free door to door senior shuttle around town, including rides to dialysis. The Ocean County Library's Brick Branch is on Chambers Bridge Road, and Windward Beach Park has a beach, bocce courts and fishing piers.",
+  "seniorCenter": {
+   "name": "Brick Senior Center (Brick Township Senior Services)",
+   "address": "500 Aurora Place, Brick, NJ 08723",
+   "phone": "732-920-8686",
+   "url": "https://www.bricknj.gov/departments/senior_services.php",
+   "notes": "For residents 60 and over. Open Monday to Friday, 8 am to 4 pm. Programs include a book club, floor and chair yoga, art classes, mah jong, Zumba, line dancing and holiday parties, and a monthly calendar is posted on the township site. Staff also help one on one with Medicare, prescription coverage, property taxes and applications for assistance programs, and certified SHIP counselors offer free Medicare plan reviews. The county directory lists group meals at the center too, so call for the lunch schedule. Ask about Project Icebox, a free magnet holder for your emergency medical information."
+  },
+  "transport": {
+   "name": "Brick Township Senior Shuttle",
+   "phone": "732-920-8686",
+   "url": "https://www.bricknj.gov/departments/senior_services.php",
+   "notes": "Free door to door rides for Brick residents 60 and over, Monday to Friday. It goes to the Senior Center, medical appointments in Brick, local shopping and outings, and it also carries residents to dialysis in Brick. Call Senior Services to book. For trips elsewhere in the county, Ocean Ride's Reserve-A-Ride (732-736-8989, press 1) takes riders 60 and over, mainly to medical visits, for $6 round trip or $3 with a PAAD card. Book weekdays 8:15 am to 4:15 pm, up to four weeks ahead."
+  },
+  "library": {
+   "name": "Ocean County Library, Brick Branch",
+   "address": "301 Chambers Bridge Road, Brick, NJ 08723",
+   "phone": "732-477-4513",
+   "url": "https://theoceancountylibrary.org/services/homebound-services/home-borrowers-service",
+   "notes": "If you can't get to the library because of illness or disability, the free Home Borrowers Service sends a volunteer about every three weeks to drop off and pick up books (732-349-6200 ext. 5530). Books by Mail mails books to homebound card holders (ext. 5541). Both need a form signed by your doctor."
+  },
+  "more": [
+   {
+    "name": "Ocean County Office of Senior Services",
+    "phone": "732-929-2091",
+    "url": "https://www.co.ocean.nj.us/OC/SeniorServices/frmHomeSS.aspx",
+    "note": "The county office on aging at 1005 Hooper Avenue in Toms River. It helps older adults and caregivers with programs, long term care services and forms. Toll free 1-800-668-4899."
+   },
+   {
+    "name": "Meals on Wheels Ocean County",
+    "phone": "609-978-6868",
+    "url": "https://www.co.ocean.nj.us/WebContentFiles/OnlineDirectory.pdf",
+    "note": "Hot meals delivered Monday to Friday to homebound adults 60 and over who can't make their own meals, with a friendly check in at each visit. Run by Community Services, Inc. of Ocean County."
+   },
+   {
+    "name": "Ocean County Board of Social Services",
+    "phone": "732-349-1500",
+    "url": "https://co.ocean.nj.us/socialservices/",
+    "note": "The county office for Medicaid, food and cash assistance, and senior help with home changes and escorted rides. Offices in Toms River, Lakewood and Manahawkin."
+   }
+  ],
+  "places": [
+   {
+    "name": "Windward Beach Park",
+    "note": "Township park at 265 Princeton Avenue with a beach, restrooms, bocce courts, a gazebo, playgrounds and fishing piers."
+   },
+   {
+    "name": "Traders Cove Marina and Park",
+    "note": "Township marina and park at 40 Mantoloking Road with walking paths, restrooms and concerts, movies and community events through the year."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Township of Brick)",
+    "https://www.bricknj.gov/departments/senior_services.php"
+   ],
+   [
+    "2026 Resource Directory (Ocean County Office of Senior Services)",
+    "https://www.co.ocean.nj.us/WebContentFiles/OnlineDirectory.pdf"
+   ],
+   [
+    "Office of Senior Services (County of Ocean)",
+    "https://www.co.ocean.nj.us/OC/SeniorServices/frmHomeSS.aspx"
+   ],
+   [
+    "Reserve-A-Ride (Ocean Ride)",
+    "https://co.ocean.nj.us/Transportation/frmReserve-A-Ride.aspx"
+   ],
+   [
+    "Branches (Ocean County Library)",
+    "https://theoceancountylibrary.org/Branches/branches.htm"
+   ],
+   [
+    "Home Borrowers Service (Ocean County Library)",
+    "https://theoceancountylibrary.org/services/homebound-services/home-borrowers-service"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Parks and Facilities (Township of Brick)",
+    "https://www.bricknj.gov/departments/recreation/parks_and_facilities.php"
+   ],
+   [
+    "Traders Cove Marina and Park (Township of Brick)",
+    "https://www.bricknj.gov/departments/recreation/traders_cove_marina.php"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "toms-river",
+  "name": "Toms River",
+  "county": "ocean",
+  "countyName": "Ocean County",
+  "intro": "The Toms River Senior Center on Garfield Avenue is free for anyone over 60, with Zumba, tai chi, billiards, bingo twice a week and weekly day trips. Its outreach team helps with Medicare, PAAD and property tax relief, and Medicare counselors are on staff. As the county seat, Toms River is also home to the county Office of Senior Services and the main branch of the Ocean County Library.",
+  "seniorCenter": {
+   "name": "Toms River Senior Center",
+   "address": "652 Garfield Avenue, Toms River, NJ 08753",
+   "phone": "732-341-1000",
+   "url": "https://www.tomsrivertownship.com/221/Senior-Services",
+   "notes": "Call ext. 8460 or 8461. Open Monday to Friday, 8 am to 4:30 pm, for anyone over 60, and every activity is free. Choose from Zumba, yoga, chair exercise, line dancing and tai chi, four free billiards tables, cards, mah jong and Rummikub, bingo on Tuesdays and Fridays, weekly day trips and themed parties. The Senior Outreach Program helps with Medicare, prescription plans, PAAD, heating and utility help, property tax relief and internet access, and makes home visits to help homebound residents with applications. A monthly newsletter and calendar are posted on the township site."
+  },
+  "transport": {
+   "name": "Ocean Ride Reserve-A-Ride",
+   "phone": "732-736-8989",
+   "url": "https://co.ocean.nj.us/Transportation/frmReserve-A-Ride.aspx",
+   "notes": "County door to door rides for residents 60 and over and adults with disabilities, mainly to medical appointments. Call and press 1, 8:15 am to 4:15 pm, up to four weeks ahead. It costs $6 round trip, or $3 with a PAAD card on file, and every vehicle has a wheelchair lift. The county resource directory also lists Toms River Senior Center rides to medical visits and food shopping for Toms River residents, so ask the center about them."
+  },
+  "library": {
+   "name": "Ocean County Library, Toms River Branch",
+   "address": "101 Washington Street, Toms River, NJ 08753",
+   "phone": "732-349-6200",
+   "url": "https://theoceancountylibrary.org/services/homebound-services/home-borrowers-service",
+   "notes": "The main branch of the county library system. If illness or disability keeps you home, the free Home Borrowers Service sends a volunteer about every three weeks to drop off and pick up books (ext. 5530). Books by Mail mails books to homebound card holders (ext. 5541). Both need a form signed by your doctor."
+  },
+  "more": [
+   {
+    "name": "Ocean County Office of Senior Services",
+    "phone": "732-929-2091",
+    "url": "https://www.co.ocean.nj.us/OC/SeniorServices/frmHomeSS.aspx",
+    "note": "The county office on aging at 1005 Hooper Avenue in Toms River. It helps older adults and caregivers with programs, long term care services and forms. Toll free 1-800-668-4899."
+   },
+   {
+    "name": "Meals on Wheels Ocean County",
+    "phone": "609-978-6868",
+    "url": "https://www.co.ocean.nj.us/WebContentFiles/OnlineDirectory.pdf",
+    "note": "Hot meals delivered Monday to Friday to homebound adults 60 and over who can't make their own meals, with a friendly check in at each visit. Run by Community Services, Inc. of Ocean County."
+   },
+   {
+    "name": "Ocean County Board of Social Services",
+    "phone": "732-349-1500",
+    "url": "https://co.ocean.nj.us/socialservices/",
+    "note": "The county office for Medicaid, food and cash assistance, at 1005 Hooper Avenue in Toms River."
+   },
+   {
+    "name": "Ocean County Health Department",
+    "phone": "732-341-9700",
+    "url": "https://oceancountyhealth.gov/",
+    "note": "County health department at 175 Sunset Avenue, Toms River, with immunization and clinic services. You can book a flu shot through its website."
+   }
+  ],
+  "places": [
+   {
+    "name": "Cattus Island County Park",
+    "note": "Free county park on Barnegat Bay at 1170 Cattus Island Boulevard, with marked trails and the free Cooper Environmental Center (732-270-6960)."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Township of Toms River)",
+    "https://www.tomsrivertownship.com/221/Senior-Services"
+   ],
+   [
+    "2026 Resource Directory (Ocean County Office of Senior Services)",
+    "https://www.co.ocean.nj.us/WebContentFiles/OnlineDirectory.pdf"
+   ],
+   [
+    "Office of Senior Services (County of Ocean)",
+    "https://www.co.ocean.nj.us/OC/SeniorServices/frmHomeSS.aspx"
+   ],
+   [
+    "Reserve-A-Ride (Ocean Ride)",
+    "https://co.ocean.nj.us/Transportation/frmReserve-A-Ride.aspx"
+   ],
+   [
+    "Branches (Ocean County Library)",
+    "https://theoceancountylibrary.org/Branches/branches.htm"
+   ],
+   [
+    "Home Borrowers Service (Ocean County Library)",
+    "https://theoceancountylibrary.org/services/homebound-services/home-borrowers-service"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Ocean County Board of Social Services",
+    "https://co.ocean.nj.us/socialservices/"
+   ],
+   [
+    "Ocean County Health Department",
+    "https://oceancountyhealth.gov/"
+   ],
+   [
+    "Cattus Island County Park guide (County of Ocean)",
+    "https://co.ocean.nj.us/WebContentFiles/b352fe3c-8b2f-4fd8-b6cb-47b2f889b645.pdf"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "keyport",
+  "name": "Keyport",
+  "county": "monmouth",
+  "countyName": "Monmouth County",
+  "intro": "The Keyport Senior Citizen Center on Second Street is free for Keyport residents and open to the wider Bayshore too, with table tennis, tai chi, chorus, ceramics and a social worker on Thursdays. On Tuesdays and Thursdays the free Skipper Bus loops through town to the grocery store, library and waterfront. The library is a short walk away on Broad Street, and the waterfront park has a pavilion and places to sit by the water.",
+  "seniorCenter": {
+   "name": "Keyport Senior Citizen Center",
+   "address": "110 Second Street, Keyport, NJ 07735",
+   "phone": "732-264-4916",
+   "url": "https://www.keyportonline.com/seniors",
+   "notes": "Office hours are 8:30 am to 4 pm on weekdays. Membership is free for Keyport residents, and non-residents can join for $50 a calendar year (membership form on the borough site). A recent monthly calendar included table tennis, canasta, cards, bingo, chorus, chess, chair yoga, Zumba, tai chi, Spanish, ceramics, open art and a writers' corner, plus a social worker on Thursday mornings. Monthly newsletters are posted on the borough website."
+  },
+  "transport": {
+   "name": "Ride in Monmouth (county shared ride)",
+   "phone": "732-431-6480",
+   "url": "https://www.visitmonmouth.com/page.aspx?ID=2900",
+   "notes": "County shared rides for Monmouth residents who are seniors or have a permanent disability and depend on transportation. Rides run weekdays, 7:30 am to 3:30 pm, first come first served. In town, the Skipper Bus is free for Keyport residents on Tuesdays and Thursdays, 10 am to 4 pm (last run 3 pm), to grocery stores, the library, Borough Hall, the senior center, the food pantry and the waterfront. Ask the senior center how to catch it."
+  },
+  "library": {
+   "name": "Keyport Free Public Library",
+   "address": "109 Broad Street, Keyport, NJ 07735",
+   "phone": "732-264-0543",
+   "url": "https://www.keyportlibrary.org/",
+   "notes": "Open Monday 10 am to 6 pm, Tuesday and Wednesday 10 am to 8 pm, Thursday and Friday 10 am to 6 pm, and Saturday 10 am to 2 pm. Public computers, copying, printing, scanning and fax are available. Call to ask about large print or help for readers who can't get out."
+  },
+  "more": [
+   {
+    "name": "Monmouth County Division on Aging, Disabilities and Veterans Services",
+    "phone": "732-431-7450",
+    "url": "https://monmouthadvs.com/aging-services/",
+    "note": "The county office on aging at 3000 Kozloski Road in Freehold, for residents 60 and over and their caregivers. It connects families with caregiver support, home delivered meals, Medicare counseling and benefits help. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Meals on Wheels of Monmouth County (Interfaith Neighbors)",
+    "phone": "732-775-0525",
+    "url": "https://interfaithneighbors.org/nutrition-meals-on-wheels/information-mow/",
+    "note": "Meals delivered to homebound residents over 60 who can't shop or cook and have little weekday help. Younger homebound adults with a disability can also apply."
+   },
+   {
+    "name": "Monmouth County Division of Social Services",
+    "phone": "732-431-6000",
+    "url": "https://www.visitmonmouth.com/Page.aspx?Id=163",
+    "note": "The county office for public benefits such as Medicaid and food assistance, at 3000 Kozloski Road in Freehold."
+   }
+  ],
+  "places": [
+   {
+    "name": "Keyport Waterfront Park",
+    "note": "A four acre waterfront park with an open air pavilion, a pedestrian plaza and seating areas."
+   }
+  ],
+  "sources": [
+   [
+    "Keyport Senior Citizen Center (Borough of Keyport)",
+    "https://www.keyportonline.com/seniors"
+   ],
+   [
+    "Senior Center Newsletter, May 2026 (Borough of Keyport)",
+    "https://www.keyportonline.com/filestorage/99/2200/2202/May_Newsletter_2026.pdf"
+   ],
+   [
+    "Transit and Skipper Bus (Borough of Keyport)",
+    "https://www.keyportonline.com/about/transportation-parking-utilities/transit/"
+   ],
+   [
+    "Ride in Monmouth (Monmouth County Division of Transportation)",
+    "https://www.visitmonmouth.com/page.aspx?ID=2900"
+   ],
+   [
+    "Keyport Free Public Library",
+    "https://www.keyportlibrary.org/"
+   ],
+   [
+    "Aging Services (Monmouth County Division on Aging, Disabilities and Veterans Services)",
+    "https://monmouthadvs.com/aging-services/"
+   ],
+   [
+    "Meals on Wheels information (Interfaith Neighbors)",
+    "https://interfaithneighbors.org/nutrition-meals-on-wheels/information-mow/"
+   ],
+   [
+    "Food Assistance (Monmouth County)",
+    "https://visitmonmouth.com/page.aspx?ID=2693"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Keyport Waterfront Park redevelopment (NJ Department of Environmental Protection)",
+    "https://www.nj.gov/dep/srp/brownfields/success/keyport.htm"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "collingswood",
+  "name": "Collingswood",
+  "county": "camden",
+  "countyName": "Camden County",
+  "intro": "The Collingswood Senior Community Center on West Collings Avenue is open on weekdays for pinochle, line dancing, chair yoga, tai chi and a Friday knitting group, and residents can simply drop in to watch TV or play cards. The Collingswood Senior Citizens and the local AARP chapter both meet there each month. In summer, Knight Park hosts free movie nights on Thursdays.",
+  "seniorCenter": {
+   "name": "Collingswood Senior Community Center",
+   "address": "30 West Collings Avenue, Collingswood, NJ 08108",
+   "phone": "856-854-4440",
+   "url": "https://www.collingswood.com/things_to_do/parks_and_recreation/collingswood_community_center.php",
+   "notes": "Open Monday to Friday, 9 am to 4:30 pm, and residents may stop by any time to watch TV, play cards or relax. The fall 2026 schedule includes pinochle on Mondays, line dancing on Tuesdays, chair yoga on Tuesdays and Thursdays ($10), Tai Chi for Arthritis and Fall Prevention on Wednesdays and Fridays ($3 a session), Hand and Foot cards on Thursdays, and knitting and Scrabble on Fridays. From September to June, the Collingswood Senior Citizens meet the first Tuesday of the month at noon, and AARP meets the last Monday at noon. Want to start a new group? Call the center."
+  },
+  "transport": {
+   "name": "SEN-HAN Transit (SCUCS)",
+   "phone": "856-456-3344",
+   "url": "https://www.camdencounty.com/service/aging-and-disability-services/transportation/",
+   "notes": "Camden County's door to door ride service for older adults and residents with disabilities, run by SCUCS. Call to ask about rides to medical visits, shopping and senior nutrition sites, and how far ahead to book."
+  },
+  "more": [
+   {
+    "name": "Camden County Division of Aging and Disability Services",
+    "phone": "856-858-3220",
+    "url": "https://www.camdencounty.com/service/aging-and-disability-services/",
+    "note": "The county office on aging. It connects older adults and caregivers with nutrition programs, rides, benefits help and in-home services."
+   },
+   {
+    "name": "Camden County Home Delivered Meals",
+    "phone": "856-374-6325",
+    "url": "https://www.camdencounty.com/service/aging-and-disability-services/home-delivered-meals/",
+    "note": "Meals delivered to Camden County seniors who are homebound and can't prepare their own meals. A doctor's note may be needed. Call or email meals@camdencounty.com to apply."
+   },
+   {
+    "name": "Camden County Board of Social Services",
+    "phone": "856-225-8800",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for SNAP, Medicaid and financial help, at 101 Woodcrest Road, Cherry Hill."
+   }
+  ],
+  "places": [
+   {
+    "name": "Knight Park",
+    "note": "Collingswood park with a gazebo, where free movies play at dusk on Thursdays in July and August. Bring a chair."
+   }
+  ],
+  "sources": [
+   [
+    "Collingswood Senior Community Center (Borough of Collingswood)",
+    "https://www.collingswood.com/things_to_do/parks_and_recreation/collingswood_community_center.php"
+   ],
+   [
+    "Transportation (Camden County Aging and Disability Services)",
+    "https://www.camdencounty.com/service/aging-and-disability-services/transportation/"
+   ],
+   [
+    "Aging and Disability Services (Camden County)",
+    "https://www.camdencounty.com/service/aging-and-disability-services/"
+   ],
+   [
+    "Home Delivered Meals (Camden County)",
+    "https://www.camdencounty.com/service/aging-and-disability-services/home-delivered-meals/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Movies in Knight Park (Borough of Collingswood)",
+    "https://www.collingswood.com/things_to_do/parks_and_recreation/movies_in_knight_park.php"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "deptford",
+  "name": "Deptford Township",
+  "county": "gloucester",
+  "countyName": "Gloucester County",
+  "intro": "The Deptford Township Senior Center on Tanyard Road is home to the township's senior clubs, with a big gathering hall, a pool table, a piano and a bocce court out back. For a weekday hot lunch, Gloucester County runs a senior nutrition site in Deptford at the First Baptist Church of Jericho. The Deptford Free Public Library lends free passes to local museums, and the county office on aging is next door in West Deptford.",
+  "seniorCenter": {
+   "name": "Deptford Township Senior Center",
+   "address": "1341 Tanyard Road, Deptford, NJ 08096",
+   "phone": "856-845-0804",
+   "url": "https://deptford-nj.org/parks-recreation/senior-center",
+   "notes": "Listed by Deptford Parks and Recreation, next to the Bridlewood Estates entrance. The center is where the township's senior clubs meet, with a large gathering hall, pool table, piano, TV area and kitchen, plus a path to a gazebo and a bocce court. The township does not post a schedule online, so call Parks and Recreation (weekdays 8:30 am to 4:30 pm) to find a club and its meeting days."
+  },
+  "transport": {
+   "name": "Gloucester County Division of Transportation Services",
+   "phone": "856-227-7392",
+   "url": "https://gloucestercountynj.gov/706/Transportation",
+   "notes": "Curb to curb county rides for seniors, people with disabilities and other eligible residents. Advance reservations are required. Call scheduling at 856-227-7392, weekdays 8:30 am to 4 pm; for general questions call 856-686-8355, 8 am to 4 pm."
+  },
+  "library": {
+   "name": "Deptford Free Public Library",
+   "address": "670 Ward Drive, Deptford, NJ 08096",
+   "phone": "856-848-9149",
+   "url": "https://deptfordpubliclibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 8 pm, and Friday and Saturday 10 am to 4 pm. You can book a free half hour with a reference librarian for technology help. Adult card holders can borrow free museum passes, including the Battleship New Jersey and the Museum of American History in Deptford, and the library has computers, Wi-Fi, copying and faxing."
+  },
+  "more": [
+   {
+    "name": "Gloucester County Division of Senior Services",
+    "phone": "856-384-6900",
+    "url": "https://www.gloucestercountynj.gov/303/Seniors",
+    "note": "The county office on aging and lead agency for the county Aging and Disability Resource Connection, at 115 Budd Boulevard in West Deptford. Open weekdays 8:30 am to 4 pm, and appointments are recommended. Ask for an information and assistance specialist."
+   },
+   {
+    "name": "Gloucester County Nutrition Program (Serv-A-Tray and lunch sites)",
+    "phone": "856-468-1648",
+    "url": "https://gloucestercountynj.gov/939/Nutrition-Program",
+    "note": "The Deptford lunch site (856-468-1648) is at the First Baptist Church of Jericho, 981 Mail Avenue, with lunch served at 11 am for a voluntary $1.25 donation. Homebound residents 60 and over who can't shop or cook and have no one to help can get a midday meal delivered (Serv-A-Tray), with frozen meals for weekends; call Senior Services at 856-384-6900 to apply."
+   },
+   {
+    "name": "Gloucester County Division of Social Services",
+    "phone": "856-582-9200",
+    "url": "https://www.gloucestercountynj.gov/510/Social-Services",
+    "note": "The county office for public assistance programs, at 400 Hollydell Drive in Sewell."
+   }
+  ],
+  "places": [
+   {
+    "name": "Museum of American History at Deptford",
+    "note": "At 138 Andaloro Way. Borrow a free pass for two adults from the Deptford library."
+   },
+   {
+    "name": "Red Bank Battlefield Park",
+    "note": "County park on the Delaware River at 100 Hessian Avenue in nearby National Park, site of the Revolutionary War Battle at Red Bank and the 1748 Whitall House."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Center (Township of Deptford)",
+    "https://deptford-nj.org/parks-recreation/senior-center"
+   ],
+   [
+    "Division of Transportation Services (Gloucester County)",
+    "https://gloucestercountynj.gov/706/Transportation"
+   ],
+   [
+    "Senior Services (Gloucester County)",
+    "https://www.gloucestercountynj.gov/303/Seniors"
+   ],
+   [
+    "Nutrition Program (Gloucester County)",
+    "https://gloucestercountynj.gov/939/Nutrition-Program"
+   ],
+   [
+    "Adults (Deptford Free Public Library)",
+    "https://deptfordpubliclibrary.org/adults/"
+   ],
+   [
+    "Museum Passes (Deptford Free Public Library)",
+    "https://deptfordpubliclibrary.org/museum-passes/"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Red Bank Battlefield Park (Gloucester County)",
+    "https://gloucestercountynj.gov/facilities/facility/details/red-bank-battlefield-park-3"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "slug": "ventnor-city",
+  "name": "Ventnor City",
+  "county": "atlantic",
+  "countyName": "Atlantic County",
+  "intro": "The Ventnor Senior Center is in the city's Community Building on Atlantic Avenue, one of the free county senior centers run by the Katz JCC, with a weekday lunch for anyone 60 and over. The Ventnor branch of the county library shares the same address. Ventnor's own stretch of boardwalk, about 1.7 miles long, leads to a fishing pier at Cornwall Avenue.",
+  "seniorCenter": {
+   "name": "Ventnor Senior Center (Katz JCC)",
+   "address": "6500 Atlantic Avenue, Ventnor City, NJ 08406",
+   "phone": "609-822-9239",
+   "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/senior-centers-nutrition-project",
+   "notes": "Part of Atlantic County's senior nutrition project, run by the Milton and Betty Katz JCC in the Community Building. Open to residents 60 and over, Monday to Friday, 9 am to 1 pm. A lunch is served daily. There is no charge to take part, though a $1 donation is requested. Call the site to arrange a ride to the center."
+  },
+  "transport": {
+   "name": "Atlantic County Transportation Unit",
+   "phone": "609-645-5910",
+   "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-public-health/the-source/transportation",
+   "notes": "County rides for seniors, veterans, people with disabilities and other qualifying residents, Monday to Friday, 8 am to 4 pm. Reservations are required; call weekdays between 9 am and 4 pm. Rides to the Ventnor Senior Center can be arranged by calling the center."
+  },
+  "library": {
+   "name": "Atlantic County Library System, Ventnor Branch",
+   "address": "6500 Atlantic Avenue, Ventnor City, NJ 08406",
+   "phone": "609-823-4614",
+   "url": "https://atlanticlibrary.org/category/branches/ventnor",
+   "notes": "In the same building as the senior center. If you can't get out, the free Books-By-Mail service mails large print books, audiobooks, DVDs and more to your door with a return label, and adds new titles every month. Ask branch staff or call 609-625-2776 ext. 6324 to see if you qualify."
+  },
+  "more": [
+   {
+    "name": "Atlantic County Office on Aging (Area Agency on Aging)",
+    "phone": "1-888-426-9243",
+    "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/area-agency-on-aging-office-on-aging",
+    "note": "The county office on aging at 101 South Shore Road in Northfield. Staff answer questions on PAAD, Senior Gold, transportation, home delivered meals and caregiver support groups, 8:30 am to 4:30 pm, and certified SHIP counselors help with Medicare choices by appointment. From outside the county, call 609-645-5965."
+   },
+   {
+    "name": "Atlantic County Home Delivered Meals",
+    "phone": "1-888-426-9243",
+    "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/senior-centers-nutrition-project",
+    "note": "Meals delivered to frail residents 60 and over who can't leave home and can't prepare their own meals."
+   },
+   {
+    "name": "Atlantic County Fix-It Program",
+    "phone": "1-888-426-9243",
+    "url": "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/area-agency-on-aging-office-on-aging",
+    "note": "Handrails and minor home repairs for residents 60 and over whose safety is at risk, so they can keep living at home."
+   },
+   {
+    "name": "Atlantic County Department of Family and Community Development",
+    "phone": "609-348-3001",
+    "url": "https://www.atlantic-county.org/family-community-development/",
+    "note": "The county social services agency for public assistance programs, at 1333 Atlantic Avenue in Atlantic City."
+   }
+  ],
+  "places": [
+   {
+    "name": "Ventnor City Fishing Pier",
+    "note": "An ocean pier at Cornwall Avenue and the Boardwalk for fishing and sightseeing, with seasonal rates. Piermaster: 609-823-7944."
+   },
+   {
+    "name": "Ventnor Boardwalk",
+    "note": "About 1.7 miles of city boardwalk along the beach, with the fishing pier at Cornwall Avenue."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Centers/Nutrition Project (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/senior-centers-nutrition-project"
+   ],
+   [
+    "Area Agency on Aging, Office on Aging (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-intergenerational-services/area-agency-on-aging-office-on-aging"
+   ],
+   [
+    "Transportation (Atlantic County)",
+    "https://www.atlanticcountynj.gov/government/county-departments/department-of-human-services/division-of-public-health/the-source/transportation"
+   ],
+   [
+    "Ventnor Branch (Atlantic County Library System)",
+    "https://atlanticlibrary.org/category/branches/ventnor"
+   ],
+   [
+    "Internet use policy with branch list (Atlantic County Library System)",
+    "https://atlanticlibrary.org/wp-content/uploads/2026/03/internet-use-policy-0226.pdf"
+   ],
+   [
+    "Books-By-Mail (Atlantic County Library System)",
+    "https://atlanticlibrary.org/booksbymail"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ],
+   [
+    "Welcome to Ventnor City (City of Ventnor)",
+    "https://ventnorcity.org/welcome-to-ventnor-city"
+   ],
+   [
+    "Coastal flood plan, city owned assets (City of Ventnor)",
+    "https://ventnorcity.org/media/33000%20Current%20Coastal%20Flood.pdf"
+   ]
+  ],
+  "updated": "2026-12-10"
  }
 ]
