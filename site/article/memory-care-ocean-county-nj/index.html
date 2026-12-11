@@ -845,6 +845,11 @@ p,li,dd,dt,figcaption,summary,label,.dek,.lede,.tag,.kicker,.meta,.t2 span,.t2 b
 .hhad b,.hhbn b,.hhslim b,.hh-county b,.hh-band b{text-wrap:balance}.hh-county b span,.hh-band b span{color:inherit!important;font-size:inherit!important}.hh-county .hh-go{display:block;margin-top:6px;white-space:nowrap}.hhad .p,.hhad .tr,.hhbn .bs,.hhslim span span,.hh-county span span,.hh-band .hh-txt>span{text-wrap:pretty}
 .hhad,.hh-county,.hh-band{box-shadow:0 2px 0 rgba(31,59,51,.06),0 8px 24px rgba(31,59,51,.08);border:1px solid #d9e3dc}.hhad:hover,.hh-county:hover,.hh-band:hover{box-shadow:0 2px 0 rgba(31,59,51,.08),0 12px 30px rgba(31,59,51,.14)}
 .hhad:hover b{color:var(--blue)}
+/* Talk to Remember sister ad (owner, Dec 11 2026): 6 memory/family guides only, replaces the HH sidebar card and phone end banner there */
+.hhad.ttr{background:#FBF6F1;border:1px solid #ead8cb}.hhad.ttr .ttrb{font-weight:800;font-size:16px;color:#2B2522;letter-spacing:0}
+.hhad.ttr b{color:#2B2522!important}.hhad.ttr .b{background:#B85C38!important;color:#fff!important}.hhad.ttr:hover .b{background:#a04f2f!important}
+.hhad.ttr-mob{margin:0}@media(min-width:1024px){.hhad.ttr-mob{display:none}}
+
 /* Ad color skins (owner, Dec 11 2026): cream, white, green, sage, sky rotate by page */
 .sk-white.hhbn,.sk-white.hh-county,.sk-white.hh-band,.sk-white.hhad{background:#fff!important;border:1px solid #d9e3dc!important;color:#1F3B33}
 .sk-sage.hhbn,.sk-sage.hh-county,.sk-sage.hh-band,.sk-sage.hhad{background:#E6EFE8!important;border:1px solid #cddfd2!important;color:#1F3B33}
@@ -1221,6 +1226,8 @@ const HH_SK=["sk-cream","sk-white","sk-green","sk-sage","sk-sky"];
 const hhH=()=>{const p=typeof location!=="undefined"?location.pathname+location.hash:"";return [...p].reduce((a,c)=>(a*41+c.charCodeAt(0))%9973,3)};
 const hhSk=slot=>HH_SK[(hhH()+slot*2)%5];
 const hhSkC=()=>["","sk-sage","sk-sky"][hhH()%3];
+const TTR_PAGES=["life-story-memoir-nj","gift-ideas-older-parents-nj","memory-screening-nj","dementia-diagnosis-nj","holidays-with-dementia-nj","staying-connected-nj"];
+function ttrAd(slug,spot){const self=slug==="staying-connected-nj";return `<a class="hhad ttr ${spot==="guide-sidebar"?"hhad-side":"ttr-mob"}" href="https://talktoremember.com/?utm_source=seniorsofnj&amp;utm_medium=display&amp;utm_campaign=sonj_ads&amp;utm_content=${spot}&amp;utm_term=article/${slug}" target="_blank" rel="sponsored noopener">${ph("phone-call","","")}<span class="t"><span class="ttrb">Talk to Remember</span><b>${self?"A voice journal that takes one minute":"Save a parent's stories"}</b><span class="p">${self?"Just talk. It writes the entry and keeps your stories.":"In their own voice, one minute a day."}</span><span class="b">Try it free &rarr;</span><span class="tr"><span>&#10003; 14 days free</span><span>&#10003; No card needed</span></span></span></a>`}
 const HH_BN=[{img:"video-call",h:"In-home tech and AI help",cta:"Get tech help"},{img:"piano",h:"Music lessons in the living room",cta:"See teachers"},{img:"painting",h:"Art lessons that come to the house",cta:"Book a lesson"}];
 const bnPick=s=>{const h=[...String(s)].reduce((a,c)=>(a*37+c.charCodeAt(0))%9973,11);return h%3!==0?HH_BN[h%HH_BN.length]:null};
 function hhBanner(ad){if(!HH_LIVE||!ad)return"";return `<a class="hhbn ${hhSk(1)}" href="https://homehappenings.com/?utm_source=seniorsofnj&amp;utm_medium=content_ad&amp;utm_campaign=content_sites&amp;utm_content=banner" target="_blank" rel="${HH_REL}">${ph(ad.img,"","")}<span class="bt">${hhBrand("Now in Essex and Passaic",hhWhat(1))}<b>${ad.h}</b><span class="bs">Background-checked pros.${ad.np?"":" "+HH_PRICE+"."}</span></span><span class="bb">${ad.cta} &rarr;</span></a>`}
@@ -1416,12 +1423,12 @@ function articlePage(slug,es){const a=es?ESS[slug]:AS[slug];if(!a)return notFoun
   <aside class="aside">
    ${a.keyFacts?.length?`<div class="keyfacts"><b>${T.kf}</b><ul>${a.keyFacts.map(k=>`<li>${k}</li>`).join("")}</ul></div>`:""}
    ${!es&&["caregiving","health","home"].includes(a.hub)&&a.slug!=="geriatric-care-manager-nj"?`<div class="callbox"><b>Want a professional guide?</b>A geriatric care manager can assess, plan and coordinate care for your family. See our list of <a href="#/find-help">care managers, social workers and home care agencies</a> across New Jersey, or read <a href="#/article/geriatric-care-manager-nj">what care managers do</a>.</div>`:""}
-   ${adOk?hhAd(adB===adA?HH_ADS.games:adB,"hhad-side"):""}
+   ${adOk?(TTR_PAGES.includes(slug)?ttrAd(slug,"guide-sidebar"):hhAd(adB===adA?HH_ADS.games:adB,"hhad-side")):""}
    <div class="callbox"><b>${T.talk}</b>${T.talk2} <span class="tel">1-877-222-3737</span>. ${T.or} <span class="tel">2-1-1</span>.</div>
    ${es?"":`<div class="callbox"><b>Tags</b><div style="display:flex;gap:6px;flex-wrap:wrap">${(a.tags||[]).map(t=>`<a class="chip" rel="nofollow" href="#/search/${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></div>`}
   </aside>
  </div></article>
- ${adOk?`<section class="sec hhbn-sec hhbn-mob"><div class="wrap">${hhBanner(bnPick(slug)||HH_BN[[...slug].length%HH_BN.length])}</div></section>`:""}${!es&&!a.ad&&suPick(slug)?`<section class="sec su-sec"><div class="wrap">${signup("su-card")}</div></section>`:""}${es?`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Más guías en español</h2><a href="#/es">Ver todas</a></div><div class="grid3">${(()=>{const o=ES.filter(x=>x.slug!==slug);const i=[...slug].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%997,7)%Math.max(1,o.length);return o.slice(i).concat(o.slice(0,i)).slice(0,3)})().map(r=>story(r,"r32",true)).join("")}</div></div></section>`:`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Keep reading</h2><a href="#/hub/${h.id}">More in ${h.name}</a></div><div class="grid3">${related.map(r=>story(r)).join("")}</div></div></section>`}`+(es?"":newsletter())}
+ ${adOk?`<section class="sec hhbn-sec hhbn-mob"><div class="wrap">${TTR_PAGES.includes(slug)?ttrAd(slug,"guide-banner"):hhBanner(bnPick(slug)||HH_BN[[...slug].length%HH_BN.length])}</div></section>`:""}${!es&&!a.ad&&suPick(slug)?`<section class="sec su-sec"><div class="wrap">${signup("su-card")}</div></section>`:""}${es?`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Más guías en español</h2><a href="#/es">Ver todas</a></div><div class="grid3">${(()=>{const o=ES.filter(x=>x.slug!==slug);const i=[...slug].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%997,7)%Math.max(1,o.length);return o.slice(i).concat(o.slice(0,i)).slice(0,3)})().map(r=>story(r,"r32",true)).join("")}</div></div></section>`:`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Keep reading</h2><a href="#/hub/${h.id}">More in ${h.name}</a></div><div class="grid3">${related.map(r=>story(r)).join("")}</div></div></section>`}`+(es?"":newsletter())}
 
 function stepsPage(slug){const s=X.steps.find(x=>x.slug===slug);if(!s)return notFound();const h=HUB[s.hub];
  return crumbs([[h.name,"#/hub/"+h.id],[s.title]])+`<div class="wrap phead"><span class="kicker">Step by step</span><h1>${esc(s.title)}</h1><p class="dek">${esc(s.dek)}</p></div>
