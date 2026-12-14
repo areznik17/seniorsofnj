@@ -161,7 +161,7 @@ For 2025 benefits, your income must be $168,268 or less for 2024 and $172,475 or
 # PAAD, Senior Gold and Medicare help: how NJ seniors save
 
 URL: https://seniorsofnj.com/article/prescription-and-bill-help/
-Updated: 2026-12-07
+Updated: 2026-12-14
 
 One New Jersey application can cut your prescription copays to $5, pay your Medicare premium and add $225 a year for utilities. Here is who qualifies in 2026.
 
@@ -197,7 +197,7 @@ PAAD covers prescription drugs, insulin and insulin supplies. It does not pay fo
 
 Senior Gold picks up where PAAD leaves off. It serves people whose income is up to $10,000 above the PAAD limit. You pay $15 plus 50% of the remaining cost of each covered prescription. Once your out-of-pocket costs pass $2,000 in a year ($3,000 for a married couple), you pay a flat $15 per prescription for the rest of your eligibility period. Unlike PAAD, Senior Gold does not pay your Part D premium. You must reapply every year.
 
-Open enrollment matters for PAAD membersMedicare open enrollment runs October 15 to December 7. If you are on PAAD and pick a Part D plan priced above the benchmark, you may owe part of the premium yourself. Free, unbiased counselors at the State Health Insurance Assistance Program (SHIP) can compare plans with you. Call 1-800-792-8820.
+Open enrollment matters for PAAD membersMedicare open enrollment runs October 15 to December 7 each year. If you are on PAAD and pick a Part D plan priced above the benchmark, you may owe part of the premium yourself. Free, unbiased counselors at the State Health Insurance Assistance Program (SHIP) can compare plans with you. Call 1-800-792-8820.
 
 ## What is Lifeline utility assistance?
 
@@ -315,7 +315,7 @@ Yes. The HAAAD program reimburses up to $500 for one hearing aid or $1,000 for t
 # Social Security's 3.6% raise for 2027: what it means in NJ
 
 URL: https://seniorsofnj.com/article/social-security-2027/
-Updated: 2026-11-20
+Updated: 2026-12-14
 
 Checks grow in January, but Medicare, the earnings test and your claiming age all shape what you actually keep. Plus how New Jersey taxes retirement income.
 
@@ -359,7 +359,7 @@ Example: a retired bus driver in TrentonSay you get $2,000 a month before Medica
 
 Two other rules matter here. First, a "hold harmless" provision protects most people from seeing their net check go down because of a Part B increase. Second, people with higher incomes pay an extra amount on top of the standard premium, based on their tax return from two years earlier. If your income dropped because you retired or lost a spouse, you can ask Social Security to use the newer figure.
 
-If paying Medicare premiums is a stretch, New Jersey's Medicare Savings Programs can cover Part B entirely for people with modest incomes. See our guide to prescription and bill help for the 2026 limits. Medicare open enrollment also runs October 15 to December 7, which is the time to review your drug plan or Medicare Advantage plan. Free counseling is available from SHIP at 1-800-792-8820.
+If paying Medicare premiums is a stretch, New Jersey's Medicare Savings Programs can cover Part B entirely for people with modest incomes. See our guide to prescription and bill help for the 2026 limits. Medicare open enrollment runs October 15 to December 7 each year, which is the time to review your drug plan or Medicare Advantage plan. Free counseling is available from SHIP at 1-800-792-8820.
 
 ## Can I work and collect Social Security?
 
@@ -429,7 +429,7 @@ On the Medicare side, the 2027 Part B deductible is $292, up from $283 in 2026. 
 
 - Open or check your my Social Security account. Watch for your COLA notice in December.
 
-- Review your Medicare coverage by December 7. Plan costs and drug lists change every year.
+- Review your Medicare coverage each fall. Open enrollment runs October 15 to December 7, and plan costs and drug lists change every year. If you are in a Medicare Advantage plan, you can make one change from January 1 to March 31, 2027.
 
 - Check New Jersey help you may be missing. The PAS-1 deadline for property tax relief was November 2, 2026. If you missed it, call 1-888-238-1233 and watch for the next application. Our property tax relief guide walks you through it.
 
@@ -7589,12 +7589,12 @@ It adds 10% to your premium for each full 12 months you could have had Part B bu
 # Medicare Advantage or Medigap? How to choose in New Jersey
 
 URL: https://seniorsofnj.com/article/advantage-vs-medigap/
-Updated: 2026-11-08
+Updated: 2026-12-14
 
-Open enrollment runs October 15 to December 7. Here is how the two paths really differ, the New Jersey Medigap rules most people never hear about, and the questions to ask before you sign.
+Open enrollment runs October 15 to December 7 each year. Here is how the two paths really differ, the New Jersey Medigap rules most people never hear about, and the questions to ask before you sign.
 
 Every fall, Medicare beneficiaries in New Jersey face the same question. Stay with Original Medicare and a Medigap policy, or go with a Medicare Advantage plan? The ads focus on free extras. The bigger questions are how you want to pay for care and how much freedom you want in picking doctors.
-Medicare Open Enrollment runs October 15 to December 7, 2026. Any change you make takes effect January 1, 2027. Here is how to think it through.
+Medicare Open Enrollment for 2027 ran October 15 to December 7, 2026, according to Medicare.gov. Changes made then take effect January 1, 2027. If you are in a Medicare Advantage plan, you can still make one change from January 1 to March 31, 2027. Here is how to think it through.
 
 ## What is the basic difference?
 Path one: Original Medicare plus Medigap plus Part D. Medicare itself pays your doctor and hospital bills. A Medigap policy from a private insurer picks up some or all of what Medicare leaves behind. That can include the Part A deductible and the 20% coinsurance on Part B services. A separate Part D plan covers prescriptions. You can see any doctor or hospital in the country that accepts Medicare. No referrals are needed.
@@ -7667,7 +7667,7 @@ Here is the catch. Leaving Advantage during either window does not by itself giv
 - Does the plan cover care when I travel or spend winters out of state?
 - For Medigap: which plan letter, and how has this company raised rates in recent years?
 - Am I in a guaranteed issue window right now, or will I face health questions?
-Watch the drug capIn 2026, Part D caps what you pay for covered drugs at $2,100 for the year. In 2027 the cap goes up to $2,400, and the highest deductible a plan can charge goes from $615 to $700. This applies to stand-alone plans and Advantage drug coverage alike. Check how 2027 plans handle your drugs before December 7.
+Watch the drug capIn 2026, Part D caps what you pay for covered drugs at $2,100 for the year. In 2027 the cap goes up to $2,400, and the highest deductible a plan can charge goes from $615 to $700. This applies to stand-alone plans and Advantage drug coverage alike. Check how your 2027 plan handles your drugs before your first refill in January.
 New to Medicare this year? Start with our Medicare 101 guide. If premiums are a strain, PAAD and Senior Gold may help.
 
 More guides that may help: Medicare for snowbirds and appealing a Medicare denial.
@@ -7687,7 +7687,7 @@ Yes. In New Jersey, insurers that sell Medigap must offer Plan D to people who b
 With Original Medicare, yes, at any hospital that accepts Medicare. With a Medicare Advantage plan, it depends on the plan's network. Confirm each hospital and doctor by name with the plan before you enroll.
 
 **When is Medicare open enrollment for 2027 coverage?**
-October 15 to December 7, 2026. Any change you make takes effect January 1, 2027. People already in a Medicare Advantage plan get one more change from January 1 to March 31.
+It ran October 15 to December 7, 2026, and changes take effect January 1, 2027. The next one runs October 15 to December 7, 2027. People already in a Medicare Advantage plan get one more change from January 1 to March 31.
 
 ## Sources
 - NJ DOBI: Medicare supplement coverage for people under 50: https://www.nj.gov/dobi/division_insurance/medsuppunder50/intro.html
@@ -8260,11 +8260,11 @@ Dental Lifeline Network's Donated Dental Services program matches people over 65
 # Medicare open enrollment for 2027: what NJ seniors should check
 
 URL: https://seniorsofnj.com/article/medicare-open-enrollment-2027-nj/
-Updated: 2026-11-20
+Updated: 2026-12-14
 
-You have until December 7, 2026 to change Medicare plans for next year. Here is what to look for in your plan's notice, how 2027 drug costs work, how PAAD and Senior Gold fit in, and where New Jersey residents get free help.
+Open enrollment for 2027 ended December 7, 2026, and changes start January 1. Here is what to look for in your plan's notice, how 2027 drug costs work, how PAAD and Senior Gold fit in, and where New Jersey residents get free help.
 
-Every fall, people with Medicare get a short window to fix what is not working. For 2027 coverage, that window is October 15 to December 7, 2026. Any change you make takes effect January 1, 2027.
+Every fall, people with Medicare get a short window to fix what is not working. For 2027 coverage, that window ran October 15 to December 7, 2026, according to Medicare.gov, and it has now closed. Changes made by December 7 take effect January 1, 2027. If you are in a Medicare Advantage plan, you still get one more change from January 1 to March 31, 2027, explained below.
 
 If you do nothing, most plans simply renew. That is fine if your plan still fits. The trouble is that plans change every year, and in New Jersey a good number of them are changing a lot. This guide walks you through what to check, how drug costs work in 2027, how New Jersey's PAAD and Senior Gold programs fit in, and where to get free, unbiased help.
 
@@ -8278,7 +8278,7 @@ Between October 15 and December 7 you can:
 
 - Join, drop or switch a stand-alone Part D drug plan if you have Original Medicare.
 
-The plan must receive your request by December 7. If you make more than one change, the last one you make before the deadline is the one that counts.
+The plan had to receive your request by December 7. If you made more than one change, the last one before the deadline is the one that counts. Open enrollment comes around again every year from October 15 to December 7.
 
 WindowDatesWho can use it
 
@@ -8381,7 +8381,7 @@ Scammers know the calendar too. Medicare will never call you out of the blue to 
 
 Report suspected fraud to 1-800-MEDICARE or to New Jersey's Senior Medicare Patrol at 1-732-777-1940, ext. 1117. For more on common cons, see our scams guide.
 
-## Your checklist before December 7
+## Your checklist for open enrollment
 
 - Read your Annual Notice of Change. Note any premium, copay, drug or network changes.
 
@@ -8410,7 +8410,7 @@ For more on drug plans, see our guide to Medicare Part D in New Jersey for 2027.
 ## Questions
 
 **When is Medicare open enrollment for 2027 in New Jersey?**
-October 15 to December 7, 2026. The plan must receive your request by December 7, and the new coverage starts January 1, 2027.
+It ran October 15 to December 7, 2026, and has closed. New coverage starts January 1, 2027. People in a Medicare Advantage plan get one more change from January 1 to March 31, 2027.
 
 **What is the Part D out-of-pocket limit for 2027?**
 $2,400 for covered Part D drugs, up from $2,100 in 2026. Once you reach it, you pay nothing more for covered drugs for the rest of 2027. Plans may charge a deductible of up to $700.
@@ -11046,13 +11046,13 @@ Some Medigap policies pay all or part of the SNF coinsurance for days 21 to 100.
 # Medicare Part D drug plans in NJ for 2027: costs and choices
 
 URL: https://seniorsofnj.com/article/medicare-part-d-2027-nj/
-Updated: 2026-11-20
+Updated: 2026-12-14
 
 New Jersey has 11 stand-alone drug plans for 2027, a $2,400 out-of-pocket cap and lower prices on 15 drugs. Here is how to compare plans for a parent, and how PAAD, Senior Gold and Extra Help fit in.
 
 For 2027, people in New Jersey with Original Medicare can choose from 11 stand-alone Part D drug plans, according to the Centers for Medicare & Medicaid Services (CMS). The lowest premium is $5.30 a month. No plan may charge a deductible above $700, and once your out-of-pocket costs for covered drugs reach $2,400, you pay nothing more for the rest of 2027.
 
-You have until December 7, 2026 to pick a plan for January. Several things change for 2027: a federal program that held down stand-alone premiums has ended, lower negotiated prices start for 15 widely used drugs, and the monthly payment option now renews on its own. This guide goes deeper on Part D than our open enrollment checklist, with a focus on what families should compare.
+Open enrollment for 2027 plans ended on December 7, 2026, and plan choices take effect January 1. Several things change for 2027: a federal program that held down stand-alone premiums has ended, lower negotiated prices start for 15 widely used drugs, and the monthly payment option now renews on its own. This guide goes deeper on Part D than our open enrollment checklist, with a focus on what families should compare.
 
 ## What does a Part D plan cost in New Jersey in 2027?
 
@@ -11078,7 +11078,7 @@ CMS ran the Part D Premium Stabilization Demonstration in 2025 and 2026 to softe
 
 Look for the Annual Notice of Change your parent's plan mailed in September. It shows the 2027 premium, deductible and drug list. If it is lost, call the number on the plan card.
 
-If your parent does nothing, the plan renews at its 2027 price. Check before December 7.
+If your parent did nothing, the plan renews at its 2027 price. Check the first January bill against the notice.
 
 ## Which drugs get lower Medicare prices in 2027?
 
@@ -11134,11 +11134,11 @@ Use Medicare's Plan Finder with her exact drug list and pharmacy. It estimates h
 
 - Check the fine print. For each drug, look for prior authorization, step therapy or quantity limits.
 
-- Enroll by December 7. Enroll through Plan Finder, the plan, or 1-800-MEDICARE at 1-800-633-4227, open 24 hours a day. Keep the confirmation number.
+- Enroll between October 15 and December 7. Enroll through Plan Finder, the plan, or 1-800-MEDICARE at 1-800-633-4227, open 24 hours a day. Keep the confirmation number.
 
 If she has PAAD, Extra Help or a Medigap policy, tell the SHIP counselor so the comparison reflects it. Our prescription and bill help guide lists other ways to save. Be wary of callers who say they are "from Medicare" and want to switch her plan. Our scams guide explains what to do.
 
-## What if my parent misses December 7?
+## What if my parent missed December 7?
 
 Most people must wait until next fall. There are a few exceptions, and going without drug coverage can bring a lifelong penalty.
 
@@ -11194,7 +11194,7 @@ If her plan is still offered, it renews automatically at its 2027 premium and dr
 # Vaccines after 65 in New Jersey: what Medicare covers
 
 URL: https://seniorsofnj.com/article/vaccines-after-65-nj/
-Updated: 2026-11-06
+Updated: 2026-12-14
 
 Flu, COVID-19, RSV, shingles, pneumonia and Tdap: which shots the CDC recommends after 65, whether Part B or Part D pays, and where to get them in New Jersey.
 
@@ -11282,7 +11282,7 @@ Because the pharmacy or office bills a different payer. Bring every card so they
 
 - Use a pharmacy in the drug plan's network. The pharmacy bills the plan directly. A doctor's office may not be set up to bill Part D, so ask before the shot.
 
-- No Part D? Your parent pays full price for the Part D vaccines. If your parent qualifies for PAAD or Senior Gold, those programs require a Part D plan anyway. Our Part D guide explains how to choose one, and open enrollment ends December 7, 2026.
+- No Part D? Your parent pays full price for the Part D vaccines. If your parent qualifies for PAAD or Senior Gold, those programs require a Part D plan anyway. Our Part D guide explains how to choose one, and open enrollment runs October 15 to December 7 each year.
 
 - Questions to ask the pharmacist: Which of these shots is my mother due for based on her record? Do you have the preferred flu vaccine for her age? Will you bill her Part D plan for the shingles or RSV shot? When should she come back for the second dose?
 
@@ -12815,7 +12815,7 @@ Only in limited cases. The IRS says diapers count as a medical expense only if t
 # Diabetes supplies and Medicare in New Jersey: what's covered
 
 URL: https://seniorsofnj.com/article/diabetes-supplies-medicare-nj/
-Updated: 2026-11-20
+Updated: 2026-12-14
 
 Meters, strips, CGMs, insulin and shoes: what Medicare Part B and Part D pay for, where PAAD fits in, and the free diabetes services many older adults miss.
 
@@ -12919,7 +12919,7 @@ Keep supplies stocked, keep appointments on the calendar and keep the doctor in 
 
 - Plan for lows. Keep fast sugar by the bed and in the car. Tell the doctor about any low that needed help, since a history of lows can make your parent eligible for a CGM.
 
-- Review drug coverage each fall. Compare plans with SHIP before December 7.
+- Review drug coverage each fall. Compare plans with SHIP during open enrollment, October 15 to December 7.
 
 This is general information about Medicare and New Jersey programs, not medical or legal advice. Your parent's doctor and plan have the final word on what is needed and covered.
 
@@ -17877,7 +17877,7 @@ The Union County Division on Aging (908-527-4870 or 1-888-280-8226) runs the JAC
 # Medicare costs in 2027: Part B premium $209.40, what NJ pays
 
 URL: https://seniorsofnj.com/article/medicare-costs-2027-nj/
-Updated: 2026-12-07
+Updated: 2026-12-14
 
 CMS has set the 2027 Medicare numbers. Here are the new Part B and Part A costs, the income brackets that raise premiums, how to appeal them, and New Jersey programs that help pay.
 
@@ -18023,7 +18023,7 @@ Several programs can take some or all of these bills off a tight budget. One app
 
 Free counselingNew Jersey's State Health Insurance Assistance Program (SHIP) has trained volunteer counselors in all 21 counties. They do not sell insurance. Call the SHIP information center at 1-800-792-8820 or your county office on aging. They can check whether a parent qualifies for help and walk through an IRMAA letter with you.
 
-Open enrollment for 2027 plans runs through December 7, 2026. Our open enrollment checklist and Part D guide for 2027 cover plan choices. If a parent is just joining, start with Medicare 101.
+Open enrollment for 2027 plans ended December 7, 2026. People in a Medicare Advantage plan can still make one change from January 1 to March 31, 2027. Our open enrollment checklist and Part D guide for 2027 cover plan choices. If a parent is just joining, start with Medicare 101.
 
 ## Questions
 
@@ -19851,7 +19851,7 @@ Call Commence Health at 1-866-815-5440 by the deadline on the Notice of Medicare
 # How to talk with a parent about getting help at home
 
 URL: https://seniorsofnj.com/article/first-conversation-about-care/
-Updated: 2026-11-23
+Updated: 2026-12-14
 
 A practical guide for adult children in New Jersey: the signs it is time, how to open the conversation, what to avoid, and the first calls to make.
 
@@ -19969,7 +19969,7 @@ New Jersey has a free front door for older adults and families. Start there befo
 
 - Aging and Disability Resource Connection (ADRC). Each county's office on aging serves as the local ADRC. Call 1-877-222-3737 to reach the office where your parent lives. Staff can screen for home care, meals, transportation, adult day, respite and Medicaid long term care. Services depend on your parent's county, so give their address.
 
-- State Health Insurance Assistance Program (SHIP). Trained counselors explain Medicare options for free and have nothing to sell. Call 1-800-792-8820. Medicare open enrollment runs October 15 to December 7, so this fall is a good time to review your parent's drug plan. See Medicare Advantage vs. Medigap.
+- State Health Insurance Assistance Program (SHIP). Trained counselors explain Medicare options for free and have nothing to sell. Call 1-800-792-8820. Medicare open enrollment runs October 15 to December 7, so each fall is a good time to review your parent's drug plan. See Medicare Advantage vs. Medigap.
 
 - Prescription and bill help. PAAD and Senior Gold lower drug costs for many older residents. Call 1-800-792-9745. Our prescription and bill help guide lists the income limits.
 
@@ -36288,7 +36288,7 @@ Legal Services of Northwest Jersey has an office at 91 Front Street in Belvidere
 # Nursing homes in NJ: costs, Medicaid, ratings and how to choose
 
 URL: https://seniorsofnj.com/article/nursing-homes-nj/
-Updated: 2026-12-11
+Updated: 2026-12-14
 
 How New Jersey families choose a nursing home: what Medicare and NJ FamilyCare pay, what care costs, how to read star ratings and inspections, residents' rights, who to call, and links to our guide for every county.
 
@@ -49004,7 +49004,7 @@ It depends on the place. Adventure Aquarium allows outside food, and Cape May Co
 # How to stay active and social through a New Jersey winter
 
 URL: https://seniorsofnj.com/article/winter-in-nj/
-Updated: 2026-12-07
+Updated: 2026-12-14
 
 Indoor walking spots, the gym benefit hiding in your Medicare plan, warming centers and the real risks of shoveling. A practical plan for the cold months.
 
@@ -49046,7 +49046,7 @@ SilverSneakers is offered through select Medicare Advantage and Medicare Supplem
 
 Renew Active comes only with UnitedHealthcare Medicare plans. It includes a standard gym membership at participating locations at no additional cost, plus online classes and brain-health content. The gym network varies by plan and area, and not every plan includes it. Questions: 1-855-604-1588 (TTY 711).
 
-Shopping for a plan right now?Medicare open enrollment runs October 15 to December 7 each year. If a fitness benefit matters to you, check each plan's Evidence of Coverage before you switch. For free, unbiased help comparing plans, call New Jersey's SHIP counselors at 1-800-792-8820. Our guide to Medicare Advantage vs. Medigap explains the trade-offs.
+Shopping for a Medicare plan?Medicare open enrollment runs October 15 to December 7 each year. If a fitness benefit matters to you, check each plan's Evidence of Coverage before you switch. For free, unbiased help comparing plans, call New Jersey's SHIP counselors at 1-800-792-8820. Our guide to Medicare Advantage vs. Medigap explains the trade-offs.
 
 ## Where can I find company on long winter days?
 
@@ -49299,7 +49299,7 @@ Use the club directory on the American Contract Bridge League website and search
 # Theater matinees and senior tickets in NJ: a family guide
 
 URL: https://seniorsofnj.com/article/theater-matinees-seniors-nj/
-Updated: 2026-11-01
+Updated: 2026-12-14
 
 Which New Jersey theaters offer senior discounts, when the matinees are, and how Paper Mill, State Theatre, NJPAC, McCarter, George Street and Two River help with hearing, wheelchairs, parking and trains.
 
@@ -49337,7 +49337,7 @@ Paper Mill Playhouse runs matinees Thursday, Saturday and Sunday at 1:30 p.m. Mc
 
 - McCarter Theatre. Its access performances for the 2026 to 2027 season are listed as Saturday and Sunday afternoons, mostly at 2 p.m. A Christmas Carol has 1 p.m. performances on December 19 and 20. Patron services: 609-258-2787.
 
-- George Street Playhouse. Captioned and audio-described shows are scheduled as 2 p.m. matinees, such as 2 Pianos, 4 Hands on December 12. Patron Services: 732-246-7717.
+- George Street Playhouse. Captioned and audio-described shows are scheduled as 2 p.m. matinees. Check its season calendar for the next dates. Patron Services: 732-246-7717.
 
 - Two River Theater. Box office: 732-345-1400, noon to 6 p.m. Monday to Saturday.
 
@@ -51343,7 +51343,7 @@ Usually not, though rules vary by town. Some classes and trips have fees, and lu
 # Senior centers in Ocean County, NJ: locations, hours and programs
 
 URL: https://seniorsofnj.com/article/senior-centers-ocean-county-nj/
-Updated: 2026-11-01
+Updated: 2026-12-14
 
 Ocean County's senior centers and outreach offices, where to reserve a $3-donation hot lunch, and how town buses and Ocean Ride can get your parent there.
 
@@ -51352,7 +51352,7 @@ This guide lists the senior centers and senior programs in the Ocean County Offi
 
 ## What do Ocean County senior centers offer?
 It depends on the town, and the range is wide. Jackson's center lists ceramics, billiards, bingo, knit and crochet, mahjong, fitness classes four mornings a week, legal forums and health fairs. Toms River offers help with applications, free hearing screenings, fitness programs, seasonal parties and weekly trips. The LBI center and the outreach offices in Berkeley, Brick and Manchester have trained SHIP counselors who review Medicare plans for free.
-Those Medicare reviews matter right now. Open enrollment runs October 15 to December 7, and a free, unbiased review can save real money. See Medicare open enrollment 2027.
+Those Medicare reviews matter most in the fall. Open enrollment runs October 15 to December 7 each year, and a free, unbiased review can save real money. See Medicare open enrollment 2027.
 
 ## Who can use them, and what do they cost?
 Most programs serve adults 60 and older. Town centers usually give priority to their own residents, and some services, like the Toms River and Jackson buses, are for residents only. Programs are generally free or low cost. Bring ID showing your age and address when you register.
@@ -53307,7 +53307,7 @@ Yes. Stay NJ uses the same income rules as Senior Freeze, which include federal 
 # PAAD in New Jersey: $5 and $7 prescriptions for seniors
 
 URL: https://seniorsofnj.com/article/paad-nj/
-Updated: 2026-11-15
+Updated: 2026-12-14
 
 PAAD cuts prescription copays to $5 for generics and $7 for brand names. Here is who qualifies in 2026, how it works with Medicare Part D and how to apply.
 
@@ -53339,7 +53339,7 @@ If you have Medicare, you must be enrolled in a Part D drug plan. PAAD works on 
 
 - Formulary. If a drug is not on your plan's list, switch to one that is, or ask your doctor to request a medical necessity exception from the plan.
 
-Shopping for a Part D plan?Medicare open enrollment runs October 15 to December 7. If you choose a plan priced above the benchmark, you may owe part of the premium. Free counselors at the State Health Insurance Assistance Program (SHIP) can compare plans with you at 1-800-792-8820. They do not sell insurance.
+Shopping for a Part D plan?Medicare open enrollment runs October 15 to December 7 each year. If you choose a plan priced above the benchmark, you may owe part of the premium. Free counselors at the State Health Insurance Assistance Program (SHIP) can compare plans with you at 1-800-792-8820. They do not sell insurance.
 
 ## What does PAAD cover, and what does it not?
 
@@ -55750,7 +55750,7 @@ In recent years admission has been free, with visitors asked to donate items suc
 # Medicare Advantage or Medigap in NJ: how plans differ by county
 
 URL: https://seniorsofnj.com/article/medicare-advantage-vs-medigap-by-county-nj/
-Updated: 2026-10-27
+Updated: 2026-12-14
 
 Medicare Advantage choices depend on the county you live in. Medigap mostly does not. Here is how to compare what is really available at your address, with free help from NJ SHIP.
 
@@ -55758,7 +55758,7 @@ Two friends can both live in New Jersey and see very different Medicare Advantag
 
 Medigap works differently. This guide explains what changes from county to county, what does not, and how to compare plans at your own address. For the basics of each path, start with our Medicare Advantage vs. Medigap guide.
 
-Medicare Open Enrollment runs October 15 to December 7, 2026. Changes take effect January 1, 2027.
+Medicare Open Enrollment for 2027 ran October 15 to December 7, 2026. Changes take effect January 1, 2027. People in a Medicare Advantage plan can make one more change from January 1 to March 31, 2027.
 
 ## Why do Medicare Advantage plans vary by county?
 

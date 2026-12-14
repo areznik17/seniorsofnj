@@ -8,11 +8,11 @@
    "link": "#/article/food-and-utility-help"
   },
   {
-   "date": "2026-10-15",
-   "end": "2026-12-07",
-   "title": "Medicare open enrollment",
-   "text": "Compare and change your Medicare Advantage or Part D plan for 2027. Free help: 1-800-792-8820.",
-   "link": "#/article/advantage-vs-medigap"
+   "date": "2027-01-01",
+   "end": "2027-03-31",
+   "title": "Medicare general enrollment",
+   "text": "Missed signing up for Part A or Part B when you first could? Sign up by March 31. Coverage starts the month after you apply, and a late penalty may apply.",
+   "link": "#/article/medicare-turning-65"
   },
   {
    "date": "2027-01-01",
@@ -436,16 +436,6 @@
  ],
  "spotlight": [
   {
-   "until": "2026-12-07",
-   "mon": "Dec",
-   "day": "7",
-   "title": "Medicare open enrollment ends",
-   "text": "Your last chance to change Medicare Advantage or drug plans for 2027.",
-   "count": true,
-   "link": "#/article/advantage-vs-medigap",
-   "cta": "Compare your options"
-  },
-  {
    "until": "2027-01-01",
    "mon": "Jan",
    "day": "1",
@@ -454,6 +444,16 @@
    "count": true,
    "link": "#/article/social-security-2027",
    "cta": "See the 2027 figures"
+  },
+  {
+   "until": "2027-01-15",
+   "mon": "Jan",
+   "day": "15",
+   "title": "Last 2026 estimated tax payment",
+   "text": "January 15, 2027 is the due date for the final 2026 estimated payment to the IRS and New Jersey. Pension tax withholding can replace these payments.",
+   "count": true,
+   "link": "#/article/nj-retirement-income-tax",
+   "cta": "See NJ retirement tax rules"
   },
   {
    "until": "2027-03-31",
