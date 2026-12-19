@@ -885,7 +885,9 @@ p,li,dd,dt,figcaption,summary,label,.dek,.lede,.tag,.kicker,.meta,.t2 span,.t2 b
 .hhad,.hhbn,.hhslim{transition:transform .18s ease,box-shadow .18s ease}
 .hhad:hover,.hhbn:hover,.hhslim:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(31,59,51,.16)}
 .hhad{box-shadow:0 6px 20px rgba(31,59,51,.07)}
-@media (min-width:1181px){.aside:has(.hhad-side){align-self:stretch;position:static;align-content:start}.aside .hhad-side{position:sticky;top:96px}}
+/* Sidebar ads scroll with the page, never stick over other boxes (owner, Dec 19 2026) */
+.aside:has(a[rel~="sponsored"],.su){position:static}
+.aside .hhad-side{position:static}
 @media (max-width:760px){.hhbn .bs{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.hhad,.hhbn,.hhslim{transition:none}.hhad:hover,.hhbn:hover,.hhslim:hover{transform:none}}
 @media (max-width:700px){.hhad,.hhad-wide{grid-template-columns:1fr;max-height:none}.hhad .ph{aspect-ratio:16/9;height:auto}.hhad .t{padding:16px 18px}.hhad b{font-size:21px}}
