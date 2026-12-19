@@ -109,3 +109,6 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - Talk to Remember takes about 10 percent of one-ad pages (non-North county and town promos via altH(slug+"t1")%10===0) and about 30 percent of the second slot on two-ad pages (guide sidebar/end-banner slot via altH(slug+"ttr")%10<3, North town and county second banner via altH(p2+"t2")%10<3). Home Happenings stays the large majority; never more than 2 ads per page.
 - robots.txt (written by scripts/build_static.js) allows every crawler and names the AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, Bingbot, xAI and others). Never block them. llms.txt and llms-full.txt are rebuilt every build.
 - Scheduled upkeep: "Seniors of NJ weekly update" (Mondays) keeps figures and dates current and does a light AI visibility check; "Monthly AI and search visibility audit, all content sites" (3rd of each month) checks robots, sitemap, llms.txt and schema across every content site.
+
+## No sticky ads (owner, Dec 19 2026)
+- Sidebar ads scroll with the page; any .aside holding a sponsored link or signup is position:static. Never make an ad sticky or fixed. Max 2 ads per page still holds.
