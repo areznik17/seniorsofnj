@@ -565,6 +565,9 @@ a.card:hover h3{color:var(--blue)}
 .side{display:grid;gap:18px;align-content:start}
 .card.row{flex-direction:row;align-items:center;gap:18px}
 .card.row .ph{flex:none;width:120px}
+/* side list ends level with the bottom of the big 3:2 photo (owner, Dec 19 2026): side width x 1.4 x 2/3 */
+@media (min-width:901px){.feat .side{aspect-ratio:15/14;align-content:space-between}}
+@media (min-width:901px) and (max-width:1180px){.feat .side .card.row .ph{width:92px}.feat .side .card.row h3{font-size:18px}.feat .side{gap:12px}}
 @media (max-width:900px){.feat{grid-template-columns:1fr}}
 .grid4{gap:28px 22px}
 /* fall */
