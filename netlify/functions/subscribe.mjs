@@ -38,13 +38,14 @@ export default async (req) => {
   if (bot) return ok(); // honeypot
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return ok({ ok: false, error: "email" }, 400);
 
-  const key = process.env.RESEND_API_KEY;
-  if (!key) return ok({ ok: false, error: "config" }, 500);
+  // Content sites use their own Resend account, never the Home Happenings one.
+  const key = process.env.CONTENT_RESEND_API_KEY;
+  if (!key) return ok({ ok: true, resend: "off" }); // Netlify Forms still keeps the signup
   const H = { Authorization: `Bearer ${key}`, "Content-Type": "application/json" };
 
   const c = await fetch("https://api.resend.com/contacts", {
     method: "POST", headers: H,
-    body: JSON.stringify({ email, unsubscribed: false, properties: { source_site: SITE, signup_page: page } }),
+    body: JSON.stringify({ email, unsubscribed: false, properties: { source_site: SITE, signup_page: page, network: "content_sites" } }),
   }).catch(() => null);
   const isNew = !!c && c.ok;
 
