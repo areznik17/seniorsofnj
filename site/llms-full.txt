@@ -649,11 +649,13 @@ New Jersey sets a minimum of $95 a month, or $1,140 a year, for eligible househo
 # Benefits for older veterans in New Jersey
 
 URL: https://seniorsofnj.com/article/veterans-benefits-seniors-nj/
-Updated: 2026-12-07
+Updated: 2026-12-21
 
 Tax breaks, VA pension with Aid and Attendance, veterans homes and burial benefits for older New Jersey veterans and surviving spouses.
 
 If you served in the military, or were married to someone who did, New Jersey and the federal government both offer benefits that can make retirement easier. Some are small but steady, like a yearly property tax deduction. Others, like a VA pension with Aid and Attendance, can help pay for care. Here are the main ones, and where to get free help.
+
+The short answer on VA pension: from December 1, 2026, the VA pension with Aid and Attendance pays up to $30,141 a year for a veteran with no dependents, and the net worth limit is $169,593, according to the U.S. Department of Veterans Affairs (va.gov).
 
 A note on names: state veterans programs used to sit inside the Department of Military and Veterans Affairs (DMAVA). The New Jersey Department of Veterans Affairs (NJDVA) became its own department on January 9, 2026, so you may see both names.
 
@@ -683,21 +685,21 @@ To get the basic veterans pension, you generally need:
 
 - To be 65 or older, permanently and totally disabled, in a nursing home for long-term care, or getting SSDI or SSI.
 
-- Income and net worth under limits set by Congress. The net worth limit was $163,699 from December 1, 2025 to November 30, 2026, not counting your home or car. VA resets it every December 1, so check va.gov for the current figure.
+- Income and net worth under limits set by Congress. The net worth limit is $169,593 from December 1, 2026 to November 30, 2027, not counting your home or car. VA resets it every December 1.
 
 Wartime periods include World War II, Korea (June 27, 1950, to January 31, 1955), the Vietnam era (August 5, 1964, to May 7, 1975, or from November 1, 1955, for service in Vietnam) and the Gulf War (August 2, 1990, onward).
 
 Aid and Attendance may apply if you need another person's help with things like bathing, eating or dressing, if illness keeps you in bed much of the day, if you live in a nursing home because of a disability, or if your eyesight is severely limited. Housebound is for people who spend most of their time at home because of a permanent disability. You cannot get both at once.
 
-How much it pays. The VA sets a yearly ceiling called the Maximum Annual Pension Rate (MAPR). Your pension is the MAPR minus your countable yearly income, divided into 12 monthly payments. These are the VA's rates effective December 1, 2025. VA raises them every December 1, so check va.gov for the newest table:
+How much it pays. The VA sets a yearly ceiling called the Maximum Annual Pension Rate (MAPR). Your pension is the MAPR minus your countable yearly income, divided into 12 monthly payments. These are the VA's rates effective December 1, 2026, after a 3.6% cost-of-living increase. They apply through November 30, 2027:
 
 WhoBasic pensionHouseboundAid and Attendance
 
- | Veteran, no dependents | $17,441 a year | $21,313 a year | $29,093 a year
+ | Veteran, no dependents | $18,069 a year | $22,081 a year | $30,141 a year
 
- | Veteran with one dependent (such as a spouse) | $22,839 a year | $26,710 a year | $34,488 a year
+ | Veteran with one dependent (such as a spouse) | $23,662 a year | $27,672 a year | $35,730 a year
 
- | Surviving spouse, no dependents | $11,699 a year | $14,298 a year | $18,697 a year
+ | Surviving spouse, no dependents | $12,121 a year | $14,813 a year | $19,371 a year
 
 How to apply: apply online at va.gov, in person at a VA regional office, or by mail to the Pension Intake Center, PO Box 5365, Janesville, WI 53547-5365. For Aid and Attendance or Housebound, a medical examiner fills out part of VA Form 21-2680. Nursing home residents also send VA Form 21-0779. Survivors use VA Form 21P-534EZ.
 
@@ -3468,7 +3470,7 @@ At least five years. NJ FamilyCare reviews transfers in the 60 months before a l
 # Paying for long-term care in New Jersey: a planning guide
 
 URL: https://seniorsofnj.com/article/paying-for-long-term-care-nj/
-Updated: 2026-12-07
+Updated: 2026-12-21
 
 How families combine savings, insurance, veterans benefits, home equity and Medicaid, with the 2026 look-back, income and spousal rules that shape every plan.
 
@@ -3516,7 +3518,7 @@ There are five. Most families end up using two or three of them, one after anoth
 
 - Medicaid (NJ FamilyCare MLTSS). It pays for care at home, in participating assisted living residences and in nursing homes for people who need a nursing home level of care and meet the financial rules below.
 
-- VA pension with Aid and Attendance. For some wartime veterans and surviving spouses. From December 1, 2025 to November 30, 2026, the net worth limit was $163,699, and the maximum annual pension rate for a veteran with no dependents who qualified for Aid and Attendance was $29,093. VA reviews asset transfers in the 3 years before a claim. New rates take effect each December 1, so check va.gov for the current figures. See our guide for older veterans.
+- VA pension with Aid and Attendance. For some wartime veterans and surviving spouses. From December 1, 2026 to November 30, 2027, the net worth limit is $169,593, and the maximum annual pension rate for a veteran with no dependents who qualifies for Aid and Attendance is $30,141. VA reviews asset transfers in the 3 years before a claim. New rates take effect each December 1. See our guide for older veterans.
 
 - Home equity. Selling the house, renting it out or taking a reverse mortgage. For 2026, the most home value a federally insured reverse mortgage can be based on is $1,249,125. For FHA case numbers assigned on or after January 1, 2027, the limit is $1,283,100. Read our reverse mortgage guide before anyone signs.
 
@@ -55612,7 +55614,7 @@ LIHEAP can help with cooling costs for eligible households that show a medical n
 # Holiday lights and events for older adults in New Jersey
 
 URL: https://seniorsofnj.com/article/holiday-events-seniors-nj/
-Updated: 2026-12-07
+Updated: 2026-12-21
 
 A handful of long-running New Jersey holiday traditions, from Cape May's candlelight tours to a free lights display in West Orange, with notes on walking, seating and tickets.
 
@@ -55678,7 +55680,7 @@ McCarter Theatre Center in Princeton stages A Christmas Carol again from Decembe
 
 - A limited number of accessible parking spaces at the Matthews Theatre for valid placards, first come, first served.
 
-For A Christmas Carol, McCarter lists an ASL-interpreted performance on Saturday, December 19 at 1 p.m., and audio description and open captioning on Sunday, December 20 at 1 p.m. Box office: 609-258-2787, Tuesday to Saturday, noon to 6 p.m. Details at mccarter.org/accessibility.
+For A Christmas Carol, McCarter held its ASL-interpreted performance on December 19 and its audio described, open captioned performance on December 20. The relaxed performance on December 26 is still ahead. Box office: 609-258-2787, Tuesday to Saturday, noon to 6 p.m. Details at mccarter.org/accessibility.
 
 ## First Night Ocean City
 
