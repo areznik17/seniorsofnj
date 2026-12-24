@@ -1772,7 +1772,7 @@
   "featured": false
  },
  {
-  "name": "Right at Home (Essex County)",
+  "name": "Right at Home of Essex County",
   "cat": "home-care",
   "counties": [
    "Essex"
@@ -1780,10 +1780,11 @@
   "town": "West Orange",
   "phone": "973-669-1822",
   "url": "https://www.rightathome.net/essex-county",
-  "desc": "Offers companion care, personal care and specialty care for conditions like dementia and Parkinson's.",
+  "desc": "Offers companion care, personal care and specialty care for conditions like Alzheimer's, diabetes and Parkinson's, from an office on Northfield Avenue in West Orange.",
   "creds": "",
-  "source": "https://www.rightathome.net/essex-county/about-us/areas-served",
-  "featured": false
+  "source": "https://www.rightathome.net/essex-county",
+  "featured": false,
+  "email": "hello@essexcountyhomecare.com"
  },
  {
   "name": "Right at Home (Morris and Union Counties)",
