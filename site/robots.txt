@@ -3,6 +3,7 @@
 User-agent: *
 Allow: /
 Disallow: /search/
+Disallow: /.netlify/
 
 User-agent: GPTBot
 User-agent: OAI-SearchBot
@@ -25,5 +26,6 @@ User-agent: GrokBot
 User-agent: CCBot
 Allow: /
 Disallow: /search/
+Disallow: /.netlify/
 
 Sitemap: https://seniorsofnj.com/sitemap.xml

@@ -3,7 +3,7 @@
 const SITE = "Seniors of NJ";
 const FROM = "Seniors of NJ <hello@seniorsofnj.com>";
 const ok = (body = { ok: true }, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
 
 const welcomeHtml = () => `<!doctype html><html><body style="margin:0;background:#FBF8F3;font-family:Georgia,serif;color:#1F2A26">
 <div style="max-width:560px;margin:0 auto;padding:32px 24px">

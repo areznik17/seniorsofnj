@@ -115,3 +115,7 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 
 ## Optional town on signup cards (owner, Dec 24 2026)
 - The in-guide signup cards (signup(cls,1)) add an optional "Your town (optional)" field with suggestions from TOWNS and county town lists (suTown in src/index.html). Footer and slide-up stay email-only to keep signups easy. The town goes to Netlify Forms and to Resend as property town (subscribe.mjs retries without it if the account lacks that property).
+
+## Home Happenings page and Search Console fixes (owner, Dec 24 2026)
+- /article/home-happenings/ is live again as a plain, factual explainer of the service (what it is, activities, area, booking, price from $40, the five pro checks, contact) with one "See pros near you" button (rel sponsored, utm_campaign=hh_page). No review, rating or recommendation wording, no Advertisement or ownership note on the page (owner, Dec 24). Facts only from homehappenings.com. It stays out of hub lists, site search and llms-full, has no Article schema and no ads. build_static.js now reads HH_LIVE from src/index.html (the old in-page check always returned false, so the page was never built).
+- robots.txt also disallows /.netlify/ (Google had tried the subscribe function URL); the function sends x-robots-tag noindex.
