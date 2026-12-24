@@ -112,3 +112,6 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 
 ## No sticky ads (owner, Dec 19 2026)
 - Sidebar ads scroll with the page; any .aside holding a sponsored link or signup is position:static. Never make an ad sticky or fixed. Max 2 ads per page still holds.
+
+## Optional town on signup cards (owner, Dec 24 2026)
+- The in-guide signup cards (signup(cls,1)) add an optional "Your town (optional)" field with suggestions from TOWNS and county town lists (suTown in src/index.html). Footer and slide-up stay email-only to keep signups easy. The town goes to Netlify Forms and to Resend as property town (subscribe.mjs retries without it if the account lacks that property).

@@ -22,19 +22,20 @@ const welcomeHtml = () => `<!doctype html><html><body style="margin:0;background
 
 export default async (req) => {
   if (req.method !== "POST") return ok({ ok: false }, 405);
-  let email = "", page = "", bot = "";
+  let email = "", page = "", bot = "", town = "";
   try {
     const ct = req.headers.get("content-type") || "";
     if (ct.includes("application/json")) {
       const j = await req.json();
-      email = j.email || ""; page = j.page || ""; bot = j["bot-field"] || "";
+      email = j.email || ""; page = j.page || ""; bot = j["bot-field"] || ""; town = j.town || "";
     } else {
       const f = new URLSearchParams(await req.text());
-      email = f.get("email") || ""; page = f.get("page") || ""; bot = f.get("bot-field") || "";
+      email = f.get("email") || ""; page = f.get("page") || ""; bot = f.get("bot-field") || ""; town = f.get("town") || "";
     }
   } catch { return ok({ ok: false }, 400); }
   email = String(email).trim().toLowerCase().slice(0, 200);
   page = String(page).slice(0, 200);
+  town = String(town).replace(/[<>]/g, "").trim().slice(0, 60); // optional, typed by the reader
   if (bot) return ok(); // honeypot
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return ok({ ok: false, error: "email" }, 400);
 
@@ -43,10 +44,14 @@ export default async (req) => {
   if (!key) return ok({ ok: true, resend: "off" }); // Netlify Forms still keeps the signup
   const H = { Authorization: `Bearer ${key}`, "Content-Type": "application/json" };
 
-  const c = await fetch("https://api.resend.com/contacts", {
+  const base = { source_site: SITE, signup_page: page, network: "content_sites" };
+  const add = (properties) => fetch("https://api.resend.com/contacts", {
     method: "POST", headers: H,
-    body: JSON.stringify({ email, unsubscribed: false, properties: { source_site: SITE, signup_page: page, network: "content_sites" } }),
+    body: JSON.stringify({ email, unsubscribed: false, properties }),
   }).catch(() => null);
+  let c = await add(town ? { ...base, town } : base);
+  // If the account has no "town" property yet, keep the signup without it.
+  if (town && c && !c.ok && c.status !== 409) c = await add(base);
   const isNew = !!c && c.ok;
 
   if (isNew) {

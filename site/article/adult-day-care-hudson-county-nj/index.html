@@ -936,6 +936,16 @@ ul.ticks li:before{content:"";position:absolute;left:2px;top:10px;width:16px;hei
 .su-sec{padding-block:8px 56px}
 .su .row{flex-wrap:nowrap}
 .su .btn{flex:none}
+/* optional town field with suggestions (owner, Dec 24 2026) */
+.su-town{container-type:inline-size}
+.su-town .row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:8px}
+.su-tw{position:relative;min-width:0}
+.su-tw input{width:100%;min-height:48px;font:inherit;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.su-sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:30;margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 28px rgba(20,33,58,.14);max-height:264px;overflow:auto}
+.su-sug li{padding:10px 12px;border-radius:10px;cursor:pointer;font-size:16px;line-height:1.3}
+.su-sug li small{display:block;font-size:13px;color:var(--ink-2)}
+.su-sug li[aria-selected=true],.su-sug li:hover{background:var(--buff)}
+@container (max-width:520px){.su-town .row{grid-template-columns:minmax(0,1fr) auto}.su-town .row input[type=email]{grid-column:1/-1}}
 .su-card{margin:0 auto;padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--surface);max-width:640px;text-align:left}
 footer .fsu{border-top:1px solid rgba(255,255,255,.18);margin-top:40px;padding-top:32px}
 footer .su-h{color:#fff}
@@ -1254,7 +1264,7 @@ const altH=s=>[...String(s)].reduce((h,c)=>(h*29+c.charCodeAt(0))%9973,5);
 /* Which non-Home-Happenings slot a page gets: Life Story Films, Talk to Remember or an email signup (owner, Dec 11 2026). */
 function altSlot(slug,south){if(LSF_PAGES.includes(slug))return"lsf";if(TTR_PAGES.includes(slug))return"ttr";if(south)return["ttr","lsf","su"][altH(slug)%3];return null}
 function lsfAd(slug,spot,term){term=term||"article/"+slug;return `<a class="hhad ttr lsf ${spot==="guide-sidebar"?"hhad-side":spot==="page"?"ttr-page":"ttr-mob"}" href="https://getlifestoryfilms.com/?utm_source=seniorsofnj&amp;utm_medium=display&amp;utm_campaign=sonj_ads&amp;utm_content=${spot}&amp;utm_term=${term}" target="_blank" rel="sponsored noopener"><span class="t"><span class="ttrb">Life Story Films</span><b>Their life story, on film</b><span class="p">A short film of a parent's life, told in their own words.</span><span class="b">See how it works &rarr;</span></span></a>`}
-function suSlot(spot){return `<div class="su-slot ${spot==="guide-sidebar"?"hhad-side":spot==="page"?"ttr-page":"ttr-mob"}">${signup("su-card")}</div>`}
+function suSlot(spot){return `<div class="su-slot ${spot==="guide-sidebar"?"hhad-side":spot==="page"?"ttr-page":"ttr-mob"}">${signup("su-card",1)}</div>`}
 function altAd(kind,slug,spot,term){return kind==="lsf"?lsfAd(slug,spot,term):kind==="su"?suSlot(spot):ttrAd(slug,spot,term)}
 function ttrAd(slug,spot,term){term=term||"article/"+slug;const self=slug==="staying-connected-nj";return `<a class="hhad ttr ${spot==="guide-sidebar"?"hhad-side":spot==="page"?"ttr-page":"ttr-mob"}" href="https://talktoremember.com/?utm_source=seniorsofnj&amp;utm_medium=display&amp;utm_campaign=sonj_ads&amp;utm_content=${spot}&amp;utm_term=${term}" target="_blank" rel="sponsored noopener">${ph("phone-call","","")}<span class="t"><span class="ttrb">Talk to Remember</span><b>${self?"A voice journal that takes one minute":"Save a parent's stories"}</b><span class="p">${self?"Just talk. It writes the entry and keeps your stories.":"In their own voice, one minute a day."}</span><span class="b">Try it free &rarr;</span><span class="tr"><span>&#10003; 14 days free</span><span>&#10003; No card needed</span></span></span></a>`}
 const HH_BN=[{img:"video-call",h:"In-home tech and AI help",cta:"Get tech help"},{img:"piano",h:"Music lessons in the living room",cta:"See teachers"},{img:"painting",h:"Art lessons that come to the house",cta:"Book a lesson"}];
@@ -1399,7 +1409,7 @@ function audience(){return `<div class="aud">
 </div>`}
 
 let SUN=0;
-function signup(cls){SUN++;return `<div class="su ${cls||""}"><p class="su-h">Join our list for updates for seniors in New Jersey.</p><form class="nl su-f" name="newsletter" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave this empty <input name="bot-field"></label></p><input type="hidden" name="page" value=""><label for="sum${SUN}" class="vh">Email address</label><div class="row"><input id="sum${SUN}" name="email" type="email" required placeholder="Your email address" autocomplete="email"><button class="btn">Sign up</button></div><p class="su-n">No spam. Unsubscribe anytime.</p><p class="ok" hidden>Thanks, you're on the list.</p></form></div>`}
+function signup(cls,town){SUN++;return `<div class="su ${cls||""}${town?" su-town":""}"><p class="su-h">Join our list for updates for seniors in New Jersey.</p><form class="nl su-f" name="newsletter" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave this empty <input name="bot-field"></label></p><input type="hidden" name="page" value=""><label for="sum${SUN}" class="vh">Email address</label><div class="row"><input id="sum${SUN}" name="email" type="email" required placeholder="Your email address" autocomplete="email">${town?`<div class="su-tw"><label for="sut${SUN}" class="vh">Your town (optional)</label><input id="sut${SUN}" name="town" type="text" placeholder="Your town (optional)" autocomplete="off" maxlength="60" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sul${SUN}"><ul class="su-sug" id="sul${SUN}" role="listbox" hidden></ul></div>`:""}<button class="btn">Sign up</button></div><p class="su-n">No spam. Unsubscribe anytime.</p><p class="ok" hidden>Thanks, you're on the list.</p></form></div>`}
 const suPick=slug=>[...slug].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%1009,11)%7===0;
 function newsletter(){return "";`<section class="s"><div class="wrap"><div class="nl2">
  <div><h2>Stay in touch</h2><p>Leave your email and we'll share news from Seniors of NJ now and then. No spam, and you can unsubscribe any time.</p></div>
@@ -1457,7 +1467,7 @@ function articlePage(slug,es){const a=es?ESS[slug]:AS[slug];if(!a)return notFoun
    ${es?"":`<div class="callbox"><b>Tags</b><div style="display:flex;gap:6px;flex-wrap:wrap">${(a.tags||[]).map(t=>`<a class="chip" rel="nofollow" href="#/search/${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></div>`}
   </aside>
  </div></article>
- ${adOk||ttrOk?`<section class="sec hhbn-sec hhbn-mob"><div class="wrap">${ttrOk?altAd(altK,slug,"guide-banner"):hhBanner(bnPick(slug)||HH_BN[[...slug].length%HH_BN.length])}</div></section>`:""}${!es&&!a.ad&&suPick(slug)?`<section class="sec su-sec"><div class="wrap">${signup("su-card")}</div></section>`:""}${es?`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Más guías en español</h2><a href="#/es">Ver todas</a></div><div class="grid3">${(()=>{const o=ES.filter(x=>x.slug!==slug);const i=[...slug].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%997,7)%Math.max(1,o.length);return o.slice(i).concat(o.slice(0,i)).slice(0,3)})().map(r=>story(r,"r32",true)).join("")}</div></div></section>`:`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Keep reading</h2><a href="#/hub/${h.id}">More in ${h.name}</a></div><div class="grid3">${related.map(r=>story(r)).join("")}</div></div></section>`}`+(es?"":newsletter())}
+ ${adOk||ttrOk?`<section class="sec hhbn-sec hhbn-mob"><div class="wrap">${ttrOk?altAd(altK,slug,"guide-banner"):hhBanner(bnPick(slug)||HH_BN[[...slug].length%HH_BN.length])}</div></section>`:""}${!es&&!a.ad&&suPick(slug)?`<section class="sec su-sec"><div class="wrap">${signup("su-card",1)}</div></section>`:""}${es?`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Más guías en español</h2><a href="#/es">Ver todas</a></div><div class="grid3">${(()=>{const o=ES.filter(x=>x.slug!==slug);const i=[...slug].reduce((h,ch)=>(h*31+ch.charCodeAt(0))%997,7)%Math.max(1,o.length);return o.slice(i).concat(o.slice(0,i)).slice(0,3)})().map(r=>story(r,"r32",true)).join("")}</div></div></section>`:`<section class="sec buff"><div class="wrap"><div class="sechead"><h2>Keep reading</h2><a href="#/hub/${h.id}">More in ${h.name}</a></div><div class="grid3">${related.map(r=>story(r)).join("")}</div></div></section>`}`+(es?"":newsletter())}
 
 function stepsPage(slug){const s=X.steps.find(x=>x.slug===slug);if(!s)return notFound();const h=HUB[s.hub];
  return crumbs([[h.name,"#/hub/"+h.id],[s.title]])+`<div class="wrap phead"><span class="kicker">Step by step</span><h1>${esc(s.title)}</h1><p class="dek">${esc(s.dek)}</p></div>
@@ -1690,6 +1700,21 @@ const THUMB_ANY=["couple-walking","friends-coffee","garden","video-call","lake",
 function varyThumbs(root){const recent=[];root.querySelectorAll("a .ph[data-key]").forEach(el=>{if(el.closest(".hhad,.hhbn,.hhslim,.hh-band,.hh-county"))return;let k=el.dataset.key;if(recent.includes(k)){const pool=(THUMB_ALT[k]||[]).concat(THUMB_ANY);const n=pool.find(x=>!recent.includes(x)&&x!==k);if(n){const im=el.querySelector("img");if(im){im.src=ROOT+"img/"+n+".jpg";im.srcset=ROOT+"img/sm/"+n+".jpg 640w, "+ROOT+"img/"+n+".jpg 1300w";if(PHOTO_ALT[n])im.alt=PHOTO_ALT[n]}el.dataset.key=n;el.dataset.tone=tone(n);k=n}}recent.push(k);if(recent.length>5)recent.shift()})}
 
 /* gentle email slide-up, once per visitor, guides only (owner, Dec 10 2026) */
+let SU_PL=null;
+function suPlaces(){if(SU_PL)return SU_PL;const m=new Map(),add=(n,c)=>{n=(n||"").trim();if(n&&!m.has(n.toLowerCase()))m.set(n.toLowerCase(),[n,c])};
+ (TOWNS||[]).forEach(t=>add(t.name,t.countyName));(COUNTIES||[]).forEach(c=>(c.towns||[]).forEach(n=>add(n,/county$/i.test(c.name)?c.name:c.name+" County")));
+ return SU_PL=[...m.values()].sort((a,b)=>a[0].localeCompare(b[0]))}
+function suTown(inp){if(inp._t)return;inp._t=1;const ul=inp.parentNode.querySelector(".su-sug");let hits=[],at=-1;
+ const shut=()=>{ul.hidden=true;inp.setAttribute("aria-expanded","false");at=-1};
+ const mark=()=>[...ul.children].forEach((li,i)=>li.setAttribute("aria-selected",i===at?"true":"false"));
+ const pick=i=>{if(hits[i]){inp.value=hits[i][0];shut()}};
+ inp.addEventListener("input",()=>{const q=inp.value.trim().toLowerCase();if(q.length<2){shut();return}
+  const all=suPlaces(),st=all.filter(p=>p[0].toLowerCase().startsWith(q)),inn=all.filter(p=>!p[0].toLowerCase().startsWith(q)&&p[0].toLowerCase().includes(q));
+  hits=st.concat(inn).slice(0,6);if(!hits.length){shut();return}at=-1;
+  ul.innerHTML=hits.map((p,i)=>`<li role="option" id="${ul.id}-${i}" aria-selected="false">${esc(p[0])}${p[1]?`<small>${esc(p[1])}, NJ</small>`:""}</li>`).join("");ul.hidden=false;inp.setAttribute("aria-expanded","true")});
+ inp.addEventListener("keydown",e=>{if(ul.hidden)return;if(e.key==="ArrowDown"){e.preventDefault();at=Math.min(at+1,hits.length-1);mark()}else if(e.key==="ArrowUp"){e.preventDefault();at=Math.max(at-1,0);mark()}else if(e.key==="Enter"&&at>=0){e.preventDefault();pick(at)}else if(e.key==="Escape")shut()});
+ ul.addEventListener("mousedown",e=>{const li=e.target.closest("li");if(li){e.preventDefault();pick([...ul.children].indexOf(li))}});
+ inp.addEventListener("blur",()=>setTimeout(shut,120))}
 function suSlide(){try{if(localStorage.getItem("sonj_su"))return}catch(_){return}
  if(document.documentElement.lang==="es"||!document.querySelector(".phead")||!document.querySelector("article"))return;
  if(document.querySelector(".su-slide"))return;
@@ -1738,7 +1763,8 @@ function route(){
 }
 function bind(p1){
  const send=(f,name)=>{if(!STATIC)return Promise.resolve();const d=new URLSearchParams(new FormData(f));d.set("form-name",name);return fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:d.toString()}).catch(()=>{})};
- document.querySelectorAll("form.nl").forEach(f=>{if(f._b)return;f._b=1;f.addEventListener("submit",e=>{e.preventDefault();const pg=f.querySelector("[name=page]");if(pg)pg.value=location.pathname;send(f,"newsletter");if(STATIC){const em=f.querySelector("[name=email]");fetch("/.netlify/functions/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em?em.value:"",page:location.pathname,"bot-field":(f.querySelector("[name=bot-field]")||{}).value||""})}).catch(()=>{})}try{localStorage.setItem("sonj_su","1")}catch(_){}const sl=f.closest(".su-slide");if(sl)setTimeout(()=>sl.classList.remove("on"),2600);f.querySelector(".row").hidden=true;f.querySelector(".su-n")&&(f.querySelector(".su-n").hidden=true);f.querySelector(".ok").hidden=false})});
+ document.querySelectorAll(".su-tw input").forEach(suTown);
+ document.querySelectorAll("form.nl").forEach(f=>{if(f._b)return;f._b=1;f.addEventListener("submit",e=>{e.preventDefault();const pg=f.querySelector("[name=page]");if(pg)pg.value=location.pathname;send(f,"newsletter");if(STATIC){const em=f.querySelector("[name=email]");fetch("/.netlify/functions/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em?em.value:"",town:((f.querySelector("[name=town]")||{}).value||"").trim(),page:location.pathname,"bot-field":(f.querySelector("[name=bot-field]")||{}).value||""})}).catch(()=>{})}try{localStorage.setItem("sonj_su","1")}catch(_){}const sl=f.closest(".su-slide");if(sl)setTimeout(()=>sl.classList.remove("on"),2600);f.querySelector(".row").hidden=true;f.querySelector(".su-n")&&(f.querySelector(".su-n").hidden=true);f.querySelector(".ok").hidden=false})});
  const cf=document.getElementById("contactform");if(cf)cf.addEventListener("submit",e=>{e.preventDefault();send(cf,"contact");cf.hidden=true;document.getElementById("cfok").hidden=false});
  document.querySelectorAll(".njmap a[data-n]").forEach(a=>{const t=(a.closest(".county-band")||a.closest(".mapgrid")||document).querySelector(".maptip");const on=()=>{if(t)t.textContent=a.dataset.n};a.addEventListener("mouseenter",on);a.addEventListener("focus",on)});
  const hs=document.getElementById("hsearch");if(hs)hs.addEventListener("submit",e=>{e.preventDefault();const q=document.getElementById("hq").value.trim();if(q)go("#/search/"+encodeURIComponent(q))});
