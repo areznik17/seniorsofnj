@@ -119,3 +119,8 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 ## Home Happenings page and Search Console fixes (owner, Dec 24 2026)
 - /article/home-happenings/ is live again as a plain, factual explainer of the service (what it is, activities, area, booking, price from $40, the five pro checks, contact) with one "See pros near you" button (rel sponsored, utm_campaign=hh_page). No review, rating or recommendation wording, no Advertisement or ownership note on the page (owner, Dec 24). Facts only from homehappenings.com. It stays out of hub lists, site search and llms-full, has no Article schema and no ads. build_static.js now reads HH_LIVE from src/index.html (the old in-page check always returned false, so the page was never built).
 - robots.txt also disallows /.netlify/ (Google had tried the subscribe function URL); the function sends x-robots-tag noindex.
+
+## Spanish town pages (owner, Dec 31 2026)
+- Only for heavily Spanish-speaking towns (now: Perth Amboy, New Brunswick, Union City, West New York, North Bergen, Elizabeth, Paterson, Dover, Plainfield). A town gets one by adding an `es` object in towns.json (intro, sc, tr, lib, places[] in the same order as the English places). Translate only what the English page says; never add facts.
+- Route /es/pueblo/<slug>/ (esTownPage in src/index.html), hreflang pairs with /town/<slug>/, linked from the English page ("Leer esta página en español"), the /es index and llms.txt. No ads on these pages. Office and program names stay in English, as on their official sites.
+- Town pages need enough verified local detail to stand on their own; small towns with no own senior center (Milltown, Cranbury, Jamesburg, Helmetta, South River) were skipped as too thin.

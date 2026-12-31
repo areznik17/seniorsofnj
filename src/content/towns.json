@@ -2497,7 +2497,17 @@
     "https://libertyhall.kean.edu/visit/tours/"
    ]
   ],
-  "updated": "2026-10-27"
+  "updated": "2026-10-27",
+  "es": {
+   "intro": "Elizabeth tiene varios centros para personas mayores de la ciudad, entre ellos Stephen Sampson en Anna Street y Liberty Square en Elizabeth Avenue, con ejercicio, manualidades, juegos, clases y viajes. La Oficina para Personas Mayores (Office on Aging) en la Alcaldía ayuda con los trámites de beneficios, y la oficina de transporte de la ciudad lleva a los residentes mayores al médico, al supermercado y a los centros.",
+   "sc": "Los administradores de casos ayudan con la congelación del impuesto a la propiedad (Senior Freeze), solicitudes de vivienda, tarifas reducidas de NJ Transit y Access Link, ayuda con la energía, Lifeline, PAAD, SNAP y Vial of Life. Los centros de la ciudad ofrecen clases de ejercicio, manualidades, juegos, programas educativos, viajes y eventos sociales: Stephen Sampson, 800 Anna Street (908-820-4713); Liberty Square, 240 Elizabeth Avenue (908-820-4700); y O'Donnell Dempsey en Salem Avenue (908-354-5031).",
+   "tr": "La oficina de transporte para personas mayores de la ciudad ofrece viajes a citas médicas, compras de comida y los centros recreativos para personas mayores. Llame para pedir un viaje.",
+   "lib": "Sucursales: Elmora, 740 West Grand Street (908-353-4820); LaCorte, 418-424 Palmer Street (908-469-1866); y Elizabethport, 102-110 Third Street (908-289-9032).",
+   "places": [
+    "Un gran parque del condado en Elizabeth y Roselle con un estanque, caminos y jardines de temporada.",
+    "Un museo justo al otro lado del límite, en Union, que cuenta 250 años de historia a través de una familia. Hay visitas de una hora de miércoles a domingo, con boletos comprados en línea con anticipación."
+   ]
+  }
  },
  {
   "slug": "linden",
@@ -4985,7 +4995,18 @@
     "https://www.passaiccountynj.org/Home/Components/FacilityDirectory/FacilityDirectory/44/316"
    ]
   ],
-  "updated": "2026-11-01"
+  "updated": "2026-11-01",
+  "es": {
+   "intro": "La División de Servicios para Personas Mayores de Paterson funciona en el edificio Riverside Vets, 165 5th Avenue, donde las personas mayores van a hacer ejercicio en silla, jugar bingo, cantar karaoke los viernes, hacer viajes y comer un almuerzo caliente entre semana. La ciudad también lleva comida cada semana a residentes mayores en sus casas, y las Grandes Cataratas y el restaurado Castillo Lambert quedan cerca para un paseo fácil.",
+   "sc": "Abierta de lunes a viernes, de 7:30 a.m. a 3:30 p.m. Las actividades incluyen ejercicio en silla, ejercicio cardiovascular, zumba, bingo, manualidades, karaoke los viernes, días de películas y juegos, fiestas de cumpleaños mensuales y viajes. El personal también da información y referidos sobre envejecimiento, beneficios y servicios para personas con discapacidad, y la ciudad entrega comida cada semana a residentes mayores en edificios para personas mayores y casas privadas.",
+   "tr": "La División de Servicios para Personas Mayores de Paterson organiza viajes para residentes mayores y con discapacidad por medio del programa de Paratransit del Condado de Passaic, a citas médicas, tratamientos, compras de comida, sitios de nutrición, viajes recreativos y el hospital de veteranos (VA). Hay camionetas con elevador. Tenga listos su nombre, dirección, fecha de nacimiento, destino y hora de regreso cuando llame.",
+   "lib": "La Biblioteca Principal Danforth abre de lunes a sábado (de 9 a.m. a 6 p.m. de lunes a jueves, con horario más corto el viernes y el sábado). La sucursal Southside tiene horario limitado entre semana y otras sucursales están cerradas por ahora, así que verifique antes de ir. Hay libros electrónicos y audiolibros gratis por Libby y hoopla con la tarjeta de la biblioteca.",
+   "places": [
+    "Vistas de las Grandes Cataratas desde Overlook Park, con terrenos abiertos del amanecer al atardecer. Por ahora no hay centro de visitantes ni baño interior; normalmente hay baños portátiles de 9 a.m. a 4 p.m., según el personal, así que planee una parada corta.",
+    "El castillo restaurado del condado en 3 Valley Road. Hay visitas guiadas de 90 minutos de miércoles a domingo, de 10 a.m. a 5 p.m., y el castillo y los terrenos son accesibles según la ADA.",
+    "Parque del condado sobre la ciudad con miradores, un circuito de 5K, áreas de picnic y baños. Abierto todos los días del amanecer al atardecer."
+   ]
+  }
  },
  {
   "slug": "passaic-city",
@@ -5843,7 +5864,17 @@
     "https://www.hcnj.us/parks/james-j-braddock-park/"
    ]
   ],
-  "updated": "2026-10-30"
+  "updated": "2026-10-30",
+  "es": {
+   "intro": "La oficina de Asuntos de Personas Mayores de Union City (Senior Citizens' Affairs), en el tercer piso de la Alcaldía, 3715 Palisade Avenue, organiza viajes, fiestas, música y charlas, y ayuda a los residentes mayores a llegar al médico y a las tiendas. Washington Park, compartido con Jersey City, tiene casi cuatro millas de senderos, y la sucursal de la biblioteca en Summit Avenue sigue abierta mientras se reconstruye la biblioteca principal.",
+   "sc": "Abierta de lunes a viernes, de 8:30 a.m. a 4 p.m. La ciudad tiene un director de Asuntos de Personas Mayores a tiempo completo, y la oficina tiene un calendario lleno de actividades y ayuda con problemas como llegar al médico o a la tienda. La ciudad publica su lista de programas en inglés y en español; también puede llamar para el horario más reciente.",
+   "tr": "Viajes gratuitos de acera a acera en camionetas con acceso para sillas de ruedas para residentes del Condado de Hudson de 60 años o más, adultos de 18 años o más con discapacidad y veteranos. Van a citas médicas, compras, sitios de nutrición y conexiones de autobús o tren, casi siempre dentro del Condado de Hudson, con servicio limitado a Essex y Bergen. Solo de lunes a viernes, y se comparte el viaje con otras personas que van en la misma dirección. Reserve con al menos cinco días hábiles de anticipación.",
+   "lib": "La Biblioteca Principal en 324 43rd Street está cerrada por construcción, así que los programas se hacen en la sucursal por ahora. Hay tardes de juegos y rompecabezas, y clases gratuitas en línea de computación e internet por medio de Northstar.",
+   "places": [
+    "Parque del condado donde Union City se une con Jersey City, con caminos con sombra y unas 3.8 millas de senderos.",
+    "Gran parque del condado justo al norte, en North Bergen, con unas ocho millas de caminos, el lago Woodcliff y vistas de Manhattan."
+   ]
+  }
  },
  {
   "slug": "north-bergen",
@@ -5931,7 +5962,17 @@
     "https://www.hcnj.us/parks/laurel-hill-park/"
    ]
   ],
-  "updated": "2026-10-30"
+  "updated": "2026-10-30",
+  "es": {
+   "intro": "North Bergen ofrece a los residentes mayores viajes gratuitos a citas médicas, salidas diarias al supermercado y salidas al cine dos veces al mes, todo reservado por la línea de transporte para personas mayores del municipio. El Centro para Personas Mayores en 1441 45th Street tiene bingo, yoga en silla, tai chi y zumba en silla, y el parque James J. Braddock está en lo alto de los Palisades.",
+   "sc": "Clases de ejercicio gratuitas (tai chi, yoga en silla, aeróbicos en silla y zumba en silla), bingo varias veces al mes, karaoke mensual y eventos especiales. Hay transporte gratuito al centro; llame para que lo pongan en la lista de recogida. El municipio también organiza almuerzos en restaurantes, viajes al centro comercial y viajes a la playa en verano.",
+   "tr": "Viajes médicos gratuitos de lunes a viernes a hospitales, clínicas y médicos privados de la región, con aviso de 7 a 10 días hábiles. Salidas gratuitas de compras entre semana desde paradas en el pueblo a ShopRite, Acme, Walmart y otras tiendas.",
+   "lib": "Abierta los siete días, con horario el domingo por la tarde. La sucursal Kennedy está en 1231 Kennedy Boulevard (ext. 2). Todos los edificios de la biblioteca tienen acceso para sillas de ruedas.",
+   "places": [
+    "Parque del condado de 167 acres con el lago Woodcliff, un arboreto, senderos, áreas de picnic y unas ocho millas de caminos con vistas de Manhattan.",
+    "Parque del condado en la cercana Secaucus, junto al río Hackensack, con un paseo a la orilla del agua y un área de picnic bajo la vieja roca Snake Hill."
+   ]
+  }
  },
  {
   "slug": "secaucus",
@@ -7511,7 +7552,18 @@
     "https://ucnj.org/dhs/accessible-transportation/paratransit/"
    ]
   ],
-  "updated": "2026-11-01"
+  "updated": "2026-11-01",
+  "es": {
+   "intro": "El Centro de Servicios para Personas Mayores de Plainfield está en el distrito comercial del centro, en East Front Street, y lo dirige la ciudad. Los residentes de 55 años o más pueden inscribirse para clases de computación, arte, cerámica y tejido, una sala de billar, viajes y ayuda para llegar a sus citas. El Jardín de Shakespeare en Cedar Brook Park y el Museo Drake House quedan cerca.",
+   "sc": "Para residentes de Plainfield de 55 años o más. Abierto de lunes a viernes de 9 a.m. a 4:30 p.m. (hasta las 8 p.m. los jueves) y los sábados de 11:30 a.m. a 3:30 p.m. Los servicios incluyen información y ayuda con beneficios, llamadas telefónicas de apoyo, transporte, chequeos de salud, clases de computación, cerámica, arte y tejido, sala de billar, sala de cartas, bingo, viajes y celebraciones de cumpleaños. El centro tiene acceso completo para sillas de ruedas.",
+   "tr": "El centro incluye el transporte entre sus servicios para miembros. Llame al centro para preguntar a dónde va el autobús y cómo reservar. Para viajes en cualquier parte del Condado de Union, el Paratransit del Condado de Union es otra opción.",
+   "lib": "Abierta de lunes a jueves de 9 a.m. a 8:45 p.m., viernes de 9 a.m. a 4:45 p.m. y sábado de 10 a.m. a 2:45 p.m. Hay clases gratuitas de computación en persona por el Programa de Alfabetización Digital (ext. 1302). La inscripción para 2026 ya cerró, y un formulario de interés lo pone en la lista para las clases de 2027.",
+   "places": [
+    "Un jardín de flores plantado por el Plainfield Garden Club en los años 1920 y en el Registro Nacional de Lugares Históricos. Atrae muchas mariposas, y hay caminos alrededor de los lagos del parque del condado.",
+    "Una casa histórica en 602 West Front Street, abierta los domingos de 2 a 4 p.m., con una donación sugerida de $5. El primer piso, con tres salas de la época colonial y la mayor parte de la colección, tiene acceso para sillas de ruedas.",
+    "Un parque del condado en el límite entre Plainfield y North Plainfield, con pesca y un área de picnic."
+   ]
+  }
  },
  {
   "slug": "rahway",
@@ -10807,7 +10859,16 @@
     "https://www.nj.gov/humanservices/dfd/counties/"
    ]
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-10",
+  "es": {
+   "intro": "El Departamento de Personas Mayores de West New York dirige el Centro de Nutrición para Personas Mayores en la calle 54, con tai chi, ejercicio en silla, viajes recreativos y un autobús diario al centro comercial. El pueblo también ofrece transporte a citas médicas, y la biblioteca pública está frente a la Alcaldía, en la calle 60.",
+   "sc": "El Departamento de Personas Mayores ofrece tai chi y ejercicio en silla, viajes recreativos, salidas para comprar comida y al centro comercial, y un almuerzo de sábado por temporada. Cada mes se publica un calendario de actividades en el sitio web del pueblo. Llame al Centro de Nutrición si tiene preguntas sobre las comidas y cómo inscribirse.",
+   "tr": "El Departamento de Personas Mayores ofrece viajes a citas médicas; llame para reservar. También tiene un autobús diario al centro comercial (Daily Senior Mall Bus Run), con un formulario de inscripción en el sitio web del pueblo. La División para Personas Mayores del Condado de Hudson (201-369-4313) puede ayudar con otras opciones de transporte.",
+   "lib": "Abierta de lunes a jueves de 9 a.m. a 6 p.m., y viernes y sábado de 9 a.m. a 5 p.m. (cerrada los sábados en julio y agosto). Llame para preguntar por libros en letra grande, libros en español y ayuda para residentes que no pueden salir de casa.",
+   "places": [
+    "Parque del pueblo en la calle 54 y Boulevard East, a pocas cuadras del Centro de Nutrición, donde el pueblo celebra su ceremonia del Día de los Veteranos."
+   ]
+  }
  },
  {
   "slug": "bloomingdale",
@@ -12267,7 +12328,18 @@
     "https://www.morriscountynj.gov/Departments/Aging-Disabilities-Community-Programming/MAPS"
    ]
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-10",
+  "es": {
+   "intro": "Dover no tiene un centro para personas mayores propio, pero los residentes mayores pueden ir a un almuerzo del Condado de Morris en la iglesia St. John's Episcopal, en el centro, dos veces por semana. El pueblo tiene un servicio gratuito, Senior Dial a Ride, para residentes de 55 años o más, y Hurd Park, con sus cerezos y monumentos, es un buen lugar para caminar.",
+   "sc": "Dover no tiene su propio centro para personas mayores. Lo más parecido es este sitio de almuerzo del Programa de Nutrición del Condado de Morris, abierto los lunes y jueves de 11 a.m. a 2 p.m. La comida es gratis, con una donación sugerida de $2. Llame al sitio y pida inscribirse para el almuerzo en grupo. Para otras preguntas del pueblo, la Alcaldía de Dover está en 37 North Sussex Street, 973-366-2200, de lunes a viernes de 8:30 a.m. a 4:30 p.m.",
+   "tr": "Viajes gratuitos para residentes de Dover de 55 años o más y residentes con discapacidad, a lugares como la Alcaldía, el hospital Saint Clare's, ShopRite y los edificios para personas mayores. Llame a la Alcaldía de lunes a viernes, de 8:30 a.m. a 4:30 p.m., con al menos 24 horas de anticipación (se agradecen 36 horas). No hay viajes los fines de semana ni días feriados, y el servicio cierra cuando la Alcaldía cierra por mal tiempo.",
+   "lib": "Libros y audiolibros, además de libros electrónicos y audiolibros por Libby y Consumer Reports en línea. Un grupo de adultos de crochet y bordado se reúne los lunes por la mañana, sin inscripción. Abierta lunes, martes y jueves de 10 a.m. a 8 p.m., miércoles y viernes de 10 a.m. a 6 p.m., y sábado de 10 a.m. a 4 p.m. Llame para preguntar por letra grande y ayuda con computadoras.",
+   "places": [
+    "Un parque del pueblo de 6 acres con un pabellón de estilo griego, monumentos de guerra y cerezos rosados junto a Jackson Brook cada primavera.",
+    "Un parque del Condado de Morris de 380 acres, con entrada por Reservoir Avenue, con un estanque, un muelle de pesca, senderos y un pabellón de picnic.",
+    "Caminos con árboles, bancas y un gran quiosco sobre la antigua cuenca del Canal Morris, donde el pueblo enciende su árbol de Navidad."
+   ]
+  }
  },
  {
   "slug": "rockaway-township",
@@ -18735,7 +18807,14 @@
     "https://www.nj.gov/humanservices/dfd/counties/"
    ]
   ],
-  "updated": "2026-12-31"
+  "updated": "2026-12-31",
+  "es": {
+   "intro": "El Centro de Recursos para Personas Mayores de New Brunswick, en Huntington Street, atiende a residentes de 60 años o más, y la ciudad tiene una camioneta gratuita, Dial-A-Ride, para citas médicas y de servicios sociales. La oficina del condado para personas mayores está en el centro, en Bayard Street, así que la ayuda con beneficios queda cerca.",
+   "sc": "El centro para personas mayores de la ciudad atiende a residentes de New Brunswick de 60 años o más con programas sociales, de ejercicio y de aprendizaje. Llame antes para saber el horario actual.",
+   "tr": "Viajes gratuitos de acera a acera para residentes de la ciudad de 60 años o más, con discapacidad o de bajos ingresos, a citas médicas, de salud mental y de terapia física, y a agencias de servicios sociales. Llame con al menos dos días hábiles de anticipación, de lunes a viernes de 8 a.m. a 4 p.m. Para otros viajes, RIDE del Condado de Middlesex toma reservaciones al 1-800-221-3520.",
+   "lib": "La biblioteca de la ciudad está en el centro, en Livingston Avenue.",
+   "places": []
+  }
  },
  {
   "slug": "north-brunswick",
@@ -18965,7 +19044,7 @@
   "name": "Perth Amboy",
   "county": "middlesex",
   "countyName": "Middlesex County",
-  "intro": "Perth Amboy's Office on Aging works out of the Alexander F. Jankowski Community Center on Olive Street, where the county serves a weekday lunch. The office offers rides, social service help and case management, and monthly programs.",
+  "intro": "Perth Amboy's Office on Aging works out of the Jankowski Community Center on Olive Street, where the county serves a weekday lunch. The office offers rides, social service help and case management, and monthly programs.",
   "seniorCenter": {
    "name": "Perth Amboy Office on Aging, Jankowski Community Center",
    "address": "1 Olive Street, 1st Floor, Perth Amboy, NJ 08861",
@@ -19034,7 +19113,16 @@
     "https://www.stellanj.org/member-libraries/"
    ]
   ],
-  "updated": "2026-12-31"
+  "updated": "2026-12-31",
+  "es": {
+   "intro": "La Oficina para Personas Mayores de Perth Amboy (Office on Aging) funciona en el Centro Comunitario Jankowski, en Olive Street, donde el condado sirve almuerzo de lunes a viernes. La oficina ofrece transporte, ayuda con servicios sociales y manejo de casos, y programas cada mes.",
+   "sc": "La oficina abre de lunes a viernes, de 8 a.m. a 4 p.m. Ofrece transporte, ayuda con servicios sociales y manejo de casos, programas mensuales y un almuerzo diario del Programa de Nutrición del Condado de Middlesex. Para reservar el almuerzo, llame al 732-442-0930.",
+   "tr": "La Oficina para Personas Mayores ofrece viajes para residentes mayores de la ciudad; llame a la oficina para inscribirse. Para viajes que no cubre, el servicio RIDE del Condado de Middlesex toma reservaciones al 1-800-221-3520.",
+   "lib": "La biblioteca de la ciudad está en el centro, en Jefferson Street.",
+   "places": [
+    "Parque del condado en el límite entre Perth Amboy y Woodbridge, con un anfiteatro para conciertos de verano."
+   ]
+  }
  },
  {
   "slug": "plainsboro",
