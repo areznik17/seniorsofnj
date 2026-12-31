@@ -18736,5 +18736,817 @@
    ]
   ],
   "updated": "2026-12-31"
+ },
+ {
+  "slug": "north-brunswick",
+  "name": "North Brunswick",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "North Brunswick's Senior Citizen Center on Linwood Place is open to township residents 55 and over every weekday, and it is run by the Department of Parks, Recreation and Community Services. The township also runs a senior bus, and free AARP tax help is offered at the municipal building on Hermann Road in tax season.",
+  "seniorCenter": {
+   "name": "North Brunswick Senior Citizen Center",
+   "address": "15 Linwood Place, North Brunswick, NJ 08902",
+   "phone": "732-247-0922 ext. 820",
+   "url": "https://www.northbrunswicknj.gov/departments/parks-recreation/senior-center",
+   "notes": "Open weekdays from 8:30 a.m. to 4 p.m. for North Brunswick residents 55 and over. The township owns and maintains the building. In tax season, AARP Foundation Tax-Aide prepares returns for free on the third floor of the municipal building at 710 Hermann Road."
+  },
+  "transport": {
+   "name": "North Brunswick senior transportation",
+   "phone": "732-418-2222",
+   "url": "https://www.northbrunswicknj.gov/departments/parks-recreation/senior-center",
+   "notes": "The township runs a senior bus for registered members; call to register and ask about routes and fares. For trips the township bus doesn't cover, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "North Brunswick Public Library",
+   "address": "880 Hermann Road, North Brunswick, NJ 08902",
+   "phone": "732-246-3545",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library sits on Hermann Road near the municipal building."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [],
+  "sources": [
+   [
+    "Senior Center (North Brunswick Township)",
+    "https://www.northbrunswicknj.gov/departments/parks-recreation/senior-center"
+   ],
+   [
+    "Senior Center and AARP Tax-Aide (North Brunswick Township)",
+    "https://www.northbrunswicknj.gov/senior-center"
+   ],
+   [
+    "Senior Transportation Services in Middlesex County (South Amboy)",
+    "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "south-brunswick",
+  "name": "South Brunswick",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "South Brunswick's Senior Center in Monmouth Junction is free to join for township residents 55 and over and is open every weekday. Members can ride the township bus for 50 cents a trip, and a separate curb to curb service takes seniors to medical appointments. The county serves a weekday lunch at the center.",
+  "seniorCenter": {
+   "name": "South Brunswick Senior Center (Office on Aging)",
+   "address": "540 Ridge Road, Monmouth Junction, NJ 08852",
+   "phone": "732-329-4000 ext. 7670",
+   "url": "https://southbrunswicknj.gov/?p=5697",
+   "notes": "Open Monday to Friday, 8:30 a.m. to 4:30 p.m. Membership is free for South Brunswick residents 55 and over; sign up in person between 8:30 a.m. and 3 p.m. with proof of age and residency. The county lunch is served weekdays; call the lunch site at 732-329-6171 to reserve."
+  },
+  "transport": {
+   "name": "South Brunswick senior transportation",
+   "phone": "732-329-4000 ext. 7363",
+   "url": "https://southbrunswicknj.gov/?p=5895",
+   "notes": "Weekday bus service for registered senior center members, with morning pickups to the center, shopping trips and Thursday errands along Route 27. Riders buy a pass at the center in $10, $20 or $30 amounts, and each trip is 50 cents. The curb to curb medical service is first come, first served, so call two weeks ahead if you can. The bus follows South Brunswick school closings in bad weather."
+  },
+  "library": {
+   "name": "South Brunswick Public Library",
+   "address": "110 Kingston Lane, Monmouth Junction, NJ 08852",
+   "phone": "732-329-4000",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is in the municipal complex area of Monmouth Junction, and the township bus runs library trips."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Davidson's Mill Pond Park",
+    "note": "A quiet county park around a mill pond in South Brunswick, open sunrise to sunset."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Center (South Brunswick Township)",
+    "https://southbrunswicknj.gov/?p=5697"
+   ],
+   [
+    "Senior Transportation (South Brunswick Township)",
+    "https://southbrunswicknj.gov/?p=5895"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "monroe",
+  "name": "Monroe Township",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Monroe Township's Office of Senior Services runs a SAGECare accredited senior center on Halsey Reed Road for residents 55 and over. The township's own fleet of buses runs an in-town shuttle, shopping trips and free curb to curb rides to routine medical visits in Monroe and Jamesburg.",
+  "seniorCenter": {
+   "name": "Monroe Township Senior Center",
+   "address": "12 Halsey Reed Road, Monroe Township, NJ 08831",
+   "phone": "609-448-7140",
+   "url": "https://monroetwp.com/index.php/departments/senior-center",
+   "notes": "Office hours are Monday to Friday, 8:30 a.m. to 4:30 p.m. The center is for Monroe residents 55 and older and holds SAGECare accreditation. The monthly Senior Focus newsletter lists trips and programs and is left at adult community clubhouses, the library and the municipal building."
+  },
+  "transport": {
+   "name": "Monroe Township Senior Transportation",
+   "phone": "609-443-0511",
+   "url": "https://monroetwp.com/index.php/departments/transportation",
+   "notes": "The township's bus fleet serves residents 55 and over or with a disability. You must be registered with the senior center for medical rides and the in-town shuttle. Routine medical rides in Monroe and Jamesburg are free and curb to curb, and the out-of-town shopping bus goes to East Windsor Town Center and Target on Monday and Friday mornings."
+  },
+  "library": {
+   "name": "Monroe Township Library",
+   "address": "4 Municipal Plaza, Monroe Township, NJ 08831",
+   "phone": "732-521-5000",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is at the municipal complex and is one of the drop-off stops on the in-town shuttle."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Thompson Park",
+    "note": "The largest county park, on Forsgate Drive, with walking trails and Manalapan Lake."
+   }
+  ],
+  "sources": [
+   [
+    "Office of Senior Services (Monroe Township)",
+    "https://monroetwp.com/index.php/departments/senior-center"
+   ],
+   [
+    "Transportation Services (Monroe Township)",
+    "https://monroetwp.com/index.php/departments/transportation"
+   ],
+   [
+    "Senior Transportation Policy Handbook (Monroe Township)",
+    "https://monroetwp.com/images/Revised_Transportation_Policy_Handbook_.pdf"
+   ],
+   [
+    "Revised Medical Flyer (Monroe Township)",
+    "https://monroetwp.com/images/Revised_Medical_Flyer_-_December_2023.pdf"
+   ],
+   [
+    "Thompson Park (Middlesex County)",
+    "https://www.middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/71/36"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "perth-amboy",
+  "name": "Perth Amboy",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Perth Amboy's Office on Aging works out of the Alexander F. Jankowski Community Center on Olive Street, where the county serves a weekday lunch. The office offers rides, social service help and case management, and monthly programs.",
+  "seniorCenter": {
+   "name": "Perth Amboy Office on Aging, Jankowski Community Center",
+   "address": "1 Olive Street, 1st Floor, Perth Amboy, NJ 08861",
+   "phone": "732-826-1690 ext. 4326",
+   "url": "https://perthamboynj.org/services/senior_services",
+   "notes": "The office is open Monday to Friday, 8 a.m. to 4 p.m. Services include transportation, social service assistance and case management, monthly programs and a daily lunch from the Middlesex County Nutrition Program. To reserve lunch, call the site at 732-442-0930."
+  },
+  "transport": {
+   "name": "Perth Amboy Office on Aging transportation",
+   "phone": "732-826-1690 ext. 4326",
+   "url": "https://perthamboynj.org/services/senior_services",
+   "notes": "The Office on Aging runs rides for older city residents; call the office to sign up. For trips it doesn't cover, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Perth Amboy Free Public Library",
+   "address": "196 Jefferson Street, Perth Amboy, NJ 08861",
+   "phone": "732-826-2600",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The city library is downtown on Jefferson Street."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "William Warren Park",
+    "note": "A county park on the Perth Amboy and Woodbridge line with an amphitheatre for summer concerts."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (City of Perth Amboy)",
+    "https://perthamboynj.org/services/senior_services"
+   ],
+   [
+    "Office on Aging hours (City of Perth Amboy)",
+    "https://perthamboy.hosted.civiclive.com/services/senior_services"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "William Warren Park (Middlesex County)",
+    "https://www.middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/73/36"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "plainsboro",
+  "name": "Plainsboro",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "In Plainsboro, senior programs run through the Department of Recreation and Community Services at the Recreation and Cultural Center on Plainsboro Road. Because the township sits on the Mercer County line, its main senior ride service is Ride-Provide, which goes anywhere in Plainsboro or Mercer County.",
+  "seniorCenter": {
+   "name": "Plainsboro Recreation and Cultural Center",
+   "address": "641 Plainsboro Road, Plainsboro, NJ 08536",
+   "phone": "609-799-0909 ext. 1719",
+   "url": "https://plainsboronj.com/356/Transportation",
+   "notes": "The township's Department of Recreation and Community Services runs senior programs here, including events for residents 55 and over. A separate, member-run Plainsboro Senior Club collects its own yearly dues."
+  },
+  "transport": {
+   "name": "Ride-Provide",
+   "phone": "609-452-5144",
+   "url": "https://plainsboronj.com/878/Ride-Provide",
+   "notes": "For Plainsboro residents 65 and over and visually impaired adults, to any destination in Plainsboro or Mercer County, Monday to Friday as drivers are available. Register with the Ride-Provide office before your first trip. A free pilot also takes township seniors to the Princeton medical center campus in Plainsboro."
+  },
+  "library": {
+   "name": "Plainsboro Public Library",
+   "address": "9 Van Doren Street, Plainsboro, NJ 08536",
+   "phone": "609-275-2897",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is in the village center off Plainsboro Road."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [],
+  "sources": [
+   [
+    "Ride-Provide (Plainsboro Township)",
+    "https://plainsboronj.com/878/Ride-Provide"
+   ],
+   [
+    "Transportation Services (Plainsboro Township)",
+    "https://plainsboronj.com/356/Transportation"
+   ],
+   [
+    "Fabulous Friday rides (Plainsboro Township)",
+    "https://plainsboronj.com/CivicSend/ViewMessage/message/198348"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "carteret",
+  "name": "Carteret",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Carteret's Office on Aging is part of the borough Health Department and runs its programs at the Thomas J. Deverin Community Center on Cooke Avenue, which also holds the public library. Borough vans bring seniors to and from the center each day, and the county serves lunch there on weekdays.",
+  "seniorCenter": {
+   "name": "Thomas J. Deverin Community Center (Carteret Office on Aging)",
+   "address": "100 Cooke Avenue, Carteret, NJ 07008",
+   "phone": "732-541-3890",
+   "url": "https://carteret.net/?p=491",
+   "notes": "The Office on Aging offers free programs such as group exercise, arts and crafts and bingo, and helps seniors apply for Social Security, PAAD and Senior Gold and county programs. The county weekday lunch is served here; reserve with the site at 732-541-6221. Questions can also go to healthdept@carteret.net."
+  },
+  "transport": {
+   "name": "Carteret senior transportation",
+   "phone": "732-802-3014",
+   "url": "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf",
+   "notes": "The borough offers rides for senior residents to and from the community center. For medical trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Carteret Public Library",
+   "address": "100 Cooke Avenue, Carteret, NJ 07008",
+   "phone": "732-541-3830",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is in the same community center building as the senior programs."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Medwick Park",
+    "note": "A county park in Carteret, open sunrise to sunset."
+   }
+  ],
+  "sources": [
+   [
+    "Health Department and Office on Aging (Borough of Carteret)",
+    "https://carteret.net/?p=491"
+   ],
+   [
+    "Senior transportation (Borough of Carteret)",
+    "https://www.carteret.net/?p=4283"
+   ],
+   [
+    "Senior Transportation Services in Middlesex County (South Amboy)",
+    "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "highland-park",
+  "name": "Highland Park",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Highland Park's Department of Community Services runs the senior program at the Community Center on South Sixth Avenue for residents 55 and over. One $20 yearly membership covers the activities and the borough's rides, and the center serves a daily breakfast and kosher lunches twice a week.",
+  "seniorCenter": {
+   "name": "Highland Park Community Center",
+   "address": "220 South 6th Avenue, Highland Park, NJ 08904",
+   "phone": "732-819-0052",
+   "url": "https://www.hpboro.com/departments/community-services/senior-services",
+   "notes": "Membership is $20 a year for Highland Park residents 55 and over and $90 for out-of-town members, with payment plans on request. Programs include chair yoga, Tai Chi, a Yiddish group, bridge and Mah Jong, computer classes and monthly luncheons. Breakfast is served daily and kosher lunch on Tuesdays and Thursdays. The borough food pantry also runs here twice a month."
+  },
+  "transport": {
+   "name": "Highland Park Community Services transportation",
+   "phone": "732-819-0052",
+   "url": "https://www.hpboro.com/departments/community-services/transportation",
+   "notes": "Rides are for registered members 55 and over and are included in the yearly membership. Service covers in-town trips and non-emergency medical appointments throughout Middlesex County; space is limited, so call two weeks ahead for medical rides."
+  },
+  "library": {
+   "name": "Highland Park Public Library",
+   "address": "31 North 5th Avenue, Highland Park, NJ 08904",
+   "phone": "732-572-2750",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is a block off Raritan Avenue, close to the downtown shops."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Donaldson Park",
+    "note": "A county park on the Raritan River in Highland Park, known for its spring cherry blossoms."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Borough of Highland Park)",
+    "https://www.hpboro.com/departments/community-services/senior-services"
+   ],
+   [
+    "Transportation (Borough of Highland Park)",
+    "https://www.hpboro.com/departments/community-services/transportation"
+   ],
+   [
+    "Transportation Services flyer (Borough of Highland Park)",
+    "https://hpboro.com/home/showpublisheddocument/4383/638133548661400000"
+   ],
+   [
+    "Social Services (Borough of Highland Park)",
+    "https://hpboro.com/departments/community-services/social-worker"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "south-plainfield",
+  "name": "South Plainfield",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "South Plainfield's Senior Center on Maple Avenue is run by the borough Office on Aging, and its rides reach well past the borough line into Edison, Piscataway, Plainfield and nearby Union and Somerset County towns. The county lunch program is served at the center on weekdays.",
+  "seniorCenter": {
+   "name": "South Plainfield Senior Center",
+   "address": "90 Maple Avenue, South Plainfield, NJ 07080",
+   "phone": "908-754-1047",
+   "url": "https://www.southplainfieldnj.com/spnj/Senior%20Center/Services/",
+   "notes": "The Middlesex County Nutrition Program serves lunch here from 11:30 a.m. to 12:15 p.m. for anyone 60 and older; call the lunch site at 908-753-1040 to reserve."
+  },
+  "transport": {
+   "name": "South Plainfield senior transportation",
+   "phone": "908-754-1047",
+   "url": "https://www.southplainfieldnj.com/spnj/Senior%20Center/Services/",
+   "notes": "Rides run throughout South Plainfield and to Edison, Plainfield, North Plainfield, Piscataway, Dunellen, Fanwood and Scotch Plains. Call the senior center to reserve a ride."
+  },
+  "library": {
+   "name": "South Plainfield Public Library",
+   "address": "2484 Plainfield Avenue, South Plainfield, NJ 07080",
+   "phone": "908-754-7885",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library is on Plainfield Avenue next to the municipal building."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Spring Lake Park",
+    "note": "A county park around a lake in South Plainfield that hosts summer concerts."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Center Services (Borough of South Plainfield)",
+    "https://www.southplainfieldnj.com/spnj/Senior%20Center/Services/"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "spotswood",
+  "name": "Spotswood",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Spotswood's Office on Aging runs the borough senior center on Arlington Avenue, with Medicare counseling on site and a busy calendar backed by a Friends group that hosts weekly bingo and bus trips. The borough bus takes registered members to the center, food shopping and medical visits in Spotswood and several nearby towns for a small suggested donation.",
+  "seniorCenter": {
+   "name": "Spotswood Senior Center (Office on Aging)",
+   "address": "1 Arlington Avenue, Suite 401, Spotswood, NJ 08884",
+   "phone": "732-251-3432",
+   "url": "https://www.spotswoodboro.com/office-on-aging",
+   "notes": "Trained SHIP counselors help with Medicare questions at the center; call and ask for a SHIP counselor. The Friends of the Office on Aging host weekly bingo, Atlantic City and show trips, and parties at the center."
+  },
+  "transport": {
+   "name": "Spotswood senior transportation",
+   "phone": "732-251-3432",
+   "url": "https://www.spotswoodboro.com/ooa-transportation",
+   "notes": "For registered Spotswood residents 55 and over or on Social Security Disability. Medical rides go to Spotswood, Helmetta and Jamesburg, and to parts of East Brunswick, South River, Monroe and Old Bridge (call to check your doctor's area), with a suggested $2 round trip donation. Local shopping and center rides suggest $1. Book medical rides as early as you can, between 9 a.m. and 4 p.m.; the last appointment time is 2:30 p.m. and no return rides run after 3:30 p.m."
+  },
+  "library": {
+   "name": "Spotswood Public Library",
+   "address": "548 Main Street, Spotswood, NJ 08884",
+   "phone": "732-251-1515",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The borough library is on Main Street."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [],
+  "sources": [
+   [
+    "Office on Aging (Borough of Spotswood)",
+    "https://www.spotswoodboro.com/office-on-aging"
+   ],
+   [
+    "Transportation (Borough of Spotswood)",
+    "https://www.spotswoodboro.com/ooa-transportation"
+   ],
+   [
+    "Medicare counseling (Borough of Spotswood)",
+    "https://www.spotswoodboro.com/ooa-medicare-counseling"
+   ],
+   [
+    "Friends of the Office on Aging (Borough of Spotswood)",
+    "https://www.spotswoodboro.com/friends-of-the-office-on-aging"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "middlesex-borough",
+  "name": "Middlesex Borough",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Middlesex Borough's Office of Senior and Disabled Services shares the Recreation and Senior Center on Mountain Avenue, behind the Rescue Squad building. It runs exercise classes, bingo and trips, a borough bus for seniors and residents with disabilities, and a bimonthly newsletter, The Senior Messenger.",
+  "seniorCenter": {
+   "name": "Middlesex Borough Recreation and Senior Center",
+   "address": "1400 Mountain Avenue, Middlesex, NJ 08846",
+   "phone": "732-356-0414",
+   "url": "https://www.middlesexboro-nj.gov/senior-disabled-services",
+   "notes": "The Office of Senior and Disabled Services is in the rear of the Rescue Squad building. Recent programs have included Ageless Grace, Zumba, chair yoga and bingo, and the borough posts The Senior Messenger newsletter on its website every other month."
+  },
+  "transport": {
+   "name": "Middlesex Borough senior bus",
+   "phone": "732-356-0414",
+   "url": "https://www.middlesexboro-nj.gov/senior-disabled-services",
+   "notes": "The Department of Senior and Disabled Services runs a bus for older and disabled residents; call the senior center to register and book. For longer trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Middlesex Public Library",
+   "address": "1300 Mountain Avenue, Middlesex, NJ 08846",
+   "phone": "732-356-6602",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The library sits on Mountain Avenue a short walk from the senior center."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [],
+  "sources": [
+   [
+    "Senior and Disabled Services (Borough of Middlesex)",
+    "https://www.middlesexboro-nj.gov/senior-disabled-services"
+   ],
+   [
+    "Senior newsletter (Borough of Middlesex)",
+    "https://www.middlesexboro-nj.gov/newsletter-may-2024/seniors"
+   ],
+   [
+    "Aging and Disabled Services news (Borough of Middlesex)",
+    "https://www.middlesexboro-nj.gov/quarterly-newsletter-autumn-2021/aging-and-disabled-services"
+   ],
+   [
+    "Senior Transportation Services in Middlesex County (South Amboy)",
+    "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "south-amboy",
+  "name": "South Amboy",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "In South Amboy, any resident 60 or older can join the city senior center on South Stevens Avenue, which runs bingo days, chair yoga, a Lunch and Learn series and trips to local shopping. The city also drives members to doctor appointments within ten miles, and the bayfront park shared with Sayreville is close by.",
+  "seniorCenter": {
+   "name": "South Amboy Senior Resource Center",
+   "address": "108 South Stevens Avenue, South Amboy, NJ 08879",
+   "phone": "732-525-5960",
+   "url": "https://southamboynj.gov/page/senior-citizen",
+   "notes": "Open to any South Amboy resident 60 or older. The city posts a monthly transportation and activities calendar, a Lunch and Learn series and a chair yoga schedule on its senior page."
+  },
+  "transport": {
+   "name": "South Amboy senior transportation",
+   "phone": "732-525-5965",
+   "url": "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf",
+   "notes": "The center offers rides to doctor appointments within a 10 mile radius of the city, plus trips to local shopping centers. For longer medical trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Sadie Pope Dowdell Public Library",
+   "address": "100 Harold G. Hoffman Plaza, South Amboy, NJ 08879",
+   "phone": "732-721-6060",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "South Amboy's library is downtown near the train station."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Raritan Bay Waterfront Park",
+    "note": "A county park on the bay at the Sayreville line, with summer concerts by the water."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Citizen (City of South Amboy)",
+    "https://southamboynj.gov/page/senior-citizen"
+   ],
+   [
+    "Senior Transportation Services in Middlesex County (South Amboy)",
+    "https://www.southamboynj.gov/_Content/pdf/Municipal-Senior-Transportation-Services.pdf"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ]
+  ],
+  "updated": "2026-12-31"
  }
 ]
