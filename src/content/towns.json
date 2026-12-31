@@ -18337,5 +18337,404 @@
    ]
   ],
   "updated": "2026-12-11"
+ },
+ {
+  "slug": "woodbridge",
+  "name": "Woodbridge",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Woodbridge runs six senior centers spread across its neighborhoods, from Colonia and Iselin to Fords, Avenel and Port Reading, so most older residents have one close to home. The township's free STOW buses bring members to the centers, stores and local doctors, and the Division on Aging in Colonia handles Medicare counseling and other social work help.",
+  "seniorCenter": {
+   "name": "Evergreen Senior Center (Woodbridge Division on Aging)",
+   "address": "400 Inman Avenue, Colonia, NJ 07067",
+   "phone": "732-726-6261",
+   "url": "https://woodbridgelibrary.org/201/Senior-Programs",
+   "notes": "Woodbridge has six centers, all open weekdays from 8:30 a.m. to 4:30 p.m.: Evergreen in Colonia, Sycamore in Port Reading (732-726-7087), Five Branches in Iselin (732-726-6277), Oak Tree in Iselin (732-259-2008), Hickory in Fords (732-726-6288) and Maple Tree in Avenel (732-259-0910). Members must be 60 or older, live in the township and fill out a registration form with proof of residency. The Division on Aging, in the same building as Evergreen (732-726-6262), offers SHIP counseling on Medicare, prescription help and Social Security questions."
+  },
+  "transport": {
+   "name": "Senior Transportation of Woodbridge (STOW)",
+   "phone": "732-726-2394",
+   "url": "https://www.woodbridgelibrary.org/DocumentCenter/View/28687/2025-Woodbridge-Township-Senior-Services-Directory",
+   "notes": "Free curb to curb shared rides for township residents 60 and over, to the senior centers, the Woodbridge Community Center, the main library, shopping and local doctors. Book shopping trips at least 24 hours ahead and medical rides at least seven business days ahead, and cancel at least 24 hours before pickup. You register once with proof of residency and get a rider ID number. For trips outside town, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Woodbridge Public Library",
+   "address": "1 George Frederick Plaza, Woodbridge, NJ 07095",
+   "phone": "732-634-4450",
+   "url": "https://www.woodbridgelibrary.org/DocumentCenter/View/28687/2025-Woodbridge-Township-Senior-Services-Directory",
+   "notes": "The main library sits by the municipal complex, with branches in Fords (211 Ford Avenue), Colonia (Henry Inman Branch, 607 Inman Avenue) and Iselin (1081 Green Street). STOW riders can book a trip to the main library."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Woodbridge Meals on Wheels",
+    "phone": "732-634-4141",
+    "url": "https://www.woodbridgelibrary.org/DocumentCenter/View/28687/2025-Woodbridge-Township-Senior-Services-Directory",
+    "note": "Home delivered meals for homebound adults 60 and over in the township."
+   },
+   {
+    "name": "Tommy Toolbox home repairs",
+    "phone": "732-634-4500 ext. 6445",
+    "url": "https://www.woodbridgelibrary.org/DocumentCenter/View/28687/2025-Woodbridge-Township-Senior-Services-Directory",
+    "note": "Township repair help for older, disabled or low income homeowners. Labor can be free depending on the size of the job, and the homeowner may pay for materials."
+   }
+  ],
+  "places": [
+   {
+    "name": "Merrill Park",
+    "note": "A 182 acre county park on Fairview Avenue in Colonia with picnic groves, ball fields and a playground, open sunrise to sunset."
+   },
+   {
+    "name": "William Warren Park",
+    "note": "A county park on Florida Grove Road at the Perth Amboy line, home to the summer amphitheatre concerts."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Services (Woodbridge Township)",
+    "https://woodbridgelibrary.org/201/Senior-Programs"
+   ],
+   [
+    "2025 Senior Services Directory (Woodbridge Township)",
+    "https://www.woodbridgelibrary.org/DocumentCenter/View/28687/2025-Woodbridge-Township-Senior-Services-Directory"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Merrill Park (Middlesex County)",
+    "https://www.middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/65/1024"
+   ],
+   [
+    "William Warren Park (Middlesex County)",
+    "https://www.middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/73/36"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "piscataway",
+  "name": "Piscataway",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Piscataway's Department on Aging runs a busy senior center on Buena Vista Avenue, next to the Kennedy Library, for residents 60 and over. The township bus picks members up at home for the center, food shopping, banks and local errands, and the county serves a weekday lunch at the center. Johnson Park along the Raritan is a few minutes away for an easy walk.",
+  "seniorCenter": {
+   "name": "Piscataway Senior Center",
+   "address": "700 Buena Vista Avenue, Piscataway, NJ 08854",
+   "phone": "732-562-1133",
+   "url": "https://piscatawaynj.org/departments/dept_on_aging/senior_center/",
+   "notes": "The center is for Piscataway residents 60 and older and is run by the township Department on Aging, which also oversees Sterling Village, its affordable senior apartments. The county lunch program runs here on weekdays; call the nutrition site at 732-743-9844 to reserve a meal."
+  },
+  "transport": {
+   "name": "Piscataway Senior Transportation",
+   "phone": "732-743-2218",
+   "url": "https://piscatawaynj.org/departments/dept_on_aging/senior_center/transportation.php",
+   "notes": "Free daily bus service from home for Piscataway residents 60 and older, to the senior center, local medical appointments, grocery shopping, municipal offices and banks. Fill out a transportation intake form first, then call at least 24 hours ahead to reserve. For longer trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Piscataway Public Library, Kennedy Library",
+   "address": "500 Hoes Lane, Piscataway, NJ 08854",
+   "phone": "732-463-1633",
+   "url": "https://www.piscatawaylibrary.org/",
+   "notes": "Kennedy Library is open Monday to Thursday 10 a.m. to 9 p.m., Friday and Saturday 10 a.m. to 5 p.m. and Sunday afternoons, with a second location at Westergard Library. A card needs photo ID with a Piscataway address."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Middlesex County home delivered meals",
+    "phone": "732-743-9844",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services",
+    "note": "Weekday meals for homebound older adults; call the Piscataway nutrition site to ask about eligibility."
+   }
+  ],
+  "places": [
+   {
+    "name": "Johnson Park",
+    "note": "A large county park on River Road beside the Raritan River, with a biking path and picnic groves."
+   }
+  ],
+  "sources": [
+   [
+    "Senior Center (Piscataway Township)",
+    "https://piscatawaynj.org/departments/dept_on_aging/senior_center/"
+   ],
+   [
+    "Senior Transportation (Piscataway Township)",
+    "https://piscatawaynj.org/departments/dept_on_aging/senior_center/transportation.php"
+   ],
+   [
+    "Aging (Piscataway Township)",
+    "https://piscatawaynj.org/departments/dept_on_aging/"
+   ],
+   [
+    "Piscataway Public Library",
+    "https://www.piscatawaylibrary.org/"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Johnson Park (Middlesex County)",
+    "https://middlesexcountynj.gov/Home/Components/FacilityDirectory/FacilityDirectory/61/1024"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "old-bridge",
+  "name": "Old Bridge",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Old Bridge's senior center, Silver Linings at Old Bridge, is in the George J. Bush Center at the municipal complex and is nationally accredited, a rarity in Middlesex County. It runs its own transportation for members, and the county serves a weekday lunch on site. The public library shares the same municipal plaza.",
+  "seniorCenter": {
+   "name": "Silver Linings at Old Bridge",
+   "address": "1 Old Bridge Plaza, Old Bridge, NJ 08857",
+   "phone": "732-721-5600 ext. 6600",
+   "url": "https://oldbridge.com/page/silverlinings",
+   "notes": "The center serves Old Bridge residents 60 and over and is run by the township's Department of Parks and Recreation and Social Services. It holds accreditation from the National Institute of Senior Centers. The county weekday lunch is served here; reserve with the site at 732-607-1582."
+  },
+  "transport": {
+   "name": "Silver Linings transportation",
+   "phone": "732-721-5600 ext. 6635",
+   "url": "https://oldbridge.com/page/silverlinings",
+   "notes": "Silver Linings runs transportation for its members; call the transportation coordinator at the extension above to register and book. For trips the center doesn't cover, Middlesex County RIDE takes reservations for residents 60 and over at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Old Bridge Public Library",
+   "address": "1 Old Bridge Plaza, Suite 2, Old Bridge, NJ 08857",
+   "phone": "732-607-7933",
+   "url": "https://www.oldbridgelibrary.org/",
+   "notes": "The main library is at the municipal center, the same complex as the senior center, and there is a second branch in Laurence Harbor."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Old Bridge Waterfront Park",
+    "note": "A county park on Raritan Bay in Old Bridge, open sunrise to sunset."
+   }
+  ],
+  "sources": [
+   [
+    "Silver Linings at Old Bridge (Old Bridge Township)",
+    "https://oldbridge.com/page/silverlinings"
+   ],
+   [
+    "Old Bridge Township Celebrates Senior Center Month",
+    "https://www.oldbridge.com/article/1239652"
+   ],
+   [
+    "Old Bridge 2022 Innovation in Governance (NJ League of Municipalities)",
+    "https://www.njlm.org/DocumentCenter/View/10278/Old-Bridge-2022-Innovation-in-Governance-winner"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ],
+   [
+    "Take a Hike (Middlesex County)",
+    "https://www.middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/take-a-hike"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "sayreville",
+  "name": "Sayreville",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "Sayreville's Active Adult Center on Main Street is the borough's senior center, with a weekday lunch, clubs and monthly bus trips. Buses with wheelchair lifts bring residents to the center for lunch, club meetings and mall shopping. Raritan Bay Waterfront Park, shared with South Amboy, hosts summer concerts by the water.",
+  "seniorCenter": {
+   "name": "Sayreville Active Adult Center",
+   "address": "423 Main Street, Sayreville, NJ 08872",
+   "phone": "732-390-7058",
+   "url": "https://www.sayreville.com/cn/webpage.cfm?tpid=11793",
+   "notes": "The center is run by the borough Office on Aging and is fully wheelchair accessible. It hosts the county weekday lunch program; reserve a meal with the nutrition site at 732-254-4299. The monthly calendar lists the trips and events, and the center can email it to you."
+  },
+  "transport": {
+   "name": "Sayreville senior bus",
+   "phone": "732-390-7058",
+   "url": "https://www.sayreville.com/cn/webpage.cfm?tpid=11793",
+   "notes": "Buses bring residents to the senior center for the lunch program and club meetings, and run mall shopping trips. Every bus has a wheelchair lift with room for one or two wheelchairs. For medical trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "Sayreville Public Library",
+   "address": "1050 Washington Road, Parlin, NJ 08859",
+   "phone": "732-727-0212",
+   "url": "https://www.stellanj.org/member-libraries/",
+   "notes": "The borough library is in Parlin, the northern part of Sayreville."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county's information and referral line for older adults, people with disabilities and caregivers. Toll free 1-877-222-3737."
+   }
+  ],
+  "places": [
+   {
+    "name": "Raritan Bay Waterfront Park",
+    "note": "A county park on the bay shared with South Amboy that hosts free summer evening concerts."
+   }
+  ],
+  "sources": [
+   [
+    "Office on Aging transportation (Borough of Sayreville)",
+    "https://www.sayreville.com/cn/webpage.cfm?tpid=11793"
+   ],
+   [
+    "Senior Center accessibility notice (Borough of Sayreville)",
+    "https://www.sayreville.com/cn/webpage.cfm?tpid=16770"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Nutrition Services (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/nutrition-services"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Member libraries (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/member-libraries/"
+   ],
+   [
+    "Park facilities (Middlesex County)",
+    "https://middlesexcountynj.gov/find-programs-and-resources/parks-and-recreation/park-facilities"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "new-brunswick",
+  "name": "New Brunswick",
+  "county": "middlesex",
+  "countyName": "Middlesex County",
+  "intro": "New Brunswick's Senior Citizen Resource Center on Huntington Street serves city residents 60 and over, and the city runs a free Dial-A-Ride van to medical and social service appointments. The county's Office of Aging and Disabled Services is downtown on Bayard Street, so help with benefits is close by.",
+  "seniorCenter": {
+   "name": "New Brunswick Senior Citizen Resource Center",
+   "address": "81 Huntington Street, New Brunswick, NJ 08901",
+   "phone": "732-745-5100",
+   "url": "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers",
+   "notes": "The city's senior center serves New Brunswick residents 60 and over with social, fitness and learning programs. Call ahead for the current schedule."
+  },
+  "transport": {
+   "name": "New Brunswick Dial-A-Ride",
+   "phone": "732-745-5161",
+   "url": "https://www.cityofnewbrunswick.org/residents/departments/social_services/dial-a-ride.php",
+   "notes": "Free curb to curb rides for city residents who are 60 and over, disabled or low income, to medical, mental health and physical therapy appointments and to social service agencies. Call at least two business days ahead, weekdays 8 a.m. to 4 p.m. For other trips, Middlesex County RIDE takes reservations at 1-800-221-3520."
+  },
+  "library": {
+   "name": "New Brunswick Free Public Library",
+   "address": "60 Livingston Avenue, New Brunswick, NJ 08901",
+   "phone": "732-745-5108",
+   "url": "https://www.stellanj.org/?p=5818",
+   "notes": "The city library is downtown on Livingston Avenue."
+  },
+  "more": [
+   {
+    "name": "Middlesex County Office of Aging and Disabled Services",
+    "phone": "732-745-3295",
+    "url": "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance",
+    "note": "The county office is at 75 Bayard Street in downtown New Brunswick. Toll free 1-877-222-3737."
+   },
+   {
+    "name": "Middlesex County Board of Social Services",
+    "phone": "732-745-3500",
+    "url": "https://www.nj.gov/humanservices/dfd/counties/",
+    "note": "The county office for SNAP and Medicaid, at 181 How Lane in New Brunswick."
+   }
+  ],
+  "places": [],
+  "sources": [
+   [
+    "Dial-A-Ride (City of New Brunswick)",
+    "https://www.cityofnewbrunswick.org/residents/departments/social_services/dial-a-ride.php"
+   ],
+   [
+    "Senior Centers (Middlesex County)",
+    "https://middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/senior-centers"
+   ],
+   [
+    "Information and Assistance (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-community-services/office-of-aging-and-disabled-services/information-and-assistance"
+   ],
+   [
+    "RIDE (Middlesex County)",
+    "https://www.middlesexcountynj.gov/government/departments/department-of-transportation/ride-1131"
+   ],
+   [
+    "Library status (LibraryLinkNJ STELLA)",
+    "https://www.stellanj.org/?p=5818"
+   ],
+   [
+    "County Social Service Agencies (NJ Division of Family Development)",
+    "https://www.nj.gov/humanservices/dfd/counties/"
+   ]
+  ],
+  "updated": "2026-12-31"
  }
 ]

@@ -586,6 +586,11 @@
 - [Seniors in Moonachie, NJ](https://seniorsofnj.com/town/moonachie/): senior center, rides, library and outings in Bergen County
 - [Seniors in Alpine, NJ](https://seniorsofnj.com/town/alpine/): senior center, rides, library and outings in Bergen County
 - [Seniors in Winfield, NJ](https://seniorsofnj.com/town/winfield/): senior center, rides, library and outings in Union County
+- [Seniors in Woodbridge, NJ](https://seniorsofnj.com/town/woodbridge/): senior center, rides, library and outings in Middlesex County
+- [Seniors in Piscataway, NJ](https://seniorsofnj.com/town/piscataway/): senior center, rides, library and outings in Middlesex County
+- [Seniors in Old Bridge, NJ](https://seniorsofnj.com/town/old-bridge/): senior center, rides, library and outings in Middlesex County
+- [Seniors in Sayreville, NJ](https://seniorsofnj.com/town/sayreville/): senior center, rides, library and outings in Middlesex County
+- [Seniors in New Brunswick, NJ](https://seniorsofnj.com/town/new-brunswick/): senior center, rides, library and outings in Middlesex County
 
 ## En español
 
