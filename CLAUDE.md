@@ -53,7 +53,7 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 
 ## Ad coverage (owner, Dec 5 2026)
 - Every page shows 1 to 2 Home Happenings ads on desktop, tablet and phone. Guides: one in-body card after the third section, plus the sidebar card on desktop (1024px+) or the end banner on phones and tablets (hhbn-mob). Hubs: top wide ad plus one grid ad after the 6th card. County and town pages: the hh-county promo on all 21 counties ("Now in Essex and Passaic" outside HH_COUNTIES/HH_NEAR). Any other page with no ad gets one end banner from route().
-- No ads on: scams-nj, report-elder-abuse-nj, estate-planning-nj, About, Spanish pages, search.
+- No ads on: scams-nj, report-elder-abuse-nj, estate-planning-nj, inherited-house-nj, transfer-car-after-death-nj (grief pages, owner OK Dec 31 2026), About, Spanish pages, search.
 - The "Fact-checked against official sources" line sits at the start of the bottom disclaimer, not in the byline (owner, Dec 5 2026).
 
 ## Home Happenings ad copy (owner, Dec 5 2026)
