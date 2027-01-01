@@ -1,6 +1,7 @@
 #!/bin/bash
 # Build the deployable Seniors of NJ static site from /home/claude/seniors-of-nj/v2
 set -e
+node $(dirname $0)/photos.js
 SP=/tmp/claude-0/-home-claude/427d6a4c-823a-51e6-b228-41c85e4eaf89/scratchpad; D=$(cd $(dirname $0)/.. && pwd)/site; SRC=$(cd $(dirname $0)/.. && pwd)/src
 find $D -mindepth 1 -delete 2>/dev/null || mkdir -p $D
 cp -r $SRC/content $SRC/img $D/; rm -f $D/content/*.md

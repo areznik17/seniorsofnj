@@ -1,12 +1,14 @@
 // Pre-render every route of Seniors of NJ into static HTML with SEO and AI-search metadata.
 const {chromium}=require('/opt/npm-tools/node_modules/playwright');
 const fs=require('fs'),path=require('path');
+// Guide photos (/photo/<slug>*.jpg) are served by Netlify rewrites, so they do not exist on disk. Serve a tiny stand-in while rendering.
+const {stubPhotos,writeRedirects,PHOTOS}=require('./photos.js');
 const DIST=process.argv[2], DOMAIN=process.argv[3]||'https://seniorsofnj.com', PORT=8800;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const strip=h=>String(h).replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const HUBN={benefits:'Benefits & Money',health:'Health & Medicare',caregiving:'Caregiving',home:'Housing & Legal','things-to-do':'Things to Do',living:'Living Well'};
 (async()=>{
- const b=await chromium.launch();const p=await b.newPage({viewport:{width:1300,height:900}});
+ const b=await chromium.launch();const p=await b.newPage({viewport:{width:1300,height:900}});await stubPhotos(p);
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(`http://localhost:${PORT}/`);await p.waitForFunction(()=>window.__route&&document.querySelector('#app').children.length>0);
  const data=await p.evaluate(async()=>{const j=u=>fetch(u).then(r=>r.json());const files=["benefits","health","caregiving","living","home2","todo2","fun1","fun2","local","new3","programs","howto"];let A=[];for(const f of files){try{A=A.concat(await j('/content/'+f+'.json'))}catch(e){}}const C=await j('/content/counties.json');const X=await j('/content/extras.json');const T=await j('/content/towns.json').catch(()=>[]);const E=await j('/content/es.json').catch(()=>[]);return{t:T.map(x=>({slug:x.slug,name:x.name,county:x.county,countyName:x.countyName,intro:x.intro,es:!!x.es,esIntro:x.es?x.es.intro:''})),e:E.map(x=>({slug:x.slug,en:x.en,title:x.title,dek:x.dek,seoDesc:x.seoDesc,photo:x.photo,updated:x.updated,faq:x.faq||[]})),a:A.map(x=>({slug:x.slug,title:x.title,dek:x.dek,photo:x.photo,updated:x.updated,hub:x.hub,faq:x.faq||[],src:(x.sources||[]).map(z=>Array.isArray(z)?z[1]:(z&&z.url)).filter(Boolean).slice(0,12)})),c:C.map(x=>({slug:x.slug,name:x.name,intro:x.intro})),s:X.steps.map(x=>x.slug),k:X.checklists.map(x=>x.slug)}});
@@ -30,7 +32,7 @@ const HUBN={benefits:'Benefits & Money',health:'Health & Medicare',caregiving:'C
   const ogName=r==='/'?'home':r.slice(1).replace(/\//g,'-');const img=DOMAIN+'/img/og/p/'+ogName+'.jpg';if(r!=='/not-found')OG.push({name:ogName,r,h:meta.h,pk:art?art.photo:meta.pk});
   const ld=[];
   const cr=crumbsFor(r);if(r!=='/')ld.push({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":cr.map((c,i)=>({"@type":"ListItem","position":i+1,"name":c[0]||meta.h,"item":c[1]}))});
-  if(art&&art.slug!=="home-happenings"){ld.push({"@context":"https://schema.org","@type":"Article","headline":art.title,"description":art.dek,"image":img,"dateModified":art.updated,"datePublished":art.updated,"inLanguage":esa?"es-US":"en-US","about":HUBN[art.hub],"author":{"@type":"Organization","name":"Seniors of NJ","url":DOMAIN+'/'},"publisher":{"@type":"Organization","name":"Seniors of NJ","url":DOMAIN+'/',"logo":{"@type":"ImageObject","url":DOMAIN+'/apple-touch-icon.png'}},"mainEntityOfPage":url,"spatialCoverage":{"@type":"State","name":"New Jersey"}});
+  if(art&&art.slug!=="home-happenings"){ld.push({"@context":"https://schema.org","@type":"Article","headline":art.title,"description":art.dek,"image":PHOTOS[art.slug]?[{"@type":"ImageObject","url":DOMAIN+'/photo/'+art.slug+'.jpg',"width":1200,"height":800,"caption":PHOTOS[art.slug].alt},img]:img,"dateModified":art.updated,"datePublished":art.updated,"inLanguage":esa?"es-US":"en-US","about":HUBN[art.hub],"author":{"@type":"Organization","name":"Seniors of NJ","url":DOMAIN+'/'},"publisher":{"@type":"Organization","name":"Seniors of NJ","url":DOMAIN+'/',"logo":{"@type":"ImageObject","url":DOMAIN+'/apple-touch-icon.png'}},"mainEntityOfPage":url,"spatialCoverage":{"@type":"State","name":"New Jersey"}});
    if(art.faq.length)ld.push({"@context":"https://schema.org","@type":"FAQPage","mainEntity":art.faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":strip(f.a)}}))})}
   if(art&&art.src&&art.src.length&&ld.length){const A_=ld.find(o=>o['@type']==='Article');if(A_){A_.citation=art.src;A_.isAccessibleForFree=true}}
   if(!art&&meta.faq&&meta.faq.length)ld.push({"@context":"https://schema.org","@type":"FAQPage","mainEntity":meta.faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a.replace(/\s+/g,' ').trim()}}))});
@@ -55,7 +57,8 @@ const HUBN={benefits:'Benefits & Money',health:'Health & Medicare',caregiving:'C
  let nf=await render('/not-found');nf=nf.replace(/<link rel="canonical"[^>]*>\n?/,'').replace(/<meta name="robots"[^>]*>/,'<meta name="robots" content="noindex">');fs.writeFileSync(path.join(DIST,'404.html'),nf);
  const today=new Date().toISOString().slice(0,10);
  const lm=r=>{const s=r.startsWith('/article/')&&AM[r.slice(9)];if(s)return s.updated;const tw=r.startsWith('/town/')&&TF[r.slice(6)];return tw&&tw.updated?tw.updated:today};
- fs.writeFileSync(path.join(DIST,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+routes.map(r=>`  <url><loc>${urlOf(r)}</loc><lastmod>${lm(r)}</lastmod></url>`).join('\n')+'\n</urlset>\n');
+ writeRedirects(DIST);
+ fs.writeFileSync(path.join(DIST,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+routes.map(r=>`  <url><loc>${urlOf(r)}</loc><lastmod>${lm(r)}</lastmod>${(()=>{const s=r.split('/').pop();return /^\/(article|es)\//.test(r)&&PHOTOS[s]?`<image:image><image:loc>${DOMAIN}/photo/${s}.jpg</image:loc></image:image>`:''})()}</url>`).join('\n')+'\n</urlset>\n');
  {const AI=['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','Claude-User','PerplexityBot','Perplexity-User','Google-Extended','Applebot','Applebot-Extended','Bingbot','DuckAssistBot','Amazonbot','meta-externalagent','MistralAI-User','xAI-Bot','GrokBot','CCBot'];
  fs.writeFileSync(path.join(DIST,'robots.txt'),'# Seniors of NJ welcomes search engines and AI assistants. Full text for AI tools: '+DOMAIN+'/llms.txt and '+DOMAIN+'/llms-full.txt\n\nUser-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /.netlify/\n\n'+AI.map(a=>'User-agent: '+a).join('\n')+'\nAllow: /\nDisallow: /search/\nDisallow: /.netlify/\n\nSitemap: '+DOMAIN+'/sitemap.xml\n');}
  // AI search: llms.txt summary of the site
@@ -67,7 +70,6 @@ const HUBN={benefits:'Benefits & Money',health:'Health & Medicare',caregiving:'C
   const txt=h=>String(h||'').replace(/<(h2|h3)[^>]*>/g,'\n\n## ').replace(/<\/(h2|h3)>/g,'\n').replace(/<li[^>]*>/g,'\n- ').replace(/<\/(p|tr|table|ul|ol)>/g,'\n').replace(/<td[^>]*>/g,' | ').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/[ \t]+/g,' ').replace(/\n\s*\n\s*\n+/g,'\n\n').trim();
   const out=AL.filter(a=>a&&a.slug&&a.slug!=='home-happenings'&&AM[a.slug]).map(a=>`# ${a.title}\n\nURL: ${urlOf('/article/'+a.slug)}\nUpdated: ${a.updated}\n\n${a.dek}\n\n${txt(a.body)}${(a.faq||[]).length?'\n\n## Questions\n'+a.faq.map(f=>`\n**${f.q}**\n${txt(f.a)}`).join('\n'):''}${(a.sources||[]).length?'\n\n## Sources\n'+a.sources.map(z=>Array.isArray(z)?`- ${z[0]}: ${z[1]}`:'').join('\n'):''}`).join('\n\n---\n\n');
   fs.writeFileSync(path.join(DIST,'llms-full.txt'),`# Seniors of NJ: full text of every guide\n\n> Independent plain-English guides for older adults in New Jersey. Each guide lists official sources and the date it was last updated. Summary index: ${DOMAIN}/llms.txt\n\n`+out+'\n')}
- fs.writeFileSync(path.join(DIST,'_redirects'),'/search/*  /index.html  200\n');
  await require('./og_cards.js')(b,DIST,OG);
  console.log(routes.length,'pages',errs.slice(0,3));
  await b.close();

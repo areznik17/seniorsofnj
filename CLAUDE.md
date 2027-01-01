@@ -127,3 +127,9 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 
 ## The AI Growth Room ads (owner, Dec 31 2026)
 - Business pages carry ads for The AI Growth Room (theaigrowthroom.com/join, same owner) instead of Home Happenings: AGR_PAGES (starting-a-business-after-60-nj) gets both slots (in-body card after the 3rd section plus sidebar/end banner); AGR_SLOT (working-after-60-nj) gets it in the second slot only. agrAd() in src/index.html, green card with the AGR badge, rel sponsored, utm_campaign=sonj_ads. Only claims from theaigrowthroom.com (free weekly call, apply to join). Max 2 ads per page still holds. Add new business pages to these lists, never to guide text.
+
+## One unique photo per guide (owner, Dec 31 2026)
+- Every guide has its own photo. No two guides on a site share one, and Seniors of NJ and Seniors of NY never share one either. Data: src/content/photos.json, slug -> {id, alt}. id is a free Unsplash photo id (never Unsplash+, never AI images).
+- Adding a guide means adding its photo: pick a relevant landscape photo on unsplash.com (license=free), check it by eye, write a plain alt text that says what is in the picture (no dashes, no "elderly", name a place only if it is certain; Spanish guides get Spanish alt text). scripts/build.sh stops if a guide has no photo or a photo repeats (scripts/photos.js).
+- Photos are served from our own domain at /photo/<slug>.jpg (plus -sm, -card, -wide, -sq) by Netlify rewrites written to site/_redirects at build time. Image sitemap entries, Article schema image and crop=faces (no cut-off heads) come from the same file. Keep the `photo` field in each guide too: it is the fallback picture and the share card picture.
+- varyThumbs() now only touches non-guide photos (hubs, towns); guide cards use phA() and are never swapped.
